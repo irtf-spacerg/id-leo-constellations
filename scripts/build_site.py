@@ -73,6 +73,7 @@ AUTHORITIES = {
 REG_KINDS = {
     "application", "amendment", "license-grant", "modification", "waiver",
     "public-notice", "petition", "comment", "denial", "termination",
+    "transfer", "procurement",
 }
 REG_ACTIONS = {
     "granted", "granted-in-part", "pending", "deferred", "dismissed", "denied",

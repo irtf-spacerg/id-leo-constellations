@@ -11,12 +11,14 @@ country: EU
 jurisdiction:
 - EU
 system_class: government-military
-status: licensed
+status: announced
 status_detail: >-
-  A 12-year concession contract was signed with the European Commission on
-  16 December 2024, implemented with ESA support. Critical design review
-  planned for early 2028 and launches for 2029-2030. Nothing launched.
-status_asof: 2026-07
+  Procured under a 12-year concession contract signed with the European
+  Commission on 16 December 2024. An implementation agreement of 7 August 2026
+  enlarges the constellation from 282 to 348 satellites, with first launches
+  planned by 2029. Recorded as announced because no spectrum filing or licence
+  has been traced. Nothing launched.
+status_asof: 2026-12
 services:
 - government-secure
 - broadband
@@ -32,30 +34,29 @@ filing:
     16 December 2024
   src: ses-iris2-concession
   note: >-
-    IRIS2 is procured rather than licensed: the anchoring instrument is a
-    concession contract with the European Commission, not a spectrum
-    authorisation. The ITU filings that will carry its spectrum are made by
-    member state administrations and have not been identified. This is a
-    genuinely different regulatory shape from every other record here and the
-    `filing:` block is stretched to accommodate it.
+    The anchoring instrument is a concession contract with the European
+    Commission. It commits money and contractors, and grants no spectrum. The
+    ITU filings that will carry the spectrum are made by member state
+    administrations and have not been identified.
 
 counts:
   announced:
-    value: 290
-    asof: 2024-12-16
-    src: ses-iris2-concession
+    value: 348
+    asof: 2026-08-07
+    src: euspa-iris2-2026
     breakdown:
-    - {label: 'LEO', value: 272, src: ses-iris2-concession}
-    - {label: 'MEO', value: 18, src: ses-iris2-concession}
+    - {label: 'LEO', value: 330, src: euspa-iris2-2026}
+    - {label: 'MEO', value: 18, src: euspa-iris2-2026}
     note: >-
-      Recorded as announced rather than licensed because the concession
-      contract is a procurement instrument and no spectrum authorisation for
-      a specific satellite count has been traced.
+      "The main constellation", with "additional optional elements" left
+      uncounted. Recorded as announced because the concession contract is a
+      procurement instrument and no spectrum authorisation for a specific
+      satellite count has been traced.
 
 regulatory:
 - authority: EUSPA
   country: EU
-  kind: license-grant
+  kind: procurement
   action: granted
   date: 2024-12-16
   satellites: 290
@@ -66,6 +67,18 @@ regulatory:
     consortium contributes EUR 4.1bn. SES designs, delivers and operates the
     18 MEO satellites.
   src: ses-iris2-concession
+- authority: EUSPA
+  country: EU
+  kind: procurement
+  action: granted
+  date: 2026-08-07
+  satellites: 348
+  scope: >-
+    Implementation agreement between the European Commission and the SpaceRISE
+    consortium, closing negotiations that began in January 2026. Adds a layer
+    of 66 LEO satellites for defence, security and emergency services, for 330
+    in LEO and 18 in MEO.
+  src: euspa-iris2-2026
 
 shells:
 - label: leo-high
@@ -77,6 +90,15 @@ shells:
     Reported as about 1,200 km carrying 264 satellites with Ku- and Ka-band
     service. No inclination or plane structure traced.
   src: ses-iris2-concession
+- label: leo-high-reinforcement
+  status: proposed
+  geometry_kind: unknown
+  satellites: 66
+  code_status: unknown
+  code_note: >-
+    The dedicated layer of "High-low Earth orbit satellites" added in August
+    2026. No altitude, inclination or plane structure given.
+  src: euspa-iris2-2026
 - label: leo-low
   status: proposed
   geometry_kind: unknown
@@ -103,6 +125,15 @@ target_completion: 2030
 target_completion_kind: operator-target
 
 sources:
+- id: euspa-iris2-2026
+  grade: secondary
+  kind: operator-web
+  title: >-
+    EU Agency for the Space Programme, "Commission accelerates IRIS²
+    deployment with enhanced security and expanded satellites network"
+  url: https://www.euspa.europa.eu/newsroom-events/news/commission-accelerates-iris2-deployment-enhanced-security-and-expanded
+  date: 2026-08-07
+  retrieved: 2026-12-17
 - id: ses-iris2-concession
   grade: secondary
   kind: operator-web
@@ -126,25 +157,23 @@ discrepancies:
 - field: counts.announced
   claim: '282 satellites (264 LEO + 18 MEO)'
   claimed_by: york-ietf126
-  registry_value: '290 (272 LEO + 18 MEO)'
+  registry_value: '348 (330 LEO + 18 MEO) since August 2026'
   note: >-
-    Both figures are in circulation and both are internally consistent. The
-    difference is the "LEO Low" technology-incubation shell of ten or more
-    satellites: 264 counts only the LEO High service shell, 272 includes the
-    incubation satellites. Neither is wrong; they are counting different
-    things. A small, tractable example of why a satellite count is meaningless
-    without a stated scope.
+    The deck predates the August 2026 agreement, and its 264 LEO plus the 66
+    added then give the 330 recorded here. The 2024 concession announcement
+    gave 290 (272 LEO + 18 MEO) for the same design, because it also counted
+    the "LEO Low" technology-incubation satellites. A small, tractable example
+    of why a satellite count is meaningless without a stated scope.
 
 notes: >-
   Provenance gap: no primary source. The concession contract itself, the
   Commission's programme documentation and the member state ITU filings that
   will carry the spectrum have none of them been consulted.
-  IRIS2 is the registry's worked example of a system that does not fit the
-  filing-centred model: it is a publicly procured programme whose defining
-  instrument is a concession contract, whose spectrum will come through member
-  state administrations, and whose satellite count is a design target rather
-  than an authorised ceiling. Worth discussing whether the schema should carry
-  a distinct instrument type for procured systems.
+  IRIS2 is the registry's worked example of a procured system: its defining
+  instrument is a concession contract, its spectrum will come through member
+  state administrations, and its satellite count is a design target. The
+  contract is recorded as a `procurement` event, which leaves the record on
+  the announced rung until a filing is found.
 added: 2026-07
-verified: 2026-07-29
+verified: 2026-12-17
 contributor: Juan A. Fraire (Inria)

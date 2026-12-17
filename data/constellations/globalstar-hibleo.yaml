@@ -7,8 +7,8 @@ aka:
 - Globalstar 2nd generation
 operator: Globalstar Licensee LLC; GUSA Licensee LLC
 parent: >-
-  Globalstar, Inc. (acquisition by Amazon.com, Inc. filed 26 May 2026;
-  pleading cycle open)
+  Globalstar, Inc. (acquisition by Amazon.com, Inc. approved by the FCC on
+  27 October 2026; closing expected in 2027)
 country: US
 jurisdiction:
 - US
@@ -20,7 +20,7 @@ status_detail: >-
   as one system across a US-licensed component (HIBLEO-4) and a
   France-licensed component (HIBLEO-X) reached through a US market access
   grant.
-status_asof: 2026-07
+status_asof: 2026-12
 services:
 - voice
 - messaging
@@ -33,29 +33,54 @@ dual_use: civil
 filing:
   authority: FCC
   administration: USA
-  document: >-
-    Globalstar Licensee LLC space station licence for HIBLEO-4, plus a US
-    market access grant for the France-licensed HIBLEO-X satellites (file
-    numbers not retrieved)
-  src: fcc-globalstar-amazon-2026
+  file_number: SAT-MOD-20230804-00192
+  call_sign: S2115
+  document: DA 24-825
+  src: fcc-globalstar-mod-2024
   note: >-
-    Two authorisations under two administrations operating as one system, as
-    the FCC itself describes it. Neither file number has been retrieved; both
-    are listed in Exhibit A to the Amazon transfer application, which would be
-    the fastest way to get them.
+    The HIBLEO-4 licence. The France-licensed HIBLEO-X satellites reach the US
+    market through a separate grant of 2011 (26 FCC Rcd 3948). Two
+    authorisations under two administrations operating as one system, as the
+    FCC itself describes it.
 
 counts:
   launched:
-    value: 97
-    asof: 2026-07
-    src: york-ietf126
+    value: 105
+    asof: 2026-12-14
+    src: mcdowell-globalstar
+    note: >-
+      Both generations since 1998: 72 of the first, 12 of them lost in a 1998
+      launch failure, and 33 of the second, including eight replacement
+      satellites launched in 2026.
+  in_orbit:
+    value: 93
+    asof: 2026-12-14
+    src: mcdowell-globalstar
+    note: >-
+      Includes 49 retired to a graveyard orbit. The source lists 25 in the
+      operational shell.
+  licensed:
+    value: 26
+    asof: 2024-08-16
+    src: fcc-globalstar-mod-2024
+    note: >-
+      HIBLEO-4 replacement satellites only. 17 may be deployed now; the last
+      nine wait for an updated orbital debris plan. The French-licensed
+      HIBLEO-X satellites are not included.
+  filed:
+    value: 48
+    asof: 2024-08-16
+    src: fcc-globalstar-mod-2024
+    note: >-
+      The size of the HIBLEO-4 authorisation before Globalstar asked to reduce
+      it to 26.
   announced:
     value: 85
     asof: 2026-07
     src: york-ietf126
     note: >-
-      The deck's "~85 planned". Recorded as announced because no authorised
-      figure has been retrieved for either the HIBLEO-4 or HIBLEO-X licence.
+      The deck's "~85 planned". Recorded as announced because it matches no
+      authorised figure this registry has found.
 
 regulatory:
 - authority: FCC
@@ -68,6 +93,21 @@ regulatory:
     authorisation. Globalstar Inc. separately holds an experimental licence
     (File No. 0334-EX-CN-2026, granted 13 April 2026).
   src: fcc-globalstar-amazon-2026
+- authority: FCC
+  country: US
+  kind: modification
+  file_number: SAT-MOD-20230804-00192
+  call_sign: S2115
+  document: DA 24-825
+  action: granted-in-part
+  date: 2024-08-16
+  satellites: 26
+  scope: >-
+    Extends the HIBLEO-4 licence to 4 October 2039 and authorises up to 26
+    replacement satellites in eight planes at about 1,414 km, 17 of them
+    deployable at once and nine deferred until an updated debris mitigation
+    plan is approved. As replacements they carry no bond or milestones.
+  src: fcc-globalstar-mod-2024
 - authority: FCC
   country: US
   kind: license-grant
@@ -90,18 +130,29 @@ regulatory:
     licences and authorisations to Amazon. Petitions to deny were due
     6 July 2026.
   src: fcc-globalstar-amazon-2026
+- authority: FCC
+  country: US
+  kind: transfer
+  document: DA 26-1160, GN Docket No. 26-134
+  action: granted
+  date: 2026-10-27
+  scope: >-
+    Order approving the assignment and transfer of control of Globalstar's
+    authorisations to Amazon.
+  src: fcc-globalstar-transfer-2026
 
 shells:
 - label: hibleo
   status: deployed
   geometry_kind: unknown
+  altitude_km: 1414
+  planes: 8
   code_status: unknown
   code_note: >-
-    Orbital parameters not retrieved. Globalstar's original architecture is
-    well documented in the literature but no primary source has been consulted
-    for this record, and the second-generation configuration differs from the
-    first.
-  src: fcc-globalstar-amazon-2026
+    Altitude and plane count from DA 24-825, for the replacement satellites.
+    The order does not restate the inclination, and 26 satellites do not
+    divide into eight equal planes.
+  src: fcc-globalstar-mod-2024
 
 isl: none
 isl_detail: >-
@@ -119,6 +170,35 @@ sources:
   url: https://docs.fcc.gov/public/attachments/DA-26-550A1.pdf
   date: 2026-06-04
   retrieved: 2026-07-29
+- id: fcc-globalstar-mod-2024
+  grade: primary
+  kind: fcc-order
+  title: >-
+    FCC Space Bureau, Order and Authorization, DA 24-825 (Globalstar Licensee
+    LLC, modification of the HIBLEO-4 licence, ICFS SAT-MOD-20230804-00192,
+    Call Sign S2115)
+  url: https://docs.fcc.gov/public/attachments/DA-24-825A1.pdf
+  date: 2024-08-16
+  retrieved: 2026-12-17
+- id: fcc-globalstar-transfer-2026
+  grade: primary
+  kind: fcc-order
+  title: >-
+    FCC, Order, DA 26-1160, "Applications of Globalstar, Inc., and Amazon.com,
+    Inc., for Consent to Assign and Transfer Control of Authorizations" (GN
+    Docket No. 26-134)
+  url: https://docs.fcc.gov/public/attachments/DA-26-1160A1.pdf
+  date: 2026-10-27
+  retrieved: 2026-12-17
+- id: mcdowell-globalstar
+  grade: secondary
+  kind: tracker
+  title: >-
+    Jonathan McDowell, "Jonathan's Space Report" launch statistics for
+    Globalstar, planet4589.org, CC-BY
+  url: https://planet4589.org/space/con/gbl/stats.html
+  date: 2026-12-14
+  retrieved: 2026-12-17
 - id: york-ietf126
   grade: secondary
   kind: presentation
@@ -135,14 +215,12 @@ notes: >-
   counts, different licensing administrations and different regulatory
   states. The deck's "~85 planned / 97 launched" belongs here and its
   "1,946 (C-3) / 0" belongs on globalstar-c3.
-  Provenance gap: no file numbers for either the HIBLEO-4 licence or the
-  HIBLEO-X market access grant, and no orbital parameters. Exhibit A to the
-  Amazon transfer application lists every Globalstar authorisation and would
-  close most of this in one read.
-  If the Amazon transaction completes, this system and Amazon Leo come under
-  one owner, alongside Amazon's stated intention to file for a global
-  direct-to-device system. Worth tracking as a concentration question rather
+  Provenance gap: the HIBLEO-X market access grant of 2011 has not been read,
+  so the number of French-licensed satellites is not recorded here.
+  When the Amazon transaction closes, this system, C-3 and Amazon Leo come
+  under one owner, alongside Amazon's own application for a direct-to-device
+  system (amazon-leo-d2d). Worth tracking as a concentration question rather
   than only a technical one.
 added: 2026-07
-verified: 2026-07-29
+verified: 2026-12-17
 contributor: Juan A. Fraire (Inria)

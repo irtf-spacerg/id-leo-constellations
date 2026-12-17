@@ -1,0 +1,111 @@
+name: Eutelsat Next
+slug: eutelsat-next
+family: oneweb
+operator: WorldVu Satellites Limited
+parent: Eutelsat Group
+country: GB
+jurisdiction:
+- FR
+system_class: broadband
+status: filed
+status_detail: >-
+  Successor to the OneWeb constellation. A petition for US market access for
+  528 satellites was accepted for filing by the FCC on 18 September 2026 and
+  is pending.
+status_asof: 2026-12
+services:
+- broadband
+orbit_regimes:
+- LEO
+dual_use: unknown
+
+filing:
+  authority: FCC
+  administration: F
+  file_number: SAT-PDR-20260615-00239
+  call_sign: S00878
+  document: Report No. SAT-02038
+  src: fcc-eutelsat-next-pn-2026
+  note: >-
+    The file number is the US market access petition, which is the citable
+    public docket. The FCC describes the constellation as "French-authorized";
+    the French decision and the ITU filing behind it have not been identified.
+
+counts:
+  filed:
+    value: 528
+    asof: 2026-09-18
+    src: fcc-eutelsat-next-pn-2026
+    note: >-
+      Recorded as filed only. The notice calls the constellation
+      "French-authorized" without saying what the French act covers or for how
+      many satellites, so no licensed count is recorded until it is found.
+
+regulatory:
+- authority: FCC
+  country: US
+  kind: application
+  file_number: SAT-PDR-20260615-00239
+  call_sign: S00878
+  action: pending
+  date: 2026-07-06
+  satellites: 528
+  scope: >-
+    Petition for declaratory ruling seeking US market access for the
+    constellation, in Ku- and Ka-band.
+  src: fcc-eutelsat-next-pn-2026
+- authority: FCC
+  country: US
+  kind: public-notice
+  file_number: SAT-PDR-20260615-00239
+  call_sign: S00878
+  document: Report No. SAT-02038
+  action: pending
+  date: 2026-09-18
+  scope: Space Bureau accepts the petition for filing.
+  src: fcc-eutelsat-next-pn-2026
+
+shells:
+- label: next-1220
+  status: proposed
+  geometry_kind: walker
+  altitude_km: 1220
+  inclination_deg: 60.0
+  planes: 24
+  sats_per_plane: 22
+  satellites: 528
+  code_status: unknown
+  code_note: >-
+    Altitude, inclination, planes and satellites per plane are all in the
+    notice. It gives neither the phasing factor nor the plane spacing, so no
+    code is recorded.
+  src: fcc-eutelsat-next-pn-2026
+
+spectrum:
+- Ku
+- Ka
+spectrum_detail: >-
+  10.7-12.7, 17.8-18.6, 18.8-19.3 and 19.7-20.2 GHz (space-to-Earth);
+  13.75-14.5, 27.5-29.1 and 29.5-30.0 GHz (Earth-to-space).
+isl: unknown
+
+sources:
+- id: fcc-eutelsat-next-pn-2026
+  grade: primary
+  kind: fcc-public-notice
+  title: >-
+    FCC Space Bureau, Public Notice Report No. SAT-02038, "Applications
+    Accepted for Filing" (ICFS SAT-PDR-20260615-00239, Call Sign S00878)
+  url: https://docs.fcc.gov/public/attachments/DOC-425160A1.pdf
+  date: 2026-09-18
+  retrieved: 2026-12-17
+
+notes: >-
+  A separate system from eutelsat-oneweb, with its own filing, orbit and
+  administration: OneWeb is authorised by the United Kingdom, and this
+  constellation is described as authorised by France.
+  Provenance gap: the petition, the French authorisation and the ITU filing
+  have not been read.
+added: 2026-12
+verified: 2026-12-17
+contributor: Juan A. Fraire (Inria)

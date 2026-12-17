@@ -7,18 +7,18 @@ aka:
 - AST-NG-C-3
 operator: Globalstar France SAS
 parent: >-
-  Globalstar, Inc. (acquisition by Amazon.com, Inc. filed with the FCC
-  26 May 2026; pleading cycle open as of June 2026)
+  Globalstar, Inc. (acquisition by Amazon.com, Inc. approved by the FCC on
+  27 October 2026; closing expected in 2027)
 country: US
 jurisdiction:
 - FR
 system_class: direct-to-device
-status: filed
+status: licensed
 status_detail: >-
-  Licensed by France and notified to the ITU. US market access is sought
-  through a pending petition for declaratory ruling, not a US licence, so the
-  system has no FCC authorisation. Nothing launched.
-status_asof: 2026-07
+  Licensed by France and notified to the ITU. The FCC granted US market access
+  on 8 October 2026, on a petition for declaratory ruling, which is access for
+  a French-licensed system and not a US licence. Nothing launched.
+status_asof: 2026-12
 services:
 - voice
 - messaging
@@ -45,7 +45,8 @@ filing:
     in a searchable national docket. `authority` is "other" because the
     licensing administration is France and the registry's authority enum has
     no French satellite regulator entry; the French decision itself has not
-    been retrieved.
+    been retrieved. The FCC's own documents disagree on the call sign: S3233
+    in DA 26-550, S3223 in DA 26-1160.
 
 counts:
   licensed:
@@ -90,8 +91,21 @@ regulatory:
   scope: >-
     Petition for declaratory ruling seeking access to the US market for the
     Globalstar-C3 MSS system. Accepted for filing and placed on public notice
-    (Report No. SAT-01923). Still pending as of June 2026.
+    (Report No. SAT-01923).
   src: fcc-globalstar-amazon-2026
+- authority: FCC
+  country: US
+  kind: license-grant
+  file_number: SAT-PDR-20250214-00047
+  action: granted
+  date: 2026-10-08
+  satellites: 48
+  scope: >-
+    US market access for the C-3 system of 48 satellites licensed by France,
+    by grant stamp on SAT-PDR-20250214-00047 and SAT-APL-20260521-00205. The
+    grant stamp has not been retrieved; this entry records it as cited in
+    DA 26-1160.
+  src: fcc-globalstar-transfer-2026
 - authority: FCC
   country: US
   kind: application
@@ -105,6 +119,17 @@ regulatory:
     authorisations to Amazon. Accepted for filing 4 June 2026; petitions to
     deny due 6 July 2026.
   src: fcc-globalstar-amazon-2026
+- authority: FCC
+  country: US
+  kind: transfer
+  document: DA 26-1160, GN Docket No. 26-134
+  action: granted
+  date: 2026-10-27
+  scope: >-
+    Order approving the assignment and transfer of control of Globalstar's
+    authorisations to Amazon, extended expressly to the C-3 market access
+    grant.
+  src: fcc-globalstar-transfer-2026
 
 itu:
 - administration: F
@@ -153,6 +178,16 @@ sources:
   url: https://docs.fcc.gov/public/attachments/DA-26-550A1.pdf
   date: 2026-06-04
   retrieved: 2026-07-29
+- id: fcc-globalstar-transfer-2026
+  grade: primary
+  kind: fcc-order
+  title: >-
+    FCC, Order, DA 26-1160, "Applications of Globalstar, Inc., and Amazon.com,
+    Inc., for Consent to Assign and Transfer Control of Authorizations" (GN
+    Docket No. 26-134)
+  url: https://docs.fcc.gov/public/attachments/DA-26-1160A1.pdf
+  date: 2026-10-27
+  retrieved: 2026-12-17
 - id: itu-snl-ast-ng-c-3
   grade: primary
   kind: itu-filing
@@ -177,8 +212,8 @@ sources:
     Jonathan McDowell, "Jonathan's Space Report" constellation list
     (enormous constellations, more than 1,000 satellites), planet4589.org
   url: https://planet4589.org/space/con/conlist.html
-  date: 2026-07-25
-  retrieved: 2026-07-30
+  date: 2026-12-14
+  retrieved: 2026-12-17
 - id: york-ietf126
   grade: secondary
   kind: presentation
@@ -204,7 +239,9 @@ discrepancies:
     and it declares 6,221 satellites across 401 planes. So the same instrument
     supports a 48-satellite operational plan and a 6,221-satellite
     international declaration, a ratio of about 130 to 1. The slide's 1,946
-    matches neither and its origin is still unknown.
+    matches neither. The same total appears in McDowell's list, as the sum of
+    five shells between 485 and 700 km under "Globalstar3"; the filing behind
+    those shells has not been identified.
     This record is the registry's cleanest measurement of a general effect:
     ITU declarations are envelopes staked out for coordination priority, and
     reading them as deployment intentions overstates by orders of magnitude.
@@ -220,9 +257,12 @@ notes: >-
   European administration and reaching the US market through a declaratory
   ruling rather than a licence. It is why `country` and `jurisdiction` are
   separate fields.
+  Provenance gap: the FCC grant stamp of 8 October 2026 has not been
+  retrieved, so its milestones and conditions are not recorded. Trade press
+  adds six in-orbit spares to the 48 satellites.
   Provenance gap: the French authorisation has not been retrieved, so the
   48-satellite figure rests on the FCC's description of it rather than on the
   French decision itself.
 added: 2026-07
-verified: 2026-07-29
+verified: 2026-12-17
 contributor: Juan A. Fraire (Inria)

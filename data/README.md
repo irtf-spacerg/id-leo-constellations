@@ -28,12 +28,16 @@ laundered one.
 
 ## The one rule
 
-Any field that asserts a fact about the world carries a `src:` key naming an
-entry in the record's own `sources:` list. CI rejects a record where a `src:`
-does not resolve, and rejects a `counts:` entry with no `src:` at all. This is
-the single mechanism that keeps the registry honest: you cannot state a
-satellite count without saying where you got it and what kind of thing that
-source is.
+Every count, filing reference, regulatory act, ITU filing and shell carries a
+`src:` key naming an entry in the record's own `sources:` list. CI rejects a
+record where a `src:` does not resolve, and rejects a `counts:` entry with no
+`src:` at all. This is the single mechanism that keeps the registry honest:
+you cannot state a satellite count without saying where you got it and what
+kind of thing that source is.
+
+Descriptive fields that have no `src:` key of their own, such as `spectrum`,
+`isl` and `first_launch`, rest on the sources the record lists. Name the
+document in the matching `*_detail` field when it matters.
 
 ## One record, one authorisation
 
@@ -153,7 +157,7 @@ rung the system has demonstrably reached, and justify it in `status_detail`:
 | `demonstrator` | Only prototype, pathfinder or test articles in orbit. |
 | `licensed` | A regulator has granted authority; nothing operational is in orbit yet. |
 | `filed` | An application or ITU filing is on record; no grant. **A filing is a claim on spectrum priority, not a commitment to deploy.** |
-| `announced` | Public statement by an identifiable operator; no traceable filing found. |
+| `announced` | Public statement by an identifiable operator; no traceable filing found. A system procured under a public contract stays here until a filing is found (`iris2`). |
 | `dormant` | Was deploying or operational; no launches or filings for 24+ months. |
 | `cancelled` | Publicly abandoned, licence surrendered, or licence terminated. |
 | `retired` | Deliberately deorbited or superseded after a service life. |
@@ -164,6 +168,12 @@ most of the mass in the widely quoted 2.3 million aggregate, sat at `filed` or
 below. The FCC's grant of SpaceX's one-million-satellite orbital data centre
 system then moved the largest of them to `licensed`; the scope of that
 licence is backup and emergency TT&C radio for those satellites.
+
+`scripts/analyse.py` applies the same ladder to the counts, splitting `filed`
+into national applications and the three ITU stages. The Internet-Draft states
+it as a list of ordered questions. Demonstrators do not put a record on the
+in-orbit rung there, so that one test article does not hide the application
+behind it.
 
 **`services`** — one or more of:
 
@@ -244,7 +254,9 @@ Rules:
   put up", which is what a prospective registry is for. It follows that
   `licensed` is always a subset of `filed`; CI rejects a record where
   `licensed > filed`.
-- `licensed` is what a regulator has actually granted, as of `asof`.
+- `licensed` is what a national regulator has actually granted, as of `asof`.
+  An ITU filing is never `licensed`, whatever its stage, and neither is a
+  procurement contract.
 - `announced` is for figures with *no* regulatory correlate at all. Do not
   restate a filed figure here. An `announced` value sitting next to a smaller
   `filed` or `licensed` value is exactly the signal a reader needs.
@@ -270,7 +282,8 @@ regulatory:
     country: US
     kind: license-grant         # application | amendment | license-grant |
                                 # modification | waiver | public-notice |
-                                # petition | comment | denial | termination
+                                # petition | comment | denial | termination |
+                                # transfer | procurement
     file_number: SAT-LOA-20200526-00055
     call_sign: S2992/3069
     document: DA 26-36
@@ -303,7 +316,10 @@ environmental review), and a `comment` covers comments, objections,
 oppositions and replies. Record them with `action: pending` until the
 regulator responds. A pleading changes no number, but it is part of whether a
 filing becomes an authorisation, and it often appears nowhere in press
-coverage.
+coverage. `transfer` is a regulator's consent to a change of licensee or of
+its owner. `procurement` is a public contract to build or operate a system.
+Either can be `granted` without authorising a satellite, so neither moves a
+record up the ladder.
 
 **`milestones`** matter more than target dates in press releases. A regulatory
 milestone is a hard, dated, enforceable obligation with a known consequence
@@ -313,6 +329,14 @@ bond. Under the part 100 schedule the FCC applied from 2026 (first seen here
 in DA 26-1273), a missed milestone makes the authorisation null and void, and
 the bond can be waived. Recording milestones
 lets a reader see when a paper constellation must either fly or shrink.
+
+The ITU has milestones of its own. Under
+[Resolution 35](https://www.itu.int/en/ITU-R/space/Documents/RES35%28REV.%20WRC-23%29.pdf)
+(Rev. WRC-23), a non-geostationary system in the listed frequency bands and
+services reports its deployment two, five and seven years after the end of its
+seven-year regulatory period. If fewer than 10, 50 and 100 per cent of the
+satellites are up by then, the notified total is cut to 10 times, twice and
+once the number deployed. No bond is involved.
 
 ## ITU block
 
@@ -350,7 +374,9 @@ Three things to get right when reading them:
 1. **Stage is not a detail.** `API` (advance publication) is the first and
    weakest step and confers no coordination priority. `CR/C` (coordination
    request) stakes out spectrum. `notification` (Part I-S/II-S/III-S) is the
-   administration declaring assignments actually to be brought into use. The
+   administration declaring assignments actually to be brought into use. It is
+   the strongest ITU step and still a filing, so its count goes under `filed`
+   or stays in this block, never under `licensed`. The
    same network can declare wildly different satellite counts at different
    stages: Guowang's GW-2 has a reported 6,912 in its coordination request and
    1,728 in its notification. Record the stage with the count, always.

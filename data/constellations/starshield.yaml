@@ -35,9 +35,13 @@ filing_absent: >-
 
 counts:
   launched:
-    value: 245
-    asof: 2026-07
-    src: york-ietf126
+    value: 276
+    asof: 2026-12-14
+    src: mcdowell-conlist
+  in_orbit:
+    value: 272
+    asof: 2026-12-14
+    src: mcdowell-conlist
   announced:
     value: 1600
     asof: 2026-07
@@ -54,6 +58,15 @@ isl_detail: >-
   public document.
 
 sources:
+- id: mcdowell-conlist
+  grade: secondary
+  kind: tracker
+  title: >-
+    Jonathan McDowell, "Jonathan's Space Report" constellation list
+    (enormous constellations, more than 1,000 satellites), planet4589.org, CC-BY
+  url: https://planet4589.org/space/con/conlist.html
+  date: 2026-12-14
+  retrieved: 2026-12-17
 - id: york-ietf126
   grade: secondary
   kind: presentation

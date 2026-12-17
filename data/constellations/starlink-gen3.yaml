@@ -11,10 +11,10 @@ jurisdiction:
 system_class: broadband
 status: filed
 status_detail: >-
-  Application filed 6 July 2026; no grant. Nothing launched under this
-  authorisation. Deployment is predicated on Starship reaching operational
-  cadence at roughly 2,000 kg per satellite.
-status_asof: 2026-07
+  Application filed 7 July 2026 and accepted for filing by the FCC on
+  18 September 2026; no grant. Deployment is predicated on Starship reaching
+  operational cadence at roughly 2,000 kg per satellite.
+status_asof: 2026-12
 services:
 - broadband
 orbit_regimes:
@@ -25,44 +25,62 @@ filing:
   authority: FCC
   administration: USA
   file_number: SAT-LOA-20260630-00264
-  src: viasat-gen3-2026
+  call_sign: S00887
+  document: Report No. SAT-02038
+  src: fcc-gen3-pn-2026
 
 counts:
   filed:
     value: 100000
-    asof: 2026-07-06
-    src: viasat-gen3-2026
+    asof: 2026-09-18
+    src: fcc-gen3-pn-2026
 
 regulatory:
 - authority: FCC
   country: US
   kind: application
   file_number: SAT-LOA-20260630-00264
+  call_sign: S00887
   action: pending
-  date: 2026-07-06
+  date: 2026-07-07
   satellites: 100000
   scope: >-
-    Application for up to 100,000 third-generation satellites in two groups of
-    very low Earth orbit shells, reported as 323-327.5 km and 473-477.5 km,
-    using the Ku-, Ka-, V- and E-band spectrum granted for Gen2 plus new
-    requests in W- and D-band between 92 and 275 GHz.
-  src: viasat-gen3-2026
+    Application for authority to deploy and operate an NGSO constellation of
+    100,000 satellites in two bands of operational shells, with nominal
+    altitudes of 323-327.5 km and 473-477.5 km and inclinations from 26 to
+    96.9 degrees, using spectrum between 10.7 and 275 GHz.
+  src: fcc-gen3-pn-2026
+- authority: FCC
+  country: US
+  kind: public-notice
+  file_number: SAT-LOA-20260630-00264
+  call_sign: S00887
+  document: Report No. SAT-02038
+  action: pending
+  date: 2026-09-18
+  scope: >-
+    Space Bureau accepts the application for filing, under a new call sign and
+    as a request for launch and operating authority.
+  src: fcc-gen3-pn-2026
 
 shells:
 - label: gen3-vleo-323
   status: proposed
   geometry_kind: unknown
-  code_status: unknown
+  code_status: not-representable
   code_note: >-
-    Reported altitude band 323-327.5 km. No inclination, plane count or
-    per-plane population has been traced to a source good enough to record.
-  src: viasat-gen3-2026
+    A band of shells with nominal altitudes of 323-327.5 km. The notice gives
+    one inclination range, 26 to 96.9 degrees, for both bands and no shell,
+    plane or per-plane population.
+  src: fcc-gen3-pn-2026
 - label: gen3-vleo-473
   status: proposed
   geometry_kind: unknown
-  code_status: unknown
-  code_note: Reported altitude band 473-477.5 km. Geometry otherwise unknown.
-  src: viasat-gen3-2026
+  code_status: not-representable
+  code_note: >-
+    A band of shells with nominal altitudes of 473-477.5 km, stated in the same
+    terms as the lower band.
+  src: fcc-gen3-pn-2026
 
 spectrum:
 - Ku
@@ -72,9 +90,9 @@ spectrum:
 - W
 - D
 spectrum_detail: >-
-  Reported as reusing the Ku/Ka/V/E-band spectrum granted for Gen2, plus
-  greenfield W- and D-band requests between 92 and 275 GHz. Not verified
-  against the application.
+  Nineteen ranges between 10.7 and 275 GHz in Report No. SAT-02038. The
+  highest, at 167-174.8, 191.8-226 and 231.5-275 GHz, are above the D-band
+  and have no letter in this registry.
 sat_mass_kg: 2000
 
 launch:
@@ -89,6 +107,15 @@ launch:
   src: york-ietf126
 
 sources:
+- id: fcc-gen3-pn-2026
+  grade: primary
+  kind: fcc-public-notice
+  title: >-
+    FCC Space Bureau, Public Notice Report No. SAT-02038, "Applications
+    Accepted for Filing" (ICFS SAT-LOA-20260630-00264, Call Sign S00887)
+  url: https://docs.fcc.gov/public/attachments/DOC-425160A1.pdf
+  date: 2026-09-18
+  retrieved: 2026-12-17
 - id: viasat-gen3-2026
   grade: secondary
   kind: trade-press
@@ -120,11 +147,12 @@ discrepancies:
     counts.filed and nothing to counts.licensed.
 
 notes: >-
-  Provenance gap: this record has no primary source. The file number,
-  satellite count, altitude bands and spectrum all come from trade press. The
-  application is public in ICFS and should be read; doing so would also settle
-  whether the request is for a genuinely new system or an amendment of the
-  Gen2 authorisation, which changes how the 100,000 should be aggregated.
+  The count, altitude bands, spectrum and filing date now rest on the FCC's
+  acceptance notice, which dates the filing 7 July 2026; trade press said
+  6 July. The notice lists a new request for launch and operating authority
+  under its own call sign, so the 100,000 add to the Gen2 figures.
+  Provenance gap: the application narrative has not been read, so the shell
+  structure inside the two bands is unknown.
 added: 2026-07
-verified: 2026-07-29
+verified: 2026-12-17
 contributor: Juan A. Fraire (Inria)

@@ -25,7 +25,7 @@ It exists to fix one failure mode. Four different quantities get reported
 interchangeably as "planned satellites": how many have been **launched**, how
 many a regulator has **licensed**, how many have been **filed** for, and how
 many have merely been **announced**. For the same system these differ by
-orders of magnitude. Starlink is licensed for 19,408 satellites and has
+orders of magnitude. Starlink is licensed for 34,408 satellites and has
 applied for roughly 115,000 more.
 
 So every number here carries a pointer to the document it came from and a
@@ -42,27 +42,28 @@ regulatory commitment it has demonstrably reached:
 
 | Rung | Satellites | Records |
 |---|---:|---:|
-| In orbit | 14,586 | 13 |
-| Authorised by a national regulator | 1,010,330 | 7 |
-| Applied for, not granted | 371,313 | 8 |
+| In orbit | 13,353 | 12 |
+| Authorised by a national regulator | 1,025,330 | 7 |
+| Applied for, not granted | 371,841 | 9 |
 | ITU coordination request only | 6,080 | 1 |
 | ITU advance publication only | 206,092 | 4 |
-| Announced, no filing found | 0 | 0 |
+| Announced, no filing found | 348 | 2 |
 
-Of roughly 1.65 million satellites described as planned, under one per cent
+Of roughly 1.66 million satellites described as planned, under one per cent
 are in orbit. About 63 per cent are now covered by a national licence, and
 almost all of that is one grant: on 25 November 2026 the FCC authorised
 SpaceX's one-million-satellite orbital data centre system, with deployment
 milestones but no surety bond, and a first milestone of a single satellite in
-2033. Twenty-three per cent sit in applications no regulator has granted, and
-a further thirteen per cent at the weakest ITU stage, advance publication,
-which confers no coordination priority and costs an administration almost
-nothing to file.
+2033. Twenty-two per cent sit in applications no regulator has granted, and a
+further twelve per cent at the weakest ITU stage, advance publication, which
+confers no coordination priority and costs an administration almost nothing to
+file.
 
 That is not a prediction about what will fly. It is a statement about what
 kind of evidence the headline numbers rest on, and every figure traces to a
 document through the record it came from. Counts are floors: a record whose
-count could not be sourced contributes zero.
+count could not be sourced contributes zero. Nearly all in-orbit figures come from
+Jonathan McDowell's tables (planet4589.org, CC-BY), as of 14 December 2026.
 
 ## How this was compiled
 
@@ -159,6 +160,6 @@ affected records and summarised for that draft's authors:
 6. Sun-synchronous local time, repeating ground tracks and formation flying
    have no representation at all.
 
-Thirteen of the current records carry at least one shell marked
+Fifteen of the current records carry at least one shell marked
 `not-representable`. That is a result about the notation, produced by trying
 to use it.

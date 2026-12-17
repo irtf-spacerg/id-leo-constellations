@@ -293,9 +293,10 @@ notes: >-
   from a citation in DA 26-113 but have not been read. The authorised geometry
   may have changed since FCC 21-48, so the shells here are the 2021
   configuration and are marked as such by their src.
-  counts.launched is deliberately empty on this record: launch reporting does
-  not distinguish Gen1 from Gen2 spacecraft, so a per-authorisation launched
-  figure cannot be sourced. The family-level figure is on starlink-gen2.
+  counts.launched is deliberately empty on this record: launch trackers group
+  Starlink satellites by hardware generation, which does not match the
+  licences, so a per-authorisation launched figure cannot be sourced. The
+  family-level figure is on starlink-gen2.
 added: 2026-07
 verified: 2026-07-29
 contributor: Juan A. Fraire (Inria)

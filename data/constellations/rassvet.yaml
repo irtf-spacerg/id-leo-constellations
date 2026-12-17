@@ -13,7 +13,7 @@ jurisdiction:
 system_class: broadband
 status: deploying
 status_detail: >-
-  First 16 production satellites launched 23 March 2026 after an experimental
+  Production satellites launching since 23 March 2026, after an experimental
   phase from 2023. Of the three ITU networks filed in 2022-2023, two were
   suppressed at the operator's own administration's request in December 2025;
   only RASSVET-1 remains on file.
@@ -37,12 +37,16 @@ filing:
 
 counts:
   launched:
-    value: 22
-    asof: 2026-07
-    src: york-ietf126
+    value: 54
+    asof: 2026-12-14
+    src: mcdowell-largecon
     note: >-
-      Includes experimental satellites from 2023 and the 16 production
-      satellites launched 23 March 2026. The deck gives "~21-22".
+      Six experimental satellites from 2023 and 2024, and 48 production
+      satellites in three launches of 16 during 2026.
+  in_orbit:
+    value: 52
+    asof: 2026-12-14
+    src: mcdowell-largecon
   filed:
     value: 1350
     asof: 2023-01-10
@@ -104,10 +108,10 @@ shells:
   satellites: 1350
   code_status: unknown
   code_note: >-
-    Phasing factor not in the ITU declaration. Note that the 500 km, 60 degree
-    geometry matches the orbit the March 2026 batch was launched into, which
-    is a rare case in this registry of the filing and the observed deployment
-    agreeing.
+    Phasing factor not in the ITU declaration. The observed deployment does
+    not follow this geometry: McDowell's list has the 48 production satellites
+    near 511 km at 82.3 degrees, and only the six experimental ones near
+    60 degrees.
   src: itu-ific-3042
 
 isl: unknown
@@ -121,9 +125,10 @@ launch:
   vehicles:
   - Soyuz-2.1b
   cadence: >-
-    Launching from Vostochny and Plesetsk. About 22 satellites in three years
-    against a 2030 target of 292 operational and an ITU declaration of 1,350.
-  src: york-ietf126
+    Launching from Vostochny and Plesetsk. 54 satellites in three and a half
+    years against a 2030 target of 292 operational and an ITU declaration of
+    1,350.
+  src: mcdowell-largecon
 
 sources:
 - id: itu-snl-rassvet-1
@@ -167,6 +172,15 @@ sources:
   title: Wikipedia, "Bureau 1440"
   url: https://en.wikipedia.org/wiki/Bureau_1440
   retrieved: 2026-07-29
+- id: mcdowell-largecon
+  grade: secondary
+  kind: tracker
+  title: >-
+    Jonathan McDowell, "Jonathan's Space Report" constellation list
+    (large constellations), planet4589.org, CC-BY
+  url: https://planet4589.org/space/con/largecon.html
+  date: 2026-12-14
+  retrieved: 2026-12-17
 - id: york-ietf126
   grade: secondary
   kind: presentation

@@ -1,0 +1,258 @@
+name: SpaceX D2D Constellation
+slug: starlink-d2d
+family: starlink
+aka:
+- SpaceX NGSO MSS System
+operator: Space Exploration Technologies Corp.
+parent: Space Exploration Technologies Corp. (SpaceX)
+country: US
+jurisdiction:
+- US
+system_class: direct-to-device
+status: licensed
+status_detail: >-
+  Authorised 6 October 2026 for 15,000 satellites (DA 26-1078, granted in part
+  and deferred in part), on an application filed 19 September 2025. Service in
+  the bands acquired from EchoStar cannot start until that transaction
+  closes. No launch under this licence has been identified.
+status_asof: 2026-12
+services:
+- direct-to-device
+orbit_regimes:
+- VLEO
+dual_use: civil
+
+filing:
+  authority: FCC
+  administration: USA
+  file_number: SAT-LOA-20250916-00282
+  call_sign: S00735
+  document: DA 26-1078
+  src: fcc-d2d-order-2026
+
+counts:
+  licensed:
+    value: 15000
+    asof: 2026-10-06
+    src: fcc-d2d-order-2026
+    note: >-
+      The whole number requested. What the order defers is spectrum, so the
+      count is not a partial grant.
+  filed:
+    value: 15000
+    asof: 2025-09-19
+    src: fcc-d2d-pn-2025
+
+regulatory:
+- authority: FCC
+  country: US
+  kind: application
+  file_number: SAT-LOA-20250916-00282
+  call_sign: S00735
+  action: pending
+  date: 2025-09-19
+  satellites: 15000
+  scope: >-
+    Application to launch and operate a new NGSO mobile-satellite system of up
+    to 15,000 satellites at altitudes from 326 to 335 km, to connect mobile
+    devices.
+  src: fcc-d2d-pn-2025
+- authority: FCC
+  country: US
+  kind: amendment
+  file_number: SAT-AMD-20251125-00339
+  call_sign: S00735
+  action: pending
+  date: 2025-11-25
+  scope: Amended application, acted on together with the original.
+  src: fcc-d2d-order-2026
+- authority: FCC
+  country: US
+  kind: public-notice
+  file_number: SAT-LOA-20250916-00282
+  document: DA 25-1018
+  action: pending
+  date: 2025-12-05
+  scope: >-
+    Space Bureau and Wireless Telecommunications Bureau accept the application
+    for filing and seek comment on the waivers (GN Docket No. 25-340).
+  src: fcc-d2d-pn-2025
+- authority: FCC
+  country: US
+  kind: petition
+  file_number: SAT-LOA-20250916-00282
+  action: denied
+  date: 2026-01-05
+  scope: >-
+    Petition to deny by Viasat, mainly on the mobile-satellite bands requested
+    outside the United States. Denied in part and deferred in part in
+    DA 26-1078.
+  src: fcc-d2d-order-2026
+- authority: FCC
+  country: US
+  kind: petition
+  file_number: SAT-LOA-20250916-00282
+  action: dismissed
+  date: 2026-01-05
+  scope: >-
+    Petitions by Iridium and Globalstar over the 1.6 and 2.4 GHz bands,
+    dismissed as moot because DA 26-398 had already dismissed SpaceX's request
+    for those bands. The date is the close of the petition period.
+  src: fcc-d2d-order-2026
+- authority: FCC
+  country: US
+  kind: license-grant
+  file_number: SAT-LOA-20250916-00282
+  call_sign: S00735
+  document: DA 26-1078
+  action: granted-in-part
+  date: 2026-10-06
+  satellites: 15000
+  scope: >-
+    Authorization and Order by the Space Bureau and the Wireless
+    Telecommunications Bureau. Authorises 15,000 satellites in nine shells to
+    provide supplemental coverage from space and mobile-satellite service in
+    the United States, mobile-satellite and direct-to-cell service outside it,
+    and fixed-satellite backhaul and TT&C. Defers 2020-2025 MHz in the United
+    States, 20.2-21.2 and 30.0-31.0 GHz, and the rest of the 1429-2690 MHz
+    range requested abroad. Operations in the 2 GHz, AWS-H and AWS-3 bands
+    wait for the second step of the EchoStar transaction (DA 26-471). Surety
+    bond due by 4 November 2026, compliance with ITU Resolutions 8 and 35, and
+    a 15-year term from the first satellite in orbit.
+  milestones:
+  - {fraction: 0.5, count: 7500, due: 2032-10-07, status: pending}
+  - {fraction: 1.0, count: 15000, due: 2035-10-07, status: pending}
+  src: fcc-d2d-order-2026
+
+shells:
+- label: d2d-335
+  status: authorised
+  geometry_kind: unknown
+  altitude_km: 335
+  inclination_deg: 26.0
+  code_status: unknown
+  code_note: >-
+    The grant states altitude and inclination for nine shells and 15,000
+    satellites in total. It gives no plane count, per-shell population or
+    phasing.
+  src: fcc-d2d-order-2026
+- label: d2d-334
+  status: authorised
+  geometry_kind: unknown
+  altitude_km: 334
+  inclination_deg: 32.0
+  code_status: unknown
+  code_note: As for the first shell.
+  src: fcc-d2d-order-2026
+- label: d2d-333
+  status: authorised
+  geometry_kind: unknown
+  altitude_km: 333
+  inclination_deg: 38.0
+  code_status: unknown
+  code_note: As for the first shell.
+  src: fcc-d2d-order-2026
+- label: d2d-331
+  status: authorised
+  geometry_kind: unknown
+  altitude_km: 331
+  inclination_deg: 48.0
+  code_status: unknown
+  code_note: As for the first shell.
+  src: fcc-d2d-order-2026
+- label: d2d-330
+  status: authorised
+  geometry_kind: unknown
+  altitude_km: 330
+  inclination_deg: 53.0
+  code_status: unknown
+  code_note: As for the first shell.
+  src: fcc-d2d-order-2026
+- label: d2d-329
+  status: authorised
+  geometry_kind: unknown
+  altitude_km: 329
+  inclination_deg: 60.0
+  code_status: unknown
+  code_note: As for the first shell.
+  src: fcc-d2d-order-2026
+- label: d2d-328
+  status: authorised
+  geometry_kind: unknown
+  altitude_km: 328
+  inclination_deg: 69.0
+  code_status: unknown
+  code_note: As for the first shell.
+  src: fcc-d2d-order-2026
+- label: d2d-327
+  status: authorised
+  geometry_kind: unknown
+  altitude_km: 327
+  inclination_deg: 76.0
+  code_status: unknown
+  code_note: As for the first shell.
+  src: fcc-d2d-order-2026
+- label: d2d-326
+  status: authorised
+  geometry_kind: unknown
+  altitude_km: 326
+  inclination_deg: 96.87
+  code_status: unknown
+  code_note: As for the first shell.
+  src: fcc-d2d-order-2026
+
+spectrum:
+- L
+- S
+- Ka
+- V
+- E
+- W
+spectrum_detail: >-
+  In the United States, 1695-1710, 1910-1920 and 1990-2000 MHz for
+  supplemental coverage from space, and 2000-2020 and 2180-2200 MHz for
+  mobile-satellite service. Further ranges between 1429 and 2690 MHz outside
+  the United States. Feeder links and TT&C in Ka-, V- and E-band, with W-band
+  uplinks under a waiver.
+isl: unknown
+
+target_completion: 2035-10-07
+target_completion_kind: regulatory-milestone
+
+sources:
+- id: fcc-d2d-order-2026
+  grade: primary
+  kind: fcc-order
+  title: >-
+    FCC Space Bureau and Wireless Telecommunications Bureau, Authorization and
+    Order, DA 26-1078, "Space Exploration Holdings, LLC, For Authority to
+    Launch and Operate the SpaceX NGSO MSS System" (ICFS
+    SAT-LOA-20250916-00282 and SAT-AMD-20251125-00339, Call Sign S00735)
+  url: https://docs.fcc.gov/public/attachments/DA-26-1078A1.pdf
+  date: 2026-10-06
+  retrieved: 2026-12-17
+- id: fcc-d2d-pn-2025
+  grade: primary
+  kind: fcc-public-notice
+  title: >-
+    FCC Space Bureau and Wireless Telecommunications Bureau, Public Notice
+    DA 25-1018, accepting for filing SpaceX's application for an NGSO MSS
+    system and supplemental coverage from space (GN Docket No. 25-340)
+  url: https://docs.fcc.gov/public/attachments/DA-25-1018A1.txt
+  date: 2025-12-05
+  retrieved: 2026-12-17
+
+notes: >-
+  A separate licence from Starlink Gen2, whose satellites already carry
+  SpaceX's first direct-to-cell service.
+  The application was filed by Space Exploration Holdings, LLC; the grant
+  names Space Exploration Technologies Corp. as licensee.
+  Compare the conditions with those of spacex-orbital-data-center, granted
+  seven weeks later by the same bureau. This licence keeps the part 25 terms:
+  a surety bond, half the satellites in six years and all of them in nine.
+  Two grants of the same year can therefore carry very different commitments.
+  Provenance gap: the application and its technical narrative have not been
+  read, so the population and plane structure of the nine shells are unknown.
+added: 2026-12
+verified: 2026-12-17
+contributor: Juan A. Fraire (Inria)

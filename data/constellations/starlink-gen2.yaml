@@ -35,14 +35,21 @@ filing:
 
 counts:
   launched:
-    value: 12612
-    asof: 2026-07
-    src: york-ietf126
+    value: 13122
+    asof: 2026-12-14
+    src: mcdowell-starlink
     note: >-
-      Family-level figure: cumulative Starlink launches across Gen1 and Gen2,
-      including deorbited and failed spacecraft. Launch reporting does not
-      split the two authorisations, so this cannot be attributed to Gen2
-      alone. Recorded here rather than duplicated on starlink-gen1.
+      Family-level figure: cumulative Starlink launches of every generation,
+      including deorbited and failed spacecraft, but not the V3 mass
+      simulators. The tracker groups satellites by hardware, and some it
+      counts as Gen1 fly under the Gen2 licence, so the figure cannot be
+      attributed to Gen2 alone. Recorded here rather than duplicated on
+      starlink-gen1.
+  in_orbit:
+    value: 11153
+    asof: 2026-12-14
+    src: mcdowell-starlink
+    note: Family-level figure, as above.
   licensed:
     value: 15000
     asof: 2026-01-09
@@ -203,6 +210,15 @@ sources:
   url: https://docs.fcc.gov/public/attachments/DA-26-36A1.pdf
   date: 2026-01-09
   retrieved: 2026-07-29
+- id: mcdowell-starlink
+  grade: secondary
+  kind: tracker
+  title: >-
+    Jonathan McDowell, "Jonathan's Space Report" launch statistics for
+    Starlink, planet4589.org, CC-BY
+  url: https://planet4589.org/space/con/star/stats.html
+  date: 2026-12-14
+  retrieved: 2026-12-17
 - id: york-ietf126
   grade: secondary
   kind: presentation
@@ -235,6 +251,9 @@ notes: >-
   the ITU detail is recorded on starlink-gen1. No ITU network has yet been
   identified that corresponds specifically to the Gen2 authorisation, which is
   itself worth resolving.
+  The next-generation direct-to-device satellites have their own licence and
+  their own record, starlink-d2d. The direct-to-cell service carried by the
+  Gen2 satellites stays here.
   This record is the registry's worked example of an envelope authorisation.
   Three of its four shell entries are geometry_kind envelope or unknown and
   emit no constellation code, because DA 26-36 bounds the geometry rather than

@@ -36,9 +36,13 @@ filing:
 
 counts:
   launched:
-    value: 9
-    asof: 2026-07
-    src: york-ietf126
+    value: 13
+    asof: 2026-08-05
+    src: bbreakfast-ast-2026
+    note: >-
+      BlueBird satellites only. The same report says one of them was left in
+      the wrong orbit by its launcher and burned up, so fewer are in orbit.
+      BlueWalker 3, the 2022 test satellite, is not included.
   licensed:
     value: 248
     asof: 2026-04-21
@@ -181,6 +185,14 @@ sources:
   url: https://planet4589.org/space/con/conlist.html
   date: 2026-07-25
   retrieved: 2026-07-30
+- id: bbreakfast-ast-2026
+  grade: secondary
+  kind: trade-press
+  title: >-
+    Broadband Breakfast, "3 More AST SpaceMobile Satellites Launched"
+  url: https://broadbandbreakfast.com/3-more-ast-spacemobile-satellites-launched/
+  date: 2026-08-07
+  retrieved: 2026-12-17
 - id: york-ietf126
   grade: secondary
   kind: presentation

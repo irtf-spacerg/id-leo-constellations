@@ -39,9 +39,13 @@ filing_absent: >-
 
 counts:
   launched:
-    value: 239
-    asof: 2026-07
-    src: york-ietf126
+    value: 276
+    asof: 2026-12-14
+    src: mcdowell-conlist
+  in_orbit:
+    value: 276
+    asof: 2026-12-14
+    src: mcdowell-conlist
   announced:
     value: 15000
     asof: 2026-07
@@ -91,11 +95,20 @@ launch:
   - Long March 8
   - Long March 12
   cadence: >-
-    Roughly 240 satellites in two years against a stated target of 15,000 by
-    2030. The implied required rate is the interesting number here.
-  src: york-ietf126
+    276 satellites in 28 months against a stated target of 15,000 by 2030.
+    The implied required rate is the interesting number here.
+  src: mcdowell-conlist
 
 sources:
+- id: mcdowell-conlist
+  grade: secondary
+  kind: tracker
+  title: >-
+    Jonathan McDowell, "Jonathan's Space Report" constellation list
+    (enormous constellations, more than 1,000 satellites), planet4589.org, CC-BY
+  url: https://planet4589.org/space/con/conlist.html
+  date: 2026-12-14
+  retrieved: 2026-12-17
 - id: york-ietf126
   grade: secondary
   kind: presentation
@@ -142,7 +155,7 @@ notes: >-
   outside the eighteen-month download window when the filing was most likely
   made.
   ASK THE LIST. This is a good first question to put to space@irtf.org once
-  the registry is announced: a working constellation of 239 satellites whose
+  the registry is announced: a working constellation of 276 satellites whose
   ITU identity we cannot find is exactly the kind of gap a group is better at
   closing than an individual.
   This record is the registry's worked example of the non-US jurisdiction

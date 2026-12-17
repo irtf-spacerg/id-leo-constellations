@@ -11,8 +11,9 @@
 # Delete every line you cannot source. An empty field is better than a
 # laundered one.
 #
-# THE ONE RULE: any field asserting a fact carries `src:` naming an entry in
-# `sources:` below. CI rejects dangling references and unsourced counts.
+# THE ONE RULE: every count, filing, regulatory act and shell carries `src:`
+# naming an entry in `sources:` below. CI rejects dangling references and
+# unsourced counts.
 #
 # Field reference, allowed values and evidence grading: data/README.md
 
@@ -68,7 +69,8 @@ counts:
     value: 0
     asof: 2026-07
     src: source-id
-  licensed:                      # granted by a regulator (subset of filed)
+  licensed:                      # granted by a national regulator (subset of
+                                 # filed); never an ITU filing or a contract
     value: 0
     asof: 2026-07
     src: source-id
@@ -91,7 +93,8 @@ regulatory:
   country: US
   kind: license-grant            # application | amendment | license-grant |
                                  # modification | waiver | public-notice |
-                                 # petition | comment | denial | termination
+                                 # petition | comment | denial | termination |
+                                 # transfer | procurement
   file_number: SAT-LOA-00000000-00000
   call_sign: S0000
   document: FCC 00-00

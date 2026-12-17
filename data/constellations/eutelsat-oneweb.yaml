@@ -41,9 +41,13 @@ filing:
 
 counts:
   launched:
-    value: 660
-    asof: 2026-07
-    src: york-ietf126
+    value: 692
+    asof: 2026-12-14
+    src: mcdowell-conlist
+  in_orbit:
+    value: 686
+    asof: 2026-12-14
+    src: mcdowell-conlist
   licensed:
     value: 716
     asof: 2023-04-28
@@ -197,6 +201,15 @@ sources:
   url: https://datatracker.ietf.org/doc/draft-piraux-space-constellation-code/
   date: 2026-07
   retrieved: 2026-07-29
+- id: mcdowell-conlist
+  grade: secondary
+  kind: tracker
+  title: >-
+    Jonathan McDowell, "Jonathan's Space Report" constellation list
+    (enormous constellations, more than 1,000 satellites), planet4589.org, CC-BY
+  url: https://planet4589.org/space/con/conlist.html
+  date: 2026-12-14
+  retrieved: 2026-12-17
 - id: york-ietf126
   grade: secondary
   kind: presentation
@@ -226,19 +239,19 @@ discrepancies:
   claimed_by: york-ietf126
   registry_value: '716 licensed; 6,372 requested and deferred'
   note: >-
-    The deck's 660 launched is consistent. Its "528 (Next)" refers to Eutelsat
-    Next, an announced successor system that needs its own record and does not
-    yet have one. What neither the deck nor most coverage mentions is the
-    deferred request for 6,372 satellites, which is nearly nine times the
-    authorised constellation and is the single largest unremarked number found
-    in this pass.
+    The deck's 660 launched was right in July; a further 32 went up late in
+    2026. Its "528 (Next)" refers to Eutelsat Next, a successor system with
+    its own record, eutelsat-next. What neither the deck nor most coverage
+    mentions is the deferred request for 6,372 satellites, which is nearly
+    nine times the authorised constellation and is the single largest
+    unremarked number found in this pass.
 
 notes: >-
   Provenance gap: the UK authorisation held by WorldVu Satellites Limited has
   not been retrieved, so the licensed figure recorded here is strictly the
   number for which US market access is granted.
-  Eutelsat Next, the announced successor constellation, is not recorded and
-  needs its own record once a filing or a firm figure can be traced.
+  Eutelsat Next, the successor constellation, has its own record,
+  eutelsat-next.
 added: 2026-07
 verified: 2026-07-29
 contributor: Juan A. Fraire (Inria)

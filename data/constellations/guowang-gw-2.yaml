@@ -34,29 +34,26 @@ filing:
 
 counts:
   launched:
-    value: 216
-    asof: 2026-07
-    src: york-ietf126
+    value: 297
+    asof: 2026-12-14
+    src: mcdowell-conlist
     note: >-
-      Family-level figure across both Guowang networks. Launch reporting does
-      not split them.
-  licensed:
-    value: 1728
-    asof: 2025-11-07
-    src: itu-ific-3064
-    note: >-
-      Notified to the ITU for recording in the Master International Frequency
-      Register. The orbit table of BR IFIC 3064 lists 48 planes of 36
-      satellites at 1,145 km, 50 degrees, for notice 125500219. Recorded as
-      licensed because notification is the stage at which an administration
-      declares assignments actually to be brought into use, which is the
-      closest ITU analogue to a national authorisation.
+      Family-level figure across both Guowang networks, which this registry
+      does not split.
+  in_orbit:
+    value: 292
+    asof: 2026-12-14
+    src: mcdowell-conlist
+    note: Family-level figure, as above.
   filed:
     value: 6912
     asof: 2023-05-16
     src: spacenews-guowang-2026
     note: >-
-      The figure in the coordination request, as reported. CR/C 5486 M2 was
+      The figure in the coordination request, as reported. The later
+      notification declares 1,728 (see itu: below). A notification is still a
+      filing, so it is not recorded as licensed; no Chinese authorisation
+      stating a satellite count has been found. CR/C 5486 M2 was
       published in BR IFIC 2996, which is outside the downloadable window, so
       this one number could not be confirmed against the ITU publication and
       remains secondary.
@@ -103,10 +100,10 @@ launch:
   - Long March 12
   - Long March 6A
   cadence: >-
-    Roughly 216 satellites in about 18 months across both networks, against a
-    notified 1,728 for this one and a coordination request several times
-    larger. Reporting notes an intent to accelerate.
-  src: york-ietf126
+    297 satellites in two years across both networks, against a notified
+    1,728 for this one and a coordination request several times larger.
+    Reporting notes an intent to accelerate.
+  src: mcdowell-conlist
 
 sources:
 - id: itu-snl-gw-2
@@ -135,6 +132,15 @@ sources:
   url: https://spacenews.com/china-adds-new-satellites-to-guowang-constellation-eyes-accelerated-launch-rate/
   date: 2026
   retrieved: 2026-07-29
+- id: mcdowell-conlist
+  grade: secondary
+  kind: tracker
+  title: >-
+    Jonathan McDowell, "Jonathan's Space Report" constellation list
+    (enormous constellations, more than 1,000 satellites), planet4589.org, CC-BY
+  url: https://planet4589.org/space/con/conlist.html
+  date: 2026-12-14
+  retrieved: 2026-12-17
 - id: york-ietf126
   grade: secondary
   kind: presentation

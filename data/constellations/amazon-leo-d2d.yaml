@@ -13,10 +13,11 @@ system_class: direct-to-device
 status: filed
 status_detail: >-
   Application filed with the FCC on 24 July 2026 for up to 5,105 satellites,
-  using the L- and S-band spectrum held by Globalstar, whose acquisition by
-  Amazon was announced in April 2026 and is expected to close in 2027. No
-  grant. Service stated as no earlier than 2028.
-status_asof: 2026-07
+  using the L- and S-band spectrum held by Globalstar. Accepted for filing on
+  18 August 2026; no grant. The FCC approved Amazon's acquisition of
+  Globalstar on 27 October 2026, and it is expected to close in 2027. Service
+  stated as no earlier than 2028.
+status_asof: 2026-12
 services:
 - direct-to-device
 - voice
@@ -63,6 +64,21 @@ regulatory:
     to unmodified 4G and 5G handsets no earlier than 2028 are press-reported
     and are not stated in Schedule S.
   src: fcc-sat-loa-20260601-00224
+- authority: FCC
+  country: US
+  kind: public-notice
+  file_number: SAT-LOA-20260601-00224
+  call_sign: S00917
+  document: DA 26-866
+  action: pending
+  date: 2026-08-18
+  scope: >-
+    Space Bureau accepts the application for filing. It describes 5,105
+    satellites between 510 and 580 km, with MSS at 1610-1618.725 MHz and
+    2483.5-2500 MHz inside the United States, a wider set of bands outside it,
+    and optical inter-satellite links. The pleading cycle closed on
+    5 October 2026.
+  src: fcc-amazon-d2d-pn-2026
 
 shells:
 - label: d2d-510-580
@@ -74,8 +90,9 @@ shells:
     satellite for a 5,105-satellite system, so those fields carry no usable
     geometry. The parameters are in a separate attachment, "Amazon Leo D2D
     Application - Orbital Parameters Attachment.zip", which has not been
-    opened. The 510-580 km altitude range is press-reported. No inclination,
-    plane count or per-plane population is traced to the filing.
+    opened. DA 26-866 gives altitudes of 510 to 580 km "at various
+    inclinations". No inclination, plane count or per-plane population is
+    traced to the filing.
   src: fcc-sat-loa-20260601-00224
 
 spectrum:
@@ -88,7 +105,7 @@ spectrum_detail: >-
   first record in the registry where the spectrum rationale is an
   acquisition and not a processing round: Amazon is buying the spectrum
   position along with the operator that holds it.
-isl: unknown
+isl: optical-planned
 
 target_completion_kind: operator-target
 
@@ -103,6 +120,26 @@ sources:
   url: https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-LOA-20260601-00224
   date: 2026-07-24
   retrieved: 2026-08-03
+- id: fcc-amazon-d2d-pn-2026
+  grade: primary
+  kind: fcc-public-notice
+  title: >-
+    FCC Space Bureau, Public Notice DA 26-866, "Space Bureau Accepts for
+    Filing Application of Amazon Leo for NGSO D2D System" (ICFS
+    SAT-LOA-20260601-00224, Call Sign S00917)
+  url: https://docs.fcc.gov/public/attachments/DA-26-866A1.txt
+  date: 2026-08-18
+  retrieved: 2026-12-17
+- id: fcc-globalstar-transfer-2026
+  grade: primary
+  kind: fcc-order
+  title: >-
+    FCC, Order, DA 26-1160, "Applications of Globalstar, Inc., and Amazon.com,
+    Inc., for Consent to Assign and Transfer Control of Authorizations" (GN
+    Docket No. 26-134)
+  url: https://docs.fcc.gov/public/attachments/DA-26-1160A1.pdf
+  date: 2026-10-27
+  retrieved: 2026-12-17
 - id: viasat-amazon-d2d-2026
   grade: secondary
   kind: trade-press
@@ -141,10 +178,10 @@ notes: >-
   not been opened, and the public version of Exhibit C (technical attachment
   and ODAR) has not been read. A confidential version of Exhibit C is
   withheld, so some technical detail will not become public.
-  This record and globalstar-c3 will need reconciling if the Amazon
-  acquisition of Globalstar completes: two systems, one spectrum position, one
-  eventual owner. Whether the D2D constellation supersedes the C-3 plan or
-  runs alongside it is not yet stated anywhere this registry has found.
+  The FCC approved the transfer of Globalstar's authorisations to Amazon on
+  27 October 2026 (DA 26-1160); that approval does not act on this
+  application. DA 26-866 says Amazon intends to combine this system with the
+  HIBLEO systems and C-3, so it runs alongside them.
 added: 2026-07
-verified: 2026-08-03
+verified: 2026-12-17
 contributor: Dan York (Internet Society), via correspondence

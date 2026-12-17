@@ -38,7 +38,9 @@ RUNGS = [
     ("announced", "Announced, no filing identified"),
 ]
 RUNG_NOTE = {
-    "in_orbit": "Hardware exists and is operating.",
+    "in_orbit": "Hardware has flown. The count is satellites in orbit, working "
+                "or not, or satellites launched where a record has no in-orbit "
+                "figure.",
     "licensed": "A regulator has granted authority, normally with deployment "
                 "milestones behind it. The FCC's 2026 part 100 rules can "
                 "waive the surety bond.",
@@ -46,7 +48,8 @@ RUNG_NOTE = {
                         "granted in part, deferred or denied, and several in "
                         "this registry already have been.",
     "itu_notified": "The administration has declared assignments to be "
-                    "brought into use. The strongest ITU step.",
+                    "brought into use. The strongest ITU step, and still a "
+                    "filing.",
     "itu_coordination": "Spectrum priority is being staked out. No commitment "
                         "to deploy and no national grant identified.",
     "itu_api": "The first and weakest ITU step. Confers no coordination "
@@ -55,6 +58,9 @@ RUNG_NOTE = {
                  "registry could find.",
 }
 GRANTED = {"granted", "granted-in-part"}
+# Acts that can be granted without authorising a single satellite: a public
+# contract to build a system, or consent to a change of licensee.
+NOT_AN_AUTHORISATION = {"procurement", "transfer"}
 
 
 def load():
@@ -99,11 +105,14 @@ def classify(rec):
     if launched is None:
         launched = count(rec, "launched")
 
-    if rec.get("status") in ("operational", "deploying", "demonstrator"):
+    # A demonstrator does not qualify: one test article would otherwise hide
+    # the application, or the missing filing, of the system behind it.
+    if rec.get("status") in ("operational", "deploying"):
         # Report what is up. The paper figure sits in the totals below; the
         # gap between the two is the point of the whole exercise.
         return "in_orbit", launched
-    if any(a.get("action") in GRANTED for a in acts):
+    if any(a.get("action") in GRANTED
+           and a.get("kind") not in NOT_AN_AUTHORISATION for a in acts):
         return "licensed", lic
     if any(a.get("action") == "pending" for a in acts):
         return "national_pending", filed

@@ -34,12 +34,16 @@ filing:
 counts:
   launched:
     value: 12
-    asof: 2026-07
-    src: york-ietf126
+    asof: 2026-12-14
+    src: mcdowell-lynk
     note: >-
-      Exceeds the ten satellites authorised under DA 22-969. The difference is
-      presumably covered by earlier experimental or special temporary
-      authority, or by non-US licensing, neither of which has been checked.
+      Exceeds the ten satellites authorised under DA 22-969 because it
+      includes four test payloads flown on cargo Dragon missions from 2018 to
+      2020, before that licence. All four have re-entered.
+  in_orbit:
+    value: 8
+    asof: 2026-12-14
+    src: mcdowell-lynk
   licensed:
     value: 10
     asof: 2022-09-16
@@ -101,7 +105,7 @@ spectrum_detail: >-
   29.9-30.0 GHz; backup TT&C at 2200-2290 and 2025-2110 MHz.
 isl: none
 
-first_launch: 2022
+first_launch: 2018-12
 launch:
   providers:
   - SpaceX
@@ -129,6 +133,15 @@ sources:
   url: https://www.satellitetoday.com/connectivity/2025/05/01/fcc-approves-lynk-direct-to-device-service-in-guam-with-docomo/
   date: 2025-05-01
   retrieved: 2026-07-29
+- id: mcdowell-lynk
+  grade: secondary
+  kind: tracker
+  title: >-
+    Jonathan McDowell, "Jonathan's Space Report" launch statistics for Lynk,
+    planet4589.org, CC-BY
+  url: https://planet4589.org/space/con/lynk/stats.html
+  date: 2026-12-14
+  retrieved: 2026-12-17
 - id: york-ietf126
   grade: secondary
   kind: presentation
@@ -155,15 +168,15 @@ discrepancies:
   claimed_by: york-ietf126
   registry_value: '12 launched against 10 authorised'
   note: >-
-    Recorded as-is, with the inconsistency visible. Resolving it needs a check
-    of Lynk's experimental and special temporary authority grants in ELS, which
-    has not been done.
+    Explained by the launch record: four of the twelve were test payloads
+    flown before the 2022 licence, and eight have flown since 2021. The
+    experimental authority behind the early ones has not been checked in ELS.
 
 notes: >-
   Provenance gap: the April 2025 modification is recorded from trade press;
   the grant itself has not been retrieved, so it has no file number here.
-  Provenance gap: the 12-launched figure exceeds the 10 authorised and the
-  discrepancy has not been resolved against ELS records.
+  Provenance gap: the experimental authority for the four test payloads of
+  2018 to 2020 has not been looked up in ELS.
   Note for the group: DA 22-969 resolves a petition to deny from Iridium and
   comments from Kuiper and the NRAO. The direct-to-device band is contested by
   incumbents and radio astronomy, which is a spectrum-governance thread worth

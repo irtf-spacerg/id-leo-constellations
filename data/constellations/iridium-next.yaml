@@ -49,15 +49,19 @@ counts:
       replacement satellites, with six in-orbit spares deployed alongside them
       and nine held as ground spares. Whether the FCC counts the ground spares
       against the authorisation has not been checked, so 81 is the upper
-      reading and 75 the number actually flown.
+      reading and 80 the number actually flown.
   launched:
-    value: 75
-    asof: 2019
-    src: york-ietf126
+    value: 80
+    asof: 2026-12-14
+    src: mcdowell-iridium
     note: >-
-      Iridium NEXT satellites launched. The deck's 177 is the cumulative
-      figure across both generations since 1997 and belongs to a
-      first-generation record that does not yet exist.
+      75 launched from 2017 to 2019 and five of the spares in May 2023. The
+      deck's 177 is the cumulative figure across both generations since 1997
+      and belongs to a first-generation record that does not yet exist.
+  in_orbit:
+    value: 80
+    asof: 2026-12-14
+    src: mcdowell-iridium
   filed:
     value: 81
     asof: 2013-12-27
@@ -154,6 +158,15 @@ sources:
   url: https://datatracker.ietf.org/doc/draft-piraux-space-constellation-code/
   date: 2026-07
   retrieved: 2026-07-29
+- id: mcdowell-iridium
+  grade: secondary
+  kind: tracker
+  title: >-
+    Jonathan McDowell, "Jonathan's Space Report" launch statistics for
+    Iridium, planet4589.org, CC-BY
+  url: https://planet4589.org/space/con/iri/stats.html
+  date: 2026-12-14
+  retrieved: 2026-12-17
 - id: york-ietf126
   grade: secondary
   kind: presentation
@@ -168,13 +181,14 @@ discrepancies:
 - field: counts.launched
   claim: '75 planned / 177 launched'
   claimed_by: york-ietf126
-  registry_value: '81 authorised / 75 Iridium NEXT satellites launched'
+  registry_value: '81 authorised / 80 Iridium NEXT satellites launched'
   note: >-
     The deck's two numbers belong to different systems: 75 is the NEXT
-    constellation, 177 is the cumulative total since 1997 across both
-    generations, most of which have re-entered. The slide is explicit about
-    this in its footnote, which is more than most sources manage. The registry
-    handles it structurally by scoping the record to one authorisation.
+    constellation as completed in 2019, 177 is the cumulative total since 1997
+    across both generations, and most of the first has re-entered. The slide
+    is explicit about this in its footnote, which is more than most sources
+    manage. The registry handles it structurally by scoping the record to one
+    authorisation.
 
 notes: >-
   Provenance gap: the shell geometry on this record is sourced entirely to the
