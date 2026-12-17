@@ -1,27 +1,27 @@
 {
- "records": 33,
- "records_counted": 33,
- "records_with_primary_source": 26,
- "total_launched": 14587,
- "total_licensed": 1035753,
- "total_filed": 1648090,
- "total_announced": 19836,
+ "records": 35,
+ "records_counted": 35,
+ "records_with_primary_source": 29,
+ "total_launched": 15403,
+ "total_licensed": 1049051,
+ "total_filed": 1663666,
+ "total_announced": 19894,
  "totals_are_floors": true,
  "records_missing_filed": [
   "amazon-leo-gen2",
-  "globalstar-hibleo",
   "iris2",
   "project-suncatcher",
   "qianfan",
   "starshield",
   "telesat-lightspeed"
  ],
- "note": "Totals are floors, not estimates. They sum only what is recorded and sourced; records with an unrecorded count contribute zero. 7 of 33 records have no filed figure, so total_filed understates by an unknown amount, and a family's licensed total may exceed its filed total for that reason. Superseded records are excluded.",
+ "note": "Totals are floors, not estimates. They sum only what is recorded and sourced; records with an unrecorded count contribute zero. 6 of 35 records have no filed figure, so total_filed understates by an unknown amount, and a family's licensed total may exceed its filed total for that reason. Superseded records are excluded.",
  "filed_by_status": {
-  "filed": 589706,
+  "filed": 584013,
   "deploying": 41744,
-  "licensed": 1005778,
-  "operational": 10862,
+  "licensed": 1026999,
+  "operational": 10910,
+  "announced": 0,
   "demonstrator": 0
  },
  "by_family": {
@@ -62,20 +62,20 @@
    "filed_is_floor": false
   },
   "oneweb": {
-   "records": 1,
+   "records": 2,
    "licensed": 716,
-   "filed": 6372,
+   "filed": 6900,
    "filed_is_floor": false
   },
   "globalstar": {
    "records": 2,
-   "licensed": 48,
-   "filed": 6221,
-   "filed_is_floor": true
+   "licensed": 74,
+   "filed": 6269,
+   "filed_is_floor": false
   },
   "guowang": {
    "records": 2,
-   "licensed": 1728,
+   "licensed": 0,
    "filed": 12992,
    "filed_is_floor": false
   },
@@ -139,6 +139,12 @@
    "filed": 1600,
    "filed_is_floor": false
   },
+  "starlink": {
+   "records": 4,
+   "licensed": 34408,
+   "filed": 149397,
+   "filed_is_floor": false
+  },
   "spacex-orbital-compute": {
    "records": 1,
    "licensed": 1000000,
@@ -155,12 +161,6 @@
    "records": 1,
    "licensed": 0,
    "filed": 88000,
-   "filed_is_floor": false
-  },
-  "starlink": {
-   "records": 3,
-   "licensed": 19408,
-   "filed": 134397,
    "filed_is_floor": false
   },
   "starshield": {

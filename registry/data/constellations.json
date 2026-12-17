@@ -15,8 +15,8 @@
   ],
   "system_class": "direct-to-device",
   "status": "filed",
-  "status_detail": "Application filed with the FCC on 24 July 2026 for up to 5,105 satellites, using the L- and S-band spectrum held by Globalstar, whose acquisition by Amazon was announced in April 2026 and is expected to close in 2027. No grant. Service stated as no earlier than 2028.",
-  "status_asof": "2026-07",
+  "status_detail": "Application filed with the FCC on 24 July 2026 for up to 5,105 satellites, using the L- and S-band spectrum held by Globalstar. Accepted for filing on 18 August 2026; no grant. The FCC approved Amazon's acquisition of Globalstar on 27 October 2026, and it is expected to close in 2027. Service stated as no earlier than 2028.",
+  "status_asof": "2026-12",
   "services": [
    "direct-to-device",
    "voice",
@@ -54,6 +54,18 @@
     "satellites": 5105,
     "scope": "Application for authority to launch and operate a non-geostationary system of 5,105 satellites providing mobile-satellite service, with an estimated operational lifetime of 7 years from launch. Schedule S states frequencies of 1427-2690 MHz in both directions, with the service described as SCS and flagged as non-conforming. Altitudes of 510 to 580 km, the Globalstar L- and S-band allocations specifically, and services to unmodified 4G and 5G handsets no earlier than 2028 are press-reported and are not stated in Schedule S.",
     "src": "fcc-sat-loa-20260601-00224"
+   },
+   {
+    "authority": "FCC",
+    "country": "US",
+    "kind": "public-notice",
+    "file_number": "SAT-LOA-20260601-00224",
+    "call_sign": "S00917",
+    "document": "DA 26-866",
+    "action": "pending",
+    "date": "2026-08-18",
+    "scope": "Space Bureau accepts the application for filing. It describes 5,105 satellites between 510 and 580 km, with MSS at 1610-1618.725 MHz and 2483.5-2500 MHz inside the United States, a wider set of bands outside it, and optical inter-satellite links. The pleading cycle closed on 5 October 2026.",
+    "src": "fcc-amazon-d2d-pn-2026"
    }
   ],
   "shells": [
@@ -62,7 +74,7 @@
     "status": "proposed",
     "geometry_kind": "unknown",
     "code_status": "unknown",
-    "code_note": "Schedule S declares one orbital plane and one simultaneously operating satellite for a 5,105-satellite system, so those fields carry no usable geometry. The parameters are in a separate attachment, \"Amazon Leo D2D Application - Orbital Parameters Attachment.zip\", which has not been opened. The 510-580 km altitude range is press-reported. No inclination, plane count or per-plane population is traced to the filing.",
+    "code_note": "Schedule S declares one orbital plane and one simultaneously operating satellite for a 5,105-satellite system, so those fields carry no usable geometry. The parameters are in a separate attachment, \"Amazon Leo D2D Application - Orbital Parameters Attachment.zip\", which has not been opened. DA 26-866 gives altitudes of 510 to 580 km \"at various inclinations\". No inclination, plane count or per-plane population is traced to the filing.",
     "src": "fcc-sat-loa-20260601-00224"
    }
   ],
@@ -71,7 +83,7 @@
    "S"
   ],
   "spectrum_detail": "Schedule S states a single band pair, 1427-2690 MHz, in both directions, which spans the L- and S-band allocations Globalstar holds. The filing describes the service as SCS and flags it as non-conforming. This is the first record in the registry where the spectrum rationale is an acquisition and not a processing round: Amazon is buying the spectrum position along with the operator that holds it.",
-  "isl": "unknown",
+  "isl": "optical-planned",
   "target_completion_kind": "operator-target",
   "sources": [
    {
@@ -82,6 +94,24 @@
     "url": "https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-LOA-20260601-00224",
     "date": "2026-07-24",
     "retrieved": "2026-08-03"
+   },
+   {
+    "id": "fcc-amazon-d2d-pn-2026",
+    "grade": "primary",
+    "kind": "fcc-public-notice",
+    "title": "FCC Space Bureau, Public Notice DA 26-866, \"Space Bureau Accepts for Filing Application of Amazon Leo for NGSO D2D System\" (ICFS SAT-LOA-20260601-00224, Call Sign S00917)",
+    "url": "https://docs.fcc.gov/public/attachments/DA-26-866A1.txt",
+    "date": "2026-08-18",
+    "retrieved": "2026-12-17"
+   },
+   {
+    "id": "fcc-globalstar-transfer-2026",
+    "grade": "primary",
+    "kind": "fcc-order",
+    "title": "FCC, Order, DA 26-1160, \"Applications of Globalstar, Inc., and Amazon.com, Inc., for Consent to Assign and Transfer Control of Authorizations\" (GN Docket No. 26-134)",
+    "url": "https://docs.fcc.gov/public/attachments/DA-26-1160A1.pdf",
+    "date": "2026-10-27",
+    "retrieved": "2026-12-17"
    },
    {
     "id": "viasat-amazon-d2d-2026",
@@ -110,9 +140,9 @@
     "retrieved": "2026-07-30"
    }
   ],
-  "notes": "Contributed by Dan York on 29 July 2026, having been filed after his IETF 126 survey was presented. The first entry in the registry to come from the community rather than the initial sweep, and the first whose provenance was upgraded by a contributor: Dan supplied the ICFS file number on 3 August 2026, and the count, the band edges and the lifetime now come from Schedule S instead of trade press. Provenance gap: the orbital geometry is in an attachment, \"Amazon Leo D2D Application - Orbital Parameters Attachment.zip\", which has not been opened, and the public version of Exhibit C (technical attachment and ODAR) has not been read. A confidential version of Exhibit C is withheld, so some technical detail will not become public. This record and globalstar-c3 will need reconciling if the Amazon acquisition of Globalstar completes: two systems, one spectrum position, one eventual owner. Whether the D2D constellation supersedes the C-3 plan or runs alongside it is not yet stated anywhere this registry has found.",
+  "notes": "Contributed by Dan York on 29 July 2026, having been filed after his IETF 126 survey was presented. The first entry in the registry to come from the community rather than the initial sweep, and the first whose provenance was upgraded by a contributor: Dan supplied the ICFS file number on 3 August 2026, and the count, the band edges and the lifetime now come from Schedule S instead of trade press. Provenance gap: the orbital geometry is in an attachment, \"Amazon Leo D2D Application - Orbital Parameters Attachment.zip\", which has not been opened, and the public version of Exhibit C (technical attachment and ODAR) has not been read. A confidential version of Exhibit C is withheld, so some technical detail will not become public. The FCC approved the transfer of Globalstar's authorisations to Amazon on 27 October 2026 (DA 26-1160); that approval does not act on this application. DA 26-866 says Amazon intends to combine this system with the HIBLEO systems and C-3, so it runs alongside them.",
   "added": "2026-07",
-  "verified": "2026-08-03",
+  "verified": "2026-12-17",
   "contributor": "Dan York (Internet Society), via correspondence"
  },
  {
@@ -151,9 +181,14 @@
   },
   "counts": {
    "launched": {
-    "value": 398,
-    "asof": "2026-07",
-    "src": "york-ietf126"
+    "value": 474,
+    "asof": "2026-12-14",
+    "src": "mcdowell-conlist"
+   },
+   "in_orbit": {
+    "value": 428,
+    "asof": "2026-12-14",
+    "src": "mcdowell-conlist"
    },
    "licensed": {
     "value": 3232,
@@ -302,6 +337,15 @@
     "url": "https://docs.fcc.gov/public/attachments/DA-26-553A1.pdf",
     "date": "2026-06-05",
     "retrieved": "2026-07-29"
+   },
+   {
+    "id": "mcdowell-conlist",
+    "grade": "secondary",
+    "kind": "tracker",
+    "title": "Jonathan McDowell, \"Jonathan's Space Report\" constellation list (enormous constellations, more than 1,000 satellites), planet4589.org, CC-BY",
+    "url": "https://planet4589.org/space/con/conlist.html",
+    "date": "2026-12-14",
+    "retrieved": "2026-12-17"
    },
    {
     "id": "york-ietf126",
@@ -514,9 +558,10 @@
   },
   "counts": {
    "launched": {
-    "value": 9,
-    "asof": "2026-07",
-    "src": "york-ietf126"
+    "value": 13,
+    "asof": "2026-08-05",
+    "src": "bbreakfast-ast-2026",
+    "note": "BlueBird satellites only. The same report says one of them was left in the wrong orbit by its launcher and burned up, so fewer are in orbit. BlueWalker 3, the 2022 test satellite, is not included."
    },
    "licensed": {
     "value": 248,
@@ -650,6 +695,15 @@
     "url": "https://planet4589.org/space/con/conlist.html",
     "date": "2026-07-25",
     "retrieved": "2026-07-30"
+   },
+   {
+    "id": "bbreakfast-ast-2026",
+    "grade": "secondary",
+    "kind": "trade-press",
+    "title": "Broadband Breakfast, \"3 More AST SpaceMobile Satellites Launched\"",
+    "url": "https://broadbandbreakfast.com/3-more-ast-spacemobile-satellites-launched/",
+    "date": "2026-08-07",
+    "retrieved": "2026-12-17"
    },
    {
     "id": "york-ietf126",
@@ -1566,6 +1620,107 @@
   "contributor": "Juan A. Fraire (Inria)"
  },
  {
+  "name": "Eutelsat Next",
+  "slug": "eutelsat-next",
+  "family": "oneweb",
+  "operator": "WorldVu Satellites Limited",
+  "parent": "Eutelsat Group",
+  "country": "GB",
+  "jurisdiction": [
+   "FR"
+  ],
+  "system_class": "broadband",
+  "status": "filed",
+  "status_detail": "Successor to the OneWeb constellation. A petition for US market access for 528 satellites was accepted for filing by the FCC on 18 September 2026 and is pending.",
+  "status_asof": "2026-12",
+  "services": [
+   "broadband"
+  ],
+  "orbit_regimes": [
+   "LEO"
+  ],
+  "dual_use": "unknown",
+  "filing": {
+   "authority": "FCC",
+   "administration": "F",
+   "file_number": "SAT-PDR-20260615-00239",
+   "call_sign": "S00878",
+   "document": "Report No. SAT-02038",
+   "src": "fcc-eutelsat-next-pn-2026",
+   "note": "The file number is the US market access petition, which is the citable public docket. The FCC describes the constellation as \"French-authorized\"; the French decision and the ITU filing behind it have not been identified."
+  },
+  "counts": {
+   "filed": {
+    "value": 528,
+    "asof": "2026-09-18",
+    "src": "fcc-eutelsat-next-pn-2026",
+    "note": "Recorded as filed only. The notice calls the constellation \"French-authorized\" without saying what the French act covers or for how many satellites, so no licensed count is recorded until it is found."
+   }
+  },
+  "regulatory": [
+   {
+    "authority": "FCC",
+    "country": "US",
+    "kind": "application",
+    "file_number": "SAT-PDR-20260615-00239",
+    "call_sign": "S00878",
+    "action": "pending",
+    "date": "2026-07-06",
+    "satellites": 528,
+    "scope": "Petition for declaratory ruling seeking US market access for the constellation, in Ku- and Ka-band.",
+    "src": "fcc-eutelsat-next-pn-2026"
+   },
+   {
+    "authority": "FCC",
+    "country": "US",
+    "kind": "public-notice",
+    "file_number": "SAT-PDR-20260615-00239",
+    "call_sign": "S00878",
+    "document": "Report No. SAT-02038",
+    "action": "pending",
+    "date": "2026-09-18",
+    "scope": "Space Bureau accepts the petition for filing.",
+    "src": "fcc-eutelsat-next-pn-2026"
+   }
+  ],
+  "shells": [
+   {
+    "label": "next-1220",
+    "status": "proposed",
+    "geometry_kind": "walker",
+    "altitude_km": 1220,
+    "inclination_deg": 60.0,
+    "planes": 24,
+    "sats_per_plane": 22,
+    "satellites": 528,
+    "code_status": "unknown",
+    "code_note": "Altitude, inclination, planes and satellites per plane are all in the notice. It gives neither the phasing factor nor the plane spacing, so no code is recorded.",
+    "src": "fcc-eutelsat-next-pn-2026"
+   }
+  ],
+  "spectrum": [
+   "Ku",
+   "Ka"
+  ],
+  "spectrum_detail": "10.7-12.7, 17.8-18.6, 18.8-19.3 and 19.7-20.2 GHz (space-to-Earth); 13.75-14.5, 27.5-29.1 and 29.5-30.0 GHz (Earth-to-space).",
+  "isl": "unknown",
+  "sources": [
+   {
+    "id": "fcc-eutelsat-next-pn-2026",
+    "grade": "primary",
+    "kind": "fcc-public-notice",
+    "title": "FCC Space Bureau, Public Notice Report No. SAT-02038, \"Applications Accepted for Filing\" (ICFS SAT-PDR-20260615-00239, Call Sign S00878)",
+    "url": "https://docs.fcc.gov/public/attachments/DOC-425160A1.pdf",
+    "date": "2026-09-18",
+    "retrieved": "2026-12-17"
+   }
+  ],
+  "notes": "A separate system from eutelsat-oneweb, with its own filing, orbit and administration: OneWeb is authorised by the United Kingdom, and this constellation is described as authorised by France. Provenance gap: the petition, the French authorisation and the ITU filing have not been read.",
+  "added": "2026-12",
+  "verified": "2026-12-17",
+  "contributor": "Juan A. Fraire (Inria)"
+ },
+ {
   "name": "Eutelsat OneWeb",
   "slug": "eutelsat-oneweb",
   "family": "oneweb",
@@ -1604,9 +1759,14 @@
   },
   "counts": {
    "launched": {
-    "value": 660,
-    "asof": "2026-07",
-    "src": "york-ietf126"
+    "value": 692,
+    "asof": "2026-12-14",
+    "src": "mcdowell-conlist"
+   },
+   "in_orbit": {
+    "value": 686,
+    "asof": "2026-12-14",
+    "src": "mcdowell-conlist"
    },
    "licensed": {
     "value": 716,
@@ -1735,6 +1895,15 @@
     "retrieved": "2026-07-29"
    },
    {
+    "id": "mcdowell-conlist",
+    "grade": "secondary",
+    "kind": "tracker",
+    "title": "Jonathan McDowell, \"Jonathan's Space Report\" constellation list (enormous constellations, more than 1,000 satellites), planet4589.org, CC-BY",
+    "url": "https://planet4589.org/space/con/conlist.html",
+    "date": "2026-12-14",
+    "retrieved": "2026-12-17"
+   },
+   {
     "id": "york-ietf126",
     "grade": "secondary",
     "kind": "presentation",
@@ -1757,10 +1926,10 @@
     "claim": "660 launched; 528 (Next) planned",
     "claimed_by": "york-ietf126",
     "registry_value": "716 licensed; 6,372 requested and deferred",
-    "note": "The deck's 660 launched is consistent. Its \"528 (Next)\" refers to Eutelsat Next, an announced successor system that needs its own record and does not yet have one. What neither the deck nor most coverage mentions is the deferred request for 6,372 satellites, which is nearly nine times the authorised constellation and is the single largest unremarked number found in this pass."
+    "note": "The deck's 660 launched was right in July; a further 32 went up late in 2026. Its \"528 (Next)\" refers to Eutelsat Next, a successor system with its own record, eutelsat-next. What neither the deck nor most coverage mentions is the deferred request for 6,372 satellites, which is nearly nine times the authorised constellation and is the single largest unremarked number found in this pass."
    }
   ],
-  "notes": "Provenance gap: the UK authorisation held by WorldVu Satellites Limited has not been retrieved, so the licensed figure recorded here is strictly the number for which US market access is granted. Eutelsat Next, the announced successor constellation, is not recorded and needs its own record once a filing or a firm figure can be traced.",
+  "notes": "Provenance gap: the UK authorisation held by WorldVu Satellites Limited has not been retrieved, so the licensed figure recorded here is strictly the number for which US market access is granted. Eutelsat Next, the successor constellation, has its own record, eutelsat-next.",
   "added": "2026-07",
   "verified": "2026-07-29",
   "contributor": "Juan A. Fraire (Inria)"
@@ -1775,15 +1944,15 @@
    "AST-NG-C-3"
   ],
   "operator": "Globalstar France SAS",
-  "parent": "Globalstar, Inc. (acquisition by Amazon.com, Inc. filed with the FCC 26 May 2026; pleading cycle open as of June 2026)",
+  "parent": "Globalstar, Inc. (acquisition by Amazon.com, Inc. approved by the FCC on 27 October 2026; closing expected in 2027)",
   "country": "US",
   "jurisdiction": [
    "FR"
   ],
   "system_class": "direct-to-device",
-  "status": "filed",
-  "status_detail": "Licensed by France and notified to the ITU. US market access is sought through a pending petition for declaratory ruling, not a US licence, so the system has no FCC authorisation. Nothing launched.",
-  "status_asof": "2026-07",
+  "status": "licensed",
+  "status_detail": "Licensed by France and notified to the ITU. The FCC granted US market access on 8 October 2026, on a petition for declaratory ruling, which is access for a French-licensed system and not a US licence. Nothing launched.",
+  "status_asof": "2026-12",
   "services": [
    "voice",
    "messaging",
@@ -1802,7 +1971,7 @@
    "call_sign": "S3233",
    "document": "Petition for Declaratory Ruling Granting Access to the U.S. Market for the Globalstar-C3 MSS System; ITU network AST-NG-C-3",
    "src": "fcc-globalstar-amazon-2026",
-   "note": "Two instruments, deliberately not conflated. The ITU network AST-NG-C-3 is notified by France and is recorded under itu: below. The file number here is the US market access petition, which is what makes the system visible in a searchable national docket. `authority` is \"other\" because the licensing administration is France and the registry's authority enum has no French satellite regulator entry; the French decision itself has not been retrieved."
+   "note": "Two instruments, deliberately not conflated. The ITU network AST-NG-C-3 is notified by France and is recorded under itu: below. The file number here is the US market access petition, which is what makes the system visible in a searchable national docket. `authority` is \"other\" because the licensing administration is France and the registry's authority enum has no French satellite regulator entry; the French decision itself has not been retrieved. The FCC's own documents disagree on the call sign: S3233 in DA 26-550, S3223 in DA 26-1160."
   },
   "counts": {
    "licensed": {
@@ -1838,8 +2007,19 @@
     "action": "pending",
     "date": "2025-02-14",
     "satellites": 48,
-    "scope": "Petition for declaratory ruling seeking access to the US market for the Globalstar-C3 MSS system. Accepted for filing and placed on public notice (Report No. SAT-01923). Still pending as of June 2026.",
+    "scope": "Petition for declaratory ruling seeking access to the US market for the Globalstar-C3 MSS system. Accepted for filing and placed on public notice (Report No. SAT-01923).",
     "src": "fcc-globalstar-amazon-2026"
+   },
+   {
+    "authority": "FCC",
+    "country": "US",
+    "kind": "license-grant",
+    "file_number": "SAT-PDR-20250214-00047",
+    "action": "granted",
+    "date": "2026-10-08",
+    "satellites": 48,
+    "scope": "US market access for the C-3 system of 48 satellites licensed by France, by grant stamp on SAT-PDR-20250214-00047 and SAT-APL-20260521-00205. The grant stamp has not been retrieved; this entry records it as cited in DA 26-1160.",
+    "src": "fcc-globalstar-transfer-2026"
    },
    {
     "authority": "FCC",
@@ -1851,6 +2031,16 @@
     "date": "2026-05-26",
     "scope": "Application by Globalstar and Amazon for consent to assign and transfer control of all Globalstar space station, earth station and section 214 authorisations to Amazon. Accepted for filing 4 June 2026; petitions to deny due 6 July 2026.",
     "src": "fcc-globalstar-amazon-2026"
+   },
+   {
+    "authority": "FCC",
+    "country": "US",
+    "kind": "transfer",
+    "document": "DA 26-1160, GN Docket No. 26-134",
+    "action": "granted",
+    "date": "2026-10-27",
+    "scope": "Order approving the assignment and transfer of control of Globalstar's authorisations to Amazon, extended expressly to the C-3 market access grant.",
+    "src": "fcc-globalstar-transfer-2026"
    }
   ],
   "itu": [
@@ -1888,6 +2078,15 @@
     "retrieved": "2026-07-29"
    },
    {
+    "id": "fcc-globalstar-transfer-2026",
+    "grade": "primary",
+    "kind": "fcc-order",
+    "title": "FCC, Order, DA 26-1160, \"Applications of Globalstar, Inc., and Amazon.com, Inc., for Consent to Assign and Transfer Control of Authorizations\" (GN Docket No. 26-134)",
+    "url": "https://docs.fcc.gov/public/attachments/DA-26-1160A1.pdf",
+    "date": "2026-10-27",
+    "retrieved": "2026-12-17"
+   },
+   {
     "id": "itu-snl-ast-ng-c-3",
     "grade": "primary",
     "kind": "itu-filing",
@@ -1910,8 +2109,8 @@
     "kind": "tracker",
     "title": "Jonathan McDowell, \"Jonathan's Space Report\" constellation list (enormous constellations, more than 1,000 satellites), planet4589.org",
     "url": "https://planet4589.org/space/con/conlist.html",
-    "date": "2026-07-25",
-    "retrieved": "2026-07-30"
+    "date": "2026-12-14",
+    "retrieved": "2026-12-17"
    },
    {
     "id": "york-ietf126",
@@ -1929,12 +2128,12 @@
     "claim": "1,946 satellites (C-3)",
     "claimed_by": "york-ietf126",
     "registry_value": "48 satellites as the FCC describes the system; 6,221 declared in the ITU notification that backs it",
-    "note": "Three numbers for one system, all now documented. The FCC, in a public notice issued six weeks before the talk, calls this \"the Globalstar C-3 MSS system of 48 NGSO satellites, licensed by the Republic of France ... pursuant to its AST-NG-C-3 filing at the ITU\". Read the AST-NG-C-3 filing and it declares 6,221 satellites across 401 planes. So the same instrument supports a 48-satellite operational plan and a 6,221-satellite international declaration, a ratio of about 130 to 1. The slide's 1,946 matches neither and its origin is still unknown. This record is the registry's cleanest measurement of a general effect: ITU declarations are envelopes staked out for coordination priority, and reading them as deployment intentions overstates by orders of magnitude. Any aggregate that sums ITU-declared figures alongside nationally licensed ones is adding numbers that do not mean the same thing."
+    "note": "Three numbers for one system, all now documented. The FCC, in a public notice issued six weeks before the talk, calls this \"the Globalstar C-3 MSS system of 48 NGSO satellites, licensed by the Republic of France ... pursuant to its AST-NG-C-3 filing at the ITU\". Read the AST-NG-C-3 filing and it declares 6,221 satellites across 401 planes. So the same instrument supports a 48-satellite operational plan and a 6,221-satellite international declaration, a ratio of about 130 to 1. The slide's 1,946 matches neither. The same total appears in McDowell's list, as the sum of five shells between 485 and 700 km under \"Globalstar3\"; the filing behind those shells has not been identified. This record is the registry's cleanest measurement of a general effect: ITU declarations are envelopes staked out for coordination priority, and reading them as deployment intentions overstates by orders of magnitude. Any aggregate that sums ITU-declared figures alongside nationally licensed ones is adding numbers that do not mean the same thing."
    }
   ],
-  "notes": "Globalstar's operational second-generation service is a separate system and has its own record, globalstar-hibleo. The deck's \"97 launched\" and \"~85 planned\" belong there, not here. This record is also the registry's worked example of the flag-of-convenience pattern: a US operator's constellation licensed by a European administration and reaching the US market through a declaratory ruling rather than a licence. It is why `country` and `jurisdiction` are separate fields. Provenance gap: the French authorisation has not been retrieved, so the 48-satellite figure rests on the FCC's description of it rather than on the French decision itself.",
+  "notes": "Globalstar's operational second-generation service is a separate system and has its own record, globalstar-hibleo. The deck's \"97 launched\" and \"~85 planned\" belong there, not here. This record is also the registry's worked example of the flag-of-convenience pattern: a US operator's constellation licensed by a European administration and reaching the US market through a declaratory ruling rather than a licence. It is why `country` and `jurisdiction` are separate fields. Provenance gap: the FCC grant stamp of 8 October 2026 has not been retrieved, so its milestones and conditions are not recorded. Trade press adds six in-orbit spares to the 48 satellites. Provenance gap: the French authorisation has not been retrieved, so the 48-satellite figure rests on the FCC's description of it rather than on the French decision itself.",
   "added": "2026-07",
-  "verified": "2026-07-29",
+  "verified": "2026-12-17",
   "contributor": "Juan A. Fraire (Inria)"
  },
  {
@@ -1947,7 +2146,7 @@
    "Globalstar 2nd generation"
   ],
   "operator": "Globalstar Licensee LLC; GUSA Licensee LLC",
-  "parent": "Globalstar, Inc. (acquisition by Amazon.com, Inc. filed 26 May 2026; pleading cycle open)",
+  "parent": "Globalstar, Inc. (acquisition by Amazon.com, Inc. approved by the FCC on 27 October 2026; closing expected in 2027)",
   "country": "US",
   "jurisdiction": [
    "US",
@@ -1956,7 +2155,7 @@
   "system_class": "direct-to-device",
   "status": "operational",
   "status_detail": "In commercial service, and the backbone of Apple's Emergency SOS. Operates as one system across a US-licensed component (HIBLEO-4) and a France-licensed component (HIBLEO-X) reached through a US market access grant.",
-  "status_asof": "2026-07",
+  "status_asof": "2026-12",
   "services": [
    "voice",
    "messaging",
@@ -1970,21 +2169,42 @@
   "filing": {
    "authority": "FCC",
    "administration": "USA",
-   "document": "Globalstar Licensee LLC space station licence for HIBLEO-4, plus a US market access grant for the France-licensed HIBLEO-X satellites (file numbers not retrieved)",
-   "src": "fcc-globalstar-amazon-2026",
-   "note": "Two authorisations under two administrations operating as one system, as the FCC itself describes it. Neither file number has been retrieved; both are listed in Exhibit A to the Amazon transfer application, which would be the fastest way to get them."
+   "file_number": "SAT-MOD-20230804-00192",
+   "call_sign": "S2115",
+   "document": "DA 24-825",
+   "src": "fcc-globalstar-mod-2024",
+   "note": "The HIBLEO-4 licence. The France-licensed HIBLEO-X satellites reach the US market through a separate grant of 2011 (26 FCC Rcd 3948). Two authorisations under two administrations operating as one system, as the FCC itself describes it."
   },
   "counts": {
    "launched": {
-    "value": 97,
-    "asof": "2026-07",
-    "src": "york-ietf126"
+    "value": 105,
+    "asof": "2026-12-14",
+    "src": "mcdowell-globalstar",
+    "note": "Both generations since 1998: 72 of the first, 12 of them lost in a 1998 launch failure, and 33 of the second, including eight replacement satellites launched in 2026."
+   },
+   "in_orbit": {
+    "value": 93,
+    "asof": "2026-12-14",
+    "src": "mcdowell-globalstar",
+    "note": "Includes 49 retired to a graveyard orbit. The source lists 25 in the operational shell."
+   },
+   "licensed": {
+    "value": 26,
+    "asof": "2024-08-16",
+    "src": "fcc-globalstar-mod-2024",
+    "note": "HIBLEO-4 replacement satellites only. 17 may be deployed now; the last nine wait for an updated orbital debris plan. The French-licensed HIBLEO-X satellites are not included."
+   },
+   "filed": {
+    "value": 48,
+    "asof": "2024-08-16",
+    "src": "fcc-globalstar-mod-2024",
+    "note": "The size of the HIBLEO-4 authorisation before Globalstar asked to reduce it to 26."
    },
    "announced": {
     "value": 85,
     "asof": "2026-07",
     "src": "york-ietf126",
-    "note": "The deck's \"~85 planned\". Recorded as announced because no authorised figure has been retrieved for either the HIBLEO-4 or HIBLEO-X licence."
+    "note": "The deck's \"~85 planned\". Recorded as announced because it matches no authorised figure this registry has found."
    }
   },
   "regulatory": [
@@ -1995,6 +2215,19 @@
     "action": "granted",
     "scope": "Space station licence for the HIBLEO-4 satellites, plus fixed feeder link earth station licences at six US gateway sites and a domestic section 214 authorisation. Globalstar Inc. separately holds an experimental licence (File No. 0334-EX-CN-2026, granted 13 April 2026).",
     "src": "fcc-globalstar-amazon-2026"
+   },
+   {
+    "authority": "FCC",
+    "country": "US",
+    "kind": "modification",
+    "file_number": "SAT-MOD-20230804-00192",
+    "call_sign": "S2115",
+    "document": "DA 24-825",
+    "action": "granted-in-part",
+    "date": "2024-08-16",
+    "satellites": 26,
+    "scope": "Extends the HIBLEO-4 licence to 4 October 2039 and authorises up to 26 replacement satellites in eight planes at about 1,414 km, 17 of them deployable at once and nine deferred until an updated debris mitigation plan is approved. As replacements they carry no bond or milestones.",
+    "src": "fcc-globalstar-mod-2024"
    },
    {
     "authority": "FCC",
@@ -2014,6 +2247,16 @@
     "date": "2026-05-26",
     "scope": "Application for consent to assign and transfer control of all Globalstar licences and authorisations to Amazon. Petitions to deny were due 6 July 2026.",
     "src": "fcc-globalstar-amazon-2026"
+   },
+   {
+    "authority": "FCC",
+    "country": "US",
+    "kind": "transfer",
+    "document": "DA 26-1160, GN Docket No. 26-134",
+    "action": "granted",
+    "date": "2026-10-27",
+    "scope": "Order approving the assignment and transfer of control of Globalstar's authorisations to Amazon.",
+    "src": "fcc-globalstar-transfer-2026"
    }
   ],
   "shells": [
@@ -2021,9 +2264,11 @@
     "label": "hibleo",
     "status": "deployed",
     "geometry_kind": "unknown",
+    "altitude_km": 1414,
+    "planes": 8,
     "code_status": "unknown",
-    "code_note": "Orbital parameters not retrieved. Globalstar's original architecture is well documented in the literature but no primary source has been consulted for this record, and the second-generation configuration differs from the first.",
-    "src": "fcc-globalstar-amazon-2026"
+    "code_note": "Altitude and plane count from DA 24-825, for the replacement satellites. The order does not restate the inclination, and 26 satellites do not divide into eight equal planes.",
+    "src": "fcc-globalstar-mod-2024"
    }
   ],
   "isl": "none",
@@ -2039,6 +2284,33 @@
     "retrieved": "2026-07-29"
    },
    {
+    "id": "fcc-globalstar-mod-2024",
+    "grade": "primary",
+    "kind": "fcc-order",
+    "title": "FCC Space Bureau, Order and Authorization, DA 24-825 (Globalstar Licensee LLC, modification of the HIBLEO-4 licence, ICFS SAT-MOD-20230804-00192, Call Sign S2115)",
+    "url": "https://docs.fcc.gov/public/attachments/DA-24-825A1.pdf",
+    "date": "2024-08-16",
+    "retrieved": "2026-12-17"
+   },
+   {
+    "id": "fcc-globalstar-transfer-2026",
+    "grade": "primary",
+    "kind": "fcc-order",
+    "title": "FCC, Order, DA 26-1160, \"Applications of Globalstar, Inc., and Amazon.com, Inc., for Consent to Assign and Transfer Control of Authorizations\" (GN Docket No. 26-134)",
+    "url": "https://docs.fcc.gov/public/attachments/DA-26-1160A1.pdf",
+    "date": "2026-10-27",
+    "retrieved": "2026-12-17"
+   },
+   {
+    "id": "mcdowell-globalstar",
+    "grade": "secondary",
+    "kind": "tracker",
+    "title": "Jonathan McDowell, \"Jonathan's Space Report\" launch statistics for Globalstar, planet4589.org, CC-BY",
+    "url": "https://planet4589.org/space/con/gbl/stats.html",
+    "date": "2026-12-14",
+    "retrieved": "2026-12-17"
+   },
+   {
     "id": "york-ietf126",
     "grade": "secondary",
     "kind": "presentation",
@@ -2048,9 +2320,9 @@
     "retrieved": "2026-07-29"
    }
   ],
-  "notes": "Split from globalstar-c3 so that the operational system and the planned next-generation system are not conflated: they have different satellite counts, different licensing administrations and different regulatory states. The deck's \"~85 planned / 97 launched\" belongs here and its \"1,946 (C-3) / 0\" belongs on globalstar-c3. Provenance gap: no file numbers for either the HIBLEO-4 licence or the HIBLEO-X market access grant, and no orbital parameters. Exhibit A to the Amazon transfer application lists every Globalstar authorisation and would close most of this in one read. If the Amazon transaction completes, this system and Amazon Leo come under one owner, alongside Amazon's stated intention to file for a global direct-to-device system. Worth tracking as a concentration question rather than only a technical one.",
+  "notes": "Split from globalstar-c3 so that the operational system and the planned next-generation system are not conflated: they have different satellite counts, different licensing administrations and different regulatory states. The deck's \"~85 planned / 97 launched\" belongs here and its \"1,946 (C-3) / 0\" belongs on globalstar-c3. Provenance gap: the HIBLEO-X market access grant of 2011 has not been read, so the number of French-licensed satellites is not recorded here. When the Amazon transaction closes, this system, C-3 and Amazon Leo come under one owner, alongside Amazon's own application for a direct-to-device system (amazon-leo-d2d). Worth tracking as a concentration question rather than only a technical one.",
   "added": "2026-07",
-  "verified": "2026-07-29",
+  "verified": "2026-12-17",
   "contributor": "Juan A. Fraire (Inria)"
  },
  {
@@ -2090,22 +2362,22 @@
   },
   "counts": {
    "launched": {
-    "value": 216,
-    "asof": "2026-07",
-    "src": "york-ietf126",
-    "note": "Family-level figure across both Guowang networks. Launch reporting does not split them."
+    "value": 297,
+    "asof": "2026-12-14",
+    "src": "mcdowell-conlist",
+    "note": "Family-level figure across both Guowang networks, which this registry does not split."
    },
-   "licensed": {
-    "value": 1728,
-    "asof": "2025-11-07",
-    "src": "itu-ific-3064",
-    "note": "Notified to the ITU for recording in the Master International Frequency Register. The orbit table of BR IFIC 3064 lists 48 planes of 36 satellites at 1,145 km, 50 degrees, for notice 125500219. Recorded as licensed because notification is the stage at which an administration declares assignments actually to be brought into use, which is the closest ITU analogue to a national authorisation."
+   "in_orbit": {
+    "value": 292,
+    "asof": "2026-12-14",
+    "src": "mcdowell-conlist",
+    "note": "Family-level figure, as above."
    },
    "filed": {
     "value": 6912,
     "asof": "2023-05-16",
     "src": "spacenews-guowang-2026",
-    "note": "The figure in the coordination request, as reported. CR/C 5486 M2 was published in BR IFIC 2996, which is outside the downloadable window, so this one number could not be confirmed against the ITU publication and remains secondary."
+    "note": "The figure in the coordination request, as reported. The later notification declares 1,728 (see itu: below). A notification is still a filing, so it is not recorded as licensed; no Chinese authorisation stating a satellite count has been found. CR/C 5486 M2 was published in BR IFIC 2996, which is outside the downloadable window, so this one number could not be confirmed against the ITU publication and remains secondary."
    }
   },
   "itu": [
@@ -2146,8 +2418,8 @@
     "Long March 12",
     "Long March 6A"
    ],
-   "cadence": "Roughly 216 satellites in about 18 months across both networks, against a notified 1,728 for this one and a coordination request several times larger. Reporting notes an intent to accelerate.",
-   "src": "york-ietf126"
+   "cadence": "297 satellites in two years across both networks, against a notified 1,728 for this one and a coordination request several times larger. Reporting notes an intent to accelerate.",
+   "src": "mcdowell-conlist"
   },
   "sources": [
    {
@@ -2175,6 +2447,15 @@
     "url": "https://spacenews.com/china-adds-new-satellites-to-guowang-constellation-eyes-accelerated-launch-rate/",
     "date": 2026,
     "retrieved": "2026-07-29"
+   },
+   {
+    "id": "mcdowell-conlist",
+    "grade": "secondary",
+    "kind": "tracker",
+    "title": "Jonathan McDowell, \"Jonathan's Space Report\" constellation list (enormous constellations, more than 1,000 satellites), planet4589.org, CC-BY",
+    "url": "https://planet4589.org/space/con/conlist.html",
+    "date": "2026-12-14",
+    "retrieved": "2026-12-17"
    },
    {
     "id": "york-ietf126",
@@ -2529,13 +2810,18 @@
       "src": "fcc-iridium-next-eng"
      }
     ],
-    "note": "The modification requests authority for up to 66 second-generation replacement satellites, with six in-orbit spares deployed alongside them and nine held as ground spares. Whether the FCC counts the ground spares against the authorisation has not been checked, so 81 is the upper reading and 75 the number actually flown."
+    "note": "The modification requests authority for up to 66 second-generation replacement satellites, with six in-orbit spares deployed alongside them and nine held as ground spares. Whether the FCC counts the ground spares against the authorisation has not been checked, so 81 is the upper reading and 80 the number actually flown."
    },
    "launched": {
-    "value": 75,
-    "asof": 2019,
-    "src": "york-ietf126",
-    "note": "Iridium NEXT satellites launched. The deck's 177 is the cumulative figure across both generations since 1997 and belongs to a first-generation record that does not yet exist."
+    "value": 80,
+    "asof": "2026-12-14",
+    "src": "mcdowell-iridium",
+    "note": "75 launched from 2017 to 2019 and five of the spares in May 2023. The deck's 177 is the cumulative figure across both generations since 1997 and belongs to a first-generation record that does not yet exist."
+   },
+   "in_orbit": {
+    "value": 80,
+    "asof": "2026-12-14",
+    "src": "mcdowell-iridium"
    },
    "filed": {
     "value": 81,
@@ -2632,6 +2918,15 @@
     "retrieved": "2026-07-29"
    },
    {
+    "id": "mcdowell-iridium",
+    "grade": "secondary",
+    "kind": "tracker",
+    "title": "Jonathan McDowell, \"Jonathan's Space Report\" launch statistics for Iridium, planet4589.org, CC-BY",
+    "url": "https://planet4589.org/space/con/iri/stats.html",
+    "date": "2026-12-14",
+    "retrieved": "2026-12-17"
+   },
+   {
     "id": "york-ietf126",
     "grade": "secondary",
     "kind": "presentation",
@@ -2646,8 +2941,8 @@
     "field": "counts.launched",
     "claim": "75 planned / 177 launched",
     "claimed_by": "york-ietf126",
-    "registry_value": "81 authorised / 75 Iridium NEXT satellites launched",
-    "note": "The deck's two numbers belong to different systems: 75 is the NEXT constellation, 177 is the cumulative total since 1997 across both generations, most of which have re-entered. The slide is explicit about this in its footnote, which is more than most sources manage. The registry handles it structurally by scoping the record to one authorisation."
+    "registry_value": "81 authorised / 80 Iridium NEXT satellites launched",
+    "note": "The deck's two numbers belong to different systems: 75 is the NEXT constellation as completed in 2019, 177 is the cumulative total since 1997 across both generations, and most of the first has re-entered. The slide is explicit about this in its footnote, which is more than most sources manage. The registry handles it structurally by scoping the record to one authorisation."
    }
   ],
   "notes": "Provenance gap: the shell geometry on this record is sourced entirely to the constellation-code draft, not to the filing. The Iridium NEXT engineering statement is public and would give the authorised altitude, inclination and plane structure directly; reading it would move three code_assumptions from assumed to exact. This is the clearest single provenance upgrade available in the registry right now. Project Stardust, Iridium's announced direct-to-device layer, has no authorisation identified and no satellite count and is therefore not recorded. The deck notes it as \"plus unknown number\".",
@@ -2671,9 +2966,9 @@
    "EU"
   ],
   "system_class": "government-military",
-  "status": "licensed",
-  "status_detail": "A 12-year concession contract was signed with the European Commission on 16 December 2024, implemented with ESA support. Critical design review planned for early 2028 and launches for 2029-2030. Nothing launched.",
-  "status_asof": "2026-07",
+  "status": "announced",
+  "status_detail": "Procured under a 12-year concession contract signed with the European Commission on 16 December 2024. An implementation agreement of 7 August 2026 enlarges the constellation from 282 to 348 satellites, with first launches planned by 2029. Recorded as announced because no spectrum filing or licence has been traced. Nothing launched.",
+  "status_asof": "2026-12",
   "services": [
    "government-secure",
    "broadband"
@@ -2687,38 +2982,48 @@
    "authority": "EUSPA",
    "document": "SpaceRISE 12-year concession contract with the European Commission, signed 16 December 2024",
    "src": "ses-iris2-concession",
-   "note": "IRIS2 is procured rather than licensed: the anchoring instrument is a concession contract with the European Commission, not a spectrum authorisation. The ITU filings that will carry its spectrum are made by member state administrations and have not been identified. This is a genuinely different regulatory shape from every other record here and the `filing:` block is stretched to accommodate it."
+   "note": "The anchoring instrument is a concession contract with the European Commission. It commits money and contractors, and grants no spectrum. The ITU filings that will carry the spectrum are made by member state administrations and have not been identified."
   },
   "counts": {
    "announced": {
-    "value": 290,
-    "asof": "2024-12-16",
-    "src": "ses-iris2-concession",
+    "value": 348,
+    "asof": "2026-08-07",
+    "src": "euspa-iris2-2026",
     "breakdown": [
      {
       "label": "LEO",
-      "value": 272,
-      "src": "ses-iris2-concession"
+      "value": 330,
+      "src": "euspa-iris2-2026"
      },
      {
       "label": "MEO",
       "value": 18,
-      "src": "ses-iris2-concession"
+      "src": "euspa-iris2-2026"
      }
     ],
-    "note": "Recorded as announced rather than licensed because the concession contract is a procurement instrument and no spectrum authorisation for a specific satellite count has been traced."
+    "note": "\"The main constellation\", with \"additional optional elements\" left uncounted. Recorded as announced because the concession contract is a procurement instrument and no spectrum authorisation for a specific satellite count has been traced."
    }
   },
   "regulatory": [
    {
     "authority": "EUSPA",
     "country": "EU",
-    "kind": "license-grant",
+    "kind": "procurement",
     "action": "granted",
     "date": "2024-12-16",
     "satellites": 290,
     "scope": "Twelve-year concession contract between the European Commission and the SpaceRISE consortium (SES, Eutelsat, Hispasat) for the EU Secure Connectivity Programme, implemented with the support of ESA. The consortium contributes EUR 4.1bn. SES designs, delivers and operates the 18 MEO satellites.",
     "src": "ses-iris2-concession"
+   },
+   {
+    "authority": "EUSPA",
+    "country": "EU",
+    "kind": "procurement",
+    "action": "granted",
+    "date": "2026-08-07",
+    "satellites": 348,
+    "scope": "Implementation agreement between the European Commission and the SpaceRISE consortium, closing negotiations that began in January 2026. Adds a layer of 66 LEO satellites for defence, security and emergency services, for 330 in LEO and 18 in MEO.",
+    "src": "euspa-iris2-2026"
    }
   ],
   "shells": [
@@ -2730,6 +3035,15 @@
     "code_status": "unknown",
     "code_note": "Reported as about 1,200 km carrying 264 satellites with Ku- and Ka-band service. No inclination or plane structure traced.",
     "src": "ses-iris2-concession"
+   },
+   {
+    "label": "leo-high-reinforcement",
+    "status": "proposed",
+    "geometry_kind": "unknown",
+    "satellites": 66,
+    "code_status": "unknown",
+    "code_note": "The dedicated layer of \"High-low Earth orbit satellites\" added in August 2026. No altitude, inclination or plane structure given.",
+    "src": "euspa-iris2-2026"
    },
    {
     "label": "leo-low",
@@ -2754,6 +3068,15 @@
   "target_completion_kind": "operator-target",
   "sources": [
    {
+    "id": "euspa-iris2-2026",
+    "grade": "secondary",
+    "kind": "operator-web",
+    "title": "EU Agency for the Space Programme, \"Commission accelerates IRIS² deployment with enhanced security and expanded satellites network\"",
+    "url": "https://www.euspa.europa.eu/newsroom-events/news/commission-accelerates-iris2-deployment-enhanced-security-and-expanded",
+    "date": "2026-08-07",
+    "retrieved": "2026-12-17"
+   },
+   {
     "id": "ses-iris2-concession",
     "grade": "secondary",
     "kind": "operator-web",
@@ -2777,13 +3100,13 @@
     "field": "counts.announced",
     "claim": "282 satellites (264 LEO + 18 MEO)",
     "claimed_by": "york-ietf126",
-    "registry_value": "290 (272 LEO + 18 MEO)",
-    "note": "Both figures are in circulation and both are internally consistent. The difference is the \"LEO Low\" technology-incubation shell of ten or more satellites: 264 counts only the LEO High service shell, 272 includes the incubation satellites. Neither is wrong; they are counting different things. A small, tractable example of why a satellite count is meaningless without a stated scope."
+    "registry_value": "348 (330 LEO + 18 MEO) since August 2026",
+    "note": "The deck predates the August 2026 agreement, and its 264 LEO plus the 66 added then give the 330 recorded here. The 2024 concession announcement gave 290 (272 LEO + 18 MEO) for the same design, because it also counted the \"LEO Low\" technology-incubation satellites. A small, tractable example of why a satellite count is meaningless without a stated scope."
    }
   ],
-  "notes": "Provenance gap: no primary source. The concession contract itself, the Commission's programme documentation and the member state ITU filings that will carry the spectrum have none of them been consulted. IRIS2 is the registry's worked example of a system that does not fit the filing-centred model: it is a publicly procured programme whose defining instrument is a concession contract, whose spectrum will come through member state administrations, and whose satellite count is a design target rather than an authorised ceiling. Worth discussing whether the schema should carry a distinct instrument type for procured systems.",
+  "notes": "Provenance gap: no primary source. The concession contract itself, the Commission's programme documentation and the member state ITU filings that will carry the spectrum have none of them been consulted. IRIS2 is the registry's worked example of a procured system: its defining instrument is a concession contract, its spectrum will come through member state administrations, and its satellite count is a design target. The contract is recorded as a `procurement` event, which leaves the record on the announced rung until a filing is found.",
   "added": "2026-07",
-  "verified": "2026-07-29",
+  "verified": "2026-12-17",
   "contributor": "Juan A. Fraire (Inria)"
  },
  {
@@ -2981,9 +3304,14 @@
   "counts": {
    "launched": {
     "value": 12,
-    "asof": "2026-07",
-    "src": "york-ietf126",
-    "note": "Exceeds the ten satellites authorised under DA 22-969. The difference is presumably covered by earlier experimental or special temporary authority, or by non-US licensing, neither of which has been checked."
+    "asof": "2026-12-14",
+    "src": "mcdowell-lynk",
+    "note": "Exceeds the ten satellites authorised under DA 22-969 because it includes four test payloads flown on cargo Dragon missions from 2018 to 2020, before that licence. All four have re-entered."
+   },
+   "in_orbit": {
+    "value": 8,
+    "asof": "2026-12-14",
+    "src": "mcdowell-lynk"
    },
    "licensed": {
     "value": 10,
@@ -3033,7 +3361,7 @@
   ],
   "spectrum_detail": "Service links in portions of 617-960 MHz (space-to-Earth) and 663-915 MHz (Earth-to-space); 845.1-845.3 and 890.1-890.3 MHz for SCS in Guam and the Northern Mariana Islands; feeder links and TT&C at 20.1-20.2 and 29.9-30.0 GHz; backup TT&C at 2200-2290 and 2025-2110 MHz.",
   "isl": "none",
-  "first_launch": 2022,
+  "first_launch": "2018-12",
   "launch": {
    "providers": [
     "SpaceX"
@@ -3064,6 +3392,15 @@
     "retrieved": "2026-07-29"
    },
    {
+    "id": "mcdowell-lynk",
+    "grade": "secondary",
+    "kind": "tracker",
+    "title": "Jonathan McDowell, \"Jonathan's Space Report\" launch statistics for Lynk, planet4589.org, CC-BY",
+    "url": "https://planet4589.org/space/con/lynk/stats.html",
+    "date": "2026-12-14",
+    "retrieved": "2026-12-17"
+   },
+   {
     "id": "york-ietf126",
     "grade": "secondary",
     "kind": "presentation",
@@ -3086,10 +3423,10 @@
     "claim": "12 launched",
     "claimed_by": "york-ietf126",
     "registry_value": "12 launched against 10 authorised",
-    "note": "Recorded as-is, with the inconsistency visible. Resolving it needs a check of Lynk's experimental and special temporary authority grants in ELS, which has not been done."
+    "note": "Explained by the launch record: four of the twelve were test payloads flown before the 2022 licence, and eight have flown since 2021. The experimental authority behind the early ones has not been checked in ELS."
    }
   ],
-  "notes": "Provenance gap: the April 2025 modification is recorded from trade press; the grant itself has not been retrieved, so it has no file number here. Provenance gap: the 12-launched figure exceeds the 10 authorised and the discrepancy has not been resolved against ELS records. Note for the group: DA 22-969 resolves a petition to deny from Iridium and comments from Kuiper and the NRAO. The direct-to-device band is contested by incumbents and radio astronomy, which is a spectrum-governance thread worth following in its own right.",
+  "notes": "Provenance gap: the April 2025 modification is recorded from trade press; the grant itself has not been retrieved, so it has no file number here. Provenance gap: the experimental authority for the four test payloads of 2018 to 2020 has not been looked up in ELS. Note for the group: DA 22-969 resolves a petition to deny from Iridium and comments from Kuiper and the NRAO. The direct-to-device band is contested by incumbents and radio astronomy, which is a spectrum-governance thread worth following in its own right.",
   "added": "2026-07",
   "verified": "2026-07-29",
   "contributor": "Juan A. Fraire (Inria)"
@@ -3379,9 +3716,14 @@
   "filing_absent": "No filing reference established, and not for want of looking. The ITU Space Network List was queried on 2026-07-29 for QIANFAN, SSST, SPACESAIL, STARNET, THOUSANDSAILS, G60-STARLINK, CHINA-LEO, CHINASAT-LEO, SSST-GW, QIANFAN-1 and QF-1, all returning nothing; the SNL name search is exact, not substring, so a name we have not guessed will not surface. Scanning the non-GSO tables of six downloaded BR IFICs for Chinese networks turned up 100 or so names, none obviously this system. A filing almost certainly exists under a designation we do not know. China's national authorisations are separately not published in any docket comparable to the FCC's ICFS.",
   "counts": {
    "launched": {
-    "value": 239,
-    "asof": "2026-07",
-    "src": "york-ietf126"
+    "value": 276,
+    "asof": "2026-12-14",
+    "src": "mcdowell-conlist"
+   },
+   "in_orbit": {
+    "value": 276,
+    "asof": "2026-12-14",
+    "src": "mcdowell-conlist"
    },
    "announced": {
     "value": 15000,
@@ -3422,10 +3764,19 @@
     "Long March 8",
     "Long March 12"
    ],
-   "cadence": "Roughly 240 satellites in two years against a stated target of 15,000 by 2030. The implied required rate is the interesting number here.",
-   "src": "york-ietf126"
+   "cadence": "276 satellites in 28 months against a stated target of 15,000 by 2030. The implied required rate is the interesting number here.",
+   "src": "mcdowell-conlist"
   },
   "sources": [
+   {
+    "id": "mcdowell-conlist",
+    "grade": "secondary",
+    "kind": "tracker",
+    "title": "Jonathan McDowell, \"Jonathan's Space Report\" constellation list (enormous constellations, more than 1,000 satellites), planet4589.org, CC-BY",
+    "url": "https://planet4589.org/space/con/conlist.html",
+    "date": "2026-12-14",
+    "retrieved": "2026-12-17"
+   },
    {
     "id": "york-ietf126",
     "grade": "secondary",
@@ -3462,7 +3813,7 @@
     "note": "Both 15,000 and 16,000 circulate widely and neither has been traced to a filing in this revision. Recorded as announced, not filed, precisely because the discrepancy cannot currently be resolved against a document."
    }
   ],
-  "notes": "Provenance gap: this record still has no primary source, and after a systematic ITU search it is now the only major system in the registry in that position. See filing_absent for what was tried. The most likely routes in are: a Chinese-language source that gives the ITU designation directly; a full SNL export filtered by administration, which the ITU server currently returns a 500 for on date-range queries; or somebody in the group with access to the BR IFIC DVD-ROM, which would allow scanning publications outside the eighteen-month download window when the filing was most likely made. ASK THE LIST. This is a good first question to put to space@irtf.org once the registry is announced: a working constellation of 239 satellites whose ITU identity we cannot find is exactly the kind of gap a group is better at closing than an individual. This record is the registry's worked example of the non-US jurisdiction problem: for FCC-licensed systems the filing, the geometry, the milestones and the spectrum are all in a public docket, and for most others they are not. Any aggregate satellite count that treats a Chinese or Russian figure as equivalent evidence to an FCC grant is comparing unlike things, and the registry should make that visible rather than smooth it over.",
+  "notes": "Provenance gap: this record still has no primary source, and after a systematic ITU search it is now the only major system in the registry in that position. See filing_absent for what was tried. The most likely routes in are: a Chinese-language source that gives the ITU designation directly; a full SNL export filtered by administration, which the ITU server currently returns a 500 for on date-range queries; or somebody in the group with access to the BR IFIC DVD-ROM, which would allow scanning publications outside the eighteen-month download window when the filing was most likely made. ASK THE LIST. This is a good first question to put to space@irtf.org once the registry is announced: a working constellation of 276 satellites whose ITU identity we cannot find is exactly the kind of gap a group is better at closing than an individual. This record is the registry's worked example of the non-US jurisdiction problem: for FCC-licensed systems the filing, the geometry, the milestones and the spectrum are all in a public docket, and for most others they are not. Any aggregate satellite count that treats a Chinese or Russian figure as equivalent evidence to an FCC grant is comparing unlike things, and the registry should make that visible rather than smooth it over.",
   "added": "2026-07",
   "verified": "2026-07-29",
   "contributor": "Juan A. Fraire (Inria)"
@@ -3484,7 +3835,7 @@
   ],
   "system_class": "broadband",
   "status": "deploying",
-  "status_detail": "First 16 production satellites launched 23 March 2026 after an experimental phase from 2023. Of the three ITU networks filed in 2022-2023, two were suppressed at the operator's own administration's request in December 2025; only RASSVET-1 remains on file.",
+  "status_detail": "Production satellites launching since 23 March 2026, after an experimental phase from 2023. Of the three ITU networks filed in 2022-2023, two were suppressed at the operator's own administration's request in December 2025; only RASSVET-1 remains on file.",
   "status_asof": "2026-07",
   "services": [
    "broadband",
@@ -3504,10 +3855,15 @@
   },
   "counts": {
    "launched": {
-    "value": 22,
-    "asof": "2026-07",
-    "src": "york-ietf126",
-    "note": "Includes experimental satellites from 2023 and the 16 production satellites launched 23 March 2026. The deck gives \"~21-22\"."
+    "value": 54,
+    "asof": "2026-12-14",
+    "src": "mcdowell-largecon",
+    "note": "Six experimental satellites from 2023 and 2024, and 48 production satellites in three launches of 16 during 2026."
+   },
+   "in_orbit": {
+    "value": 52,
+    "asof": "2026-12-14",
+    "src": "mcdowell-largecon"
    },
    "filed": {
     "value": 1350,
@@ -3560,7 +3916,7 @@
     "sats_per_plane": 45,
     "satellites": 1350,
     "code_status": "unknown",
-    "code_note": "Phasing factor not in the ITU declaration. Note that the 500 km, 60 degree geometry matches the orbit the March 2026 batch was launched into, which is a rare case in this registry of the filing and the observed deployment agreeing.",
+    "code_note": "Phasing factor not in the ITU declaration. The observed deployment does not follow this geometry: McDowell's list has the 48 production satellites near 511 km at 82.3 degrees, and only the six experimental ones near 60 degrees.",
     "src": "itu-ific-3042"
    }
   ],
@@ -3575,8 +3931,8 @@
    "vehicles": [
     "Soyuz-2.1b"
    ],
-   "cadence": "Launching from Vostochny and Plesetsk. About 22 satellites in three years against a 2030 target of 292 operational and an ITU declaration of 1,350.",
-   "src": "york-ietf126"
+   "cadence": "Launching from Vostochny and Plesetsk. 54 satellites in three and a half years against a 2030 target of 292 operational and an ITU declaration of 1,350.",
+   "src": "mcdowell-largecon"
   },
   "sources": [
    {
@@ -3619,6 +3975,15 @@
     "title": "Wikipedia, \"Bureau 1440\"",
     "url": "https://en.wikipedia.org/wiki/Bureau_1440",
     "retrieved": "2026-07-29"
+   },
+   {
+    "id": "mcdowell-largecon",
+    "grade": "secondary",
+    "kind": "tracker",
+    "title": "Jonathan McDowell, \"Jonathan's Space Report\" constellation list (large constellations), planet4589.org, CC-BY",
+    "url": "https://planet4589.org/space/con/largecon.html",
+    "date": "2026-12-14",
+    "retrieved": "2026-12-17"
    },
    {
     "id": "york-ietf126",
@@ -3770,6 +4135,263 @@
   "notes": "Provenance gap: no primary source and no citable docket. IN-SPACe authorisations are not published in a form comparable to FCC ICFS. Carlos Martinez-Cagnazzo asked at IETF 126 who the proper authority is when a company files, and Dan York used exactly this system as the example: the Indian space agency approves, then the filing goes to the ITU. This record captures that chain at the moment the first step completed and the second had not yet begun, which makes it a useful teaching case for the draft.",
   "added": "2026-07",
   "verified": "2026-07-29",
+  "contributor": "Juan A. Fraire (Inria)"
+ },
+ {
+  "name": "SpaceX D2D Constellation",
+  "slug": "starlink-d2d",
+  "family": "starlink",
+  "aka": [
+   "SpaceX NGSO MSS System"
+  ],
+  "operator": "Space Exploration Technologies Corp.",
+  "parent": "Space Exploration Technologies Corp. (SpaceX)",
+  "country": "US",
+  "jurisdiction": [
+   "US"
+  ],
+  "system_class": "direct-to-device",
+  "status": "licensed",
+  "status_detail": "Authorised 6 October 2026 for 15,000 satellites (DA 26-1078, granted in part and deferred in part), on an application filed 19 September 2025. Service in the bands acquired from EchoStar cannot start until that transaction closes. No launch under this licence has been identified.",
+  "status_asof": "2026-12",
+  "services": [
+   "direct-to-device"
+  ],
+  "orbit_regimes": [
+   "VLEO"
+  ],
+  "dual_use": "civil",
+  "filing": {
+   "authority": "FCC",
+   "administration": "USA",
+   "file_number": "SAT-LOA-20250916-00282",
+   "call_sign": "S00735",
+   "document": "DA 26-1078",
+   "src": "fcc-d2d-order-2026"
+  },
+  "counts": {
+   "licensed": {
+    "value": 15000,
+    "asof": "2026-10-06",
+    "src": "fcc-d2d-order-2026",
+    "note": "The whole number requested. What the order defers is spectrum, so the count is not a partial grant."
+   },
+   "filed": {
+    "value": 15000,
+    "asof": "2025-09-19",
+    "src": "fcc-d2d-pn-2025"
+   }
+  },
+  "regulatory": [
+   {
+    "authority": "FCC",
+    "country": "US",
+    "kind": "application",
+    "file_number": "SAT-LOA-20250916-00282",
+    "call_sign": "S00735",
+    "action": "pending",
+    "date": "2025-09-19",
+    "satellites": 15000,
+    "scope": "Application to launch and operate a new NGSO mobile-satellite system of up to 15,000 satellites at altitudes from 326 to 335 km, to connect mobile devices.",
+    "src": "fcc-d2d-pn-2025"
+   },
+   {
+    "authority": "FCC",
+    "country": "US",
+    "kind": "amendment",
+    "file_number": "SAT-AMD-20251125-00339",
+    "call_sign": "S00735",
+    "action": "pending",
+    "date": "2025-11-25",
+    "scope": "Amended application, acted on together with the original.",
+    "src": "fcc-d2d-order-2026"
+   },
+   {
+    "authority": "FCC",
+    "country": "US",
+    "kind": "public-notice",
+    "file_number": "SAT-LOA-20250916-00282",
+    "document": "DA 25-1018",
+    "action": "pending",
+    "date": "2025-12-05",
+    "scope": "Space Bureau and Wireless Telecommunications Bureau accept the application for filing and seek comment on the waivers (GN Docket No. 25-340).",
+    "src": "fcc-d2d-pn-2025"
+   },
+   {
+    "authority": "FCC",
+    "country": "US",
+    "kind": "petition",
+    "file_number": "SAT-LOA-20250916-00282",
+    "action": "denied",
+    "date": "2026-01-05",
+    "scope": "Petition to deny by Viasat, mainly on the mobile-satellite bands requested outside the United States. Denied in part and deferred in part in DA 26-1078.",
+    "src": "fcc-d2d-order-2026"
+   },
+   {
+    "authority": "FCC",
+    "country": "US",
+    "kind": "petition",
+    "file_number": "SAT-LOA-20250916-00282",
+    "action": "dismissed",
+    "date": "2026-01-05",
+    "scope": "Petitions by Iridium and Globalstar over the 1.6 and 2.4 GHz bands, dismissed as moot because DA 26-398 had already dismissed SpaceX's request for those bands. The date is the close of the petition period.",
+    "src": "fcc-d2d-order-2026"
+   },
+   {
+    "authority": "FCC",
+    "country": "US",
+    "kind": "license-grant",
+    "file_number": "SAT-LOA-20250916-00282",
+    "call_sign": "S00735",
+    "document": "DA 26-1078",
+    "action": "granted-in-part",
+    "date": "2026-10-06",
+    "satellites": 15000,
+    "scope": "Authorization and Order by the Space Bureau and the Wireless Telecommunications Bureau. Authorises 15,000 satellites in nine shells to provide supplemental coverage from space and mobile-satellite service in the United States, mobile-satellite and direct-to-cell service outside it, and fixed-satellite backhaul and TT&C. Defers 2020-2025 MHz in the United States, 20.2-21.2 and 30.0-31.0 GHz, and the rest of the 1429-2690 MHz range requested abroad. Operations in the 2 GHz, AWS-H and AWS-3 bands wait for the second step of the EchoStar transaction (DA 26-471). Surety bond due by 4 November 2026, compliance with ITU Resolutions 8 and 35, and a 15-year term from the first satellite in orbit.",
+    "milestones": [
+     {
+      "fraction": 0.5,
+      "count": 7500,
+      "due": "2032-10-07",
+      "status": "pending"
+     },
+     {
+      "fraction": 1.0,
+      "count": 15000,
+      "due": "2035-10-07",
+      "status": "pending"
+     }
+    ],
+    "src": "fcc-d2d-order-2026"
+   }
+  ],
+  "shells": [
+   {
+    "label": "d2d-335",
+    "status": "authorised",
+    "geometry_kind": "unknown",
+    "altitude_km": 335,
+    "inclination_deg": 26.0,
+    "code_status": "unknown",
+    "code_note": "The grant states altitude and inclination for nine shells and 15,000 satellites in total. It gives no plane count, per-shell population or phasing.",
+    "src": "fcc-d2d-order-2026"
+   },
+   {
+    "label": "d2d-334",
+    "status": "authorised",
+    "geometry_kind": "unknown",
+    "altitude_km": 334,
+    "inclination_deg": 32.0,
+    "code_status": "unknown",
+    "code_note": "As for the first shell.",
+    "src": "fcc-d2d-order-2026"
+   },
+   {
+    "label": "d2d-333",
+    "status": "authorised",
+    "geometry_kind": "unknown",
+    "altitude_km": 333,
+    "inclination_deg": 38.0,
+    "code_status": "unknown",
+    "code_note": "As for the first shell.",
+    "src": "fcc-d2d-order-2026"
+   },
+   {
+    "label": "d2d-331",
+    "status": "authorised",
+    "geometry_kind": "unknown",
+    "altitude_km": 331,
+    "inclination_deg": 48.0,
+    "code_status": "unknown",
+    "code_note": "As for the first shell.",
+    "src": "fcc-d2d-order-2026"
+   },
+   {
+    "label": "d2d-330",
+    "status": "authorised",
+    "geometry_kind": "unknown",
+    "altitude_km": 330,
+    "inclination_deg": 53.0,
+    "code_status": "unknown",
+    "code_note": "As for the first shell.",
+    "src": "fcc-d2d-order-2026"
+   },
+   {
+    "label": "d2d-329",
+    "status": "authorised",
+    "geometry_kind": "unknown",
+    "altitude_km": 329,
+    "inclination_deg": 60.0,
+    "code_status": "unknown",
+    "code_note": "As for the first shell.",
+    "src": "fcc-d2d-order-2026"
+   },
+   {
+    "label": "d2d-328",
+    "status": "authorised",
+    "geometry_kind": "unknown",
+    "altitude_km": 328,
+    "inclination_deg": 69.0,
+    "code_status": "unknown",
+    "code_note": "As for the first shell.",
+    "src": "fcc-d2d-order-2026"
+   },
+   {
+    "label": "d2d-327",
+    "status": "authorised",
+    "geometry_kind": "unknown",
+    "altitude_km": 327,
+    "inclination_deg": 76.0,
+    "code_status": "unknown",
+    "code_note": "As for the first shell.",
+    "src": "fcc-d2d-order-2026"
+   },
+   {
+    "label": "d2d-326",
+    "status": "authorised",
+    "geometry_kind": "unknown",
+    "altitude_km": 326,
+    "inclination_deg": 96.87,
+    "code_status": "unknown",
+    "code_note": "As for the first shell.",
+    "src": "fcc-d2d-order-2026"
+   }
+  ],
+  "spectrum": [
+   "L",
+   "S",
+   "Ka",
+   "V",
+   "E",
+   "W"
+  ],
+  "spectrum_detail": "In the United States, 1695-1710, 1910-1920 and 1990-2000 MHz for supplemental coverage from space, and 2000-2020 and 2180-2200 MHz for mobile-satellite service. Further ranges between 1429 and 2690 MHz outside the United States. Feeder links and TT&C in Ka-, V- and E-band, with W-band uplinks under a waiver.",
+  "isl": "unknown",
+  "target_completion": "2035-10-07",
+  "target_completion_kind": "regulatory-milestone",
+  "sources": [
+   {
+    "id": "fcc-d2d-order-2026",
+    "grade": "primary",
+    "kind": "fcc-order",
+    "title": "FCC Space Bureau and Wireless Telecommunications Bureau, Authorization and Order, DA 26-1078, \"Space Exploration Holdings, LLC, For Authority to Launch and Operate the SpaceX NGSO MSS System\" (ICFS SAT-LOA-20250916-00282 and SAT-AMD-20251125-00339, Call Sign S00735)",
+    "url": "https://docs.fcc.gov/public/attachments/DA-26-1078A1.pdf",
+    "date": "2026-10-06",
+    "retrieved": "2026-12-17"
+   },
+   {
+    "id": "fcc-d2d-pn-2025",
+    "grade": "primary",
+    "kind": "fcc-public-notice",
+    "title": "FCC Space Bureau and Wireless Telecommunications Bureau, Public Notice DA 25-1018, accepting for filing SpaceX's application for an NGSO MSS system and supplemental coverage from space (GN Docket No. 25-340)",
+    "url": "https://docs.fcc.gov/public/attachments/DA-25-1018A1.txt",
+    "date": "2025-12-05",
+    "retrieved": "2026-12-17"
+   }
+  ],
+  "notes": "A separate licence from Starlink Gen2, whose satellites already carry SpaceX's first direct-to-cell service. The application was filed by Space Exploration Holdings, LLC; the grant names Space Exploration Technologies Corp. as licensee. Compare the conditions with those of spacex-orbital-data-center, granted seven weeks later by the same bureau. This licence keeps the part 25 terms: a surety bond, half the satellites in six years and all of them in nine. Two grants of the same year can therefore carry very different commitments. Provenance gap: the application and its technical narrative have not been read, so the population and plane structure of the nine shells are unknown.",
+  "added": "2026-12",
+  "verified": "2026-12-17",
   "contributor": "Juan A. Fraire (Inria)"
  },
  {
@@ -4562,7 +5184,7 @@
     "retrieved": "2026-07-29"
    }
   ],
-  "notes": "The ITU networks behind Starlink are notified by Norway, not the United States. SpaceX holds a US licence from the FCC and the international filings that carry its spectrum are made by the Norwegian administration under the names STEAM-1, STEAM-2 and STEAM-2B. Nothing improper about that, and it is common practice, but it means a reader looking for Starlink under \"USA\" in ITU records will not find it, and any jurisdiction-by-jurisdiction tally built from ITU data will attribute the largest constellation in orbit to Norway. This is the single most consequential thing found in the ITU pass. Provenance gap: two later modifications (SAT-MOD-20230215-00036, granted 2024-08-16, and SAT-MOD-20241104-00251, granted 2025-03-17) are recorded from a citation in DA 26-113 but have not been read. The authorised geometry may have changed since FCC 21-48, so the shells here are the 2021 configuration and are marked as such by their src. counts.launched is deliberately empty on this record: launch reporting does not distinguish Gen1 from Gen2 spacecraft, so a per-authorisation launched figure cannot be sourced. The family-level figure is on starlink-gen2.",
+  "notes": "The ITU networks behind Starlink are notified by Norway, not the United States. SpaceX holds a US licence from the FCC and the international filings that carry its spectrum are made by the Norwegian administration under the names STEAM-1, STEAM-2 and STEAM-2B. Nothing improper about that, and it is common practice, but it means a reader looking for Starlink under \"USA\" in ITU records will not find it, and any jurisdiction-by-jurisdiction tally built from ITU data will attribute the largest constellation in orbit to Norway. This is the single most consequential thing found in the ITU pass. Provenance gap: two later modifications (SAT-MOD-20230215-00036, granted 2024-08-16, and SAT-MOD-20241104-00251, granted 2025-03-17) are recorded from a citation in DA 26-113 but have not been read. The authorised geometry may have changed since FCC 21-48, so the shells here are the 2021 configuration and are marked as such by their src. counts.launched is deliberately empty on this record: launch trackers group Starlink satellites by hardware generation, which does not match the licences, so a per-authorisation launched figure cannot be sourced. The family-level figure is on starlink-gen2.",
   "added": "2026-07",
   "verified": "2026-07-29",
   "contributor": "Juan A. Fraire (Inria)"
@@ -4604,10 +5226,16 @@
   },
   "counts": {
    "launched": {
-    "value": 12612,
-    "asof": "2026-07",
-    "src": "york-ietf126",
-    "note": "Family-level figure: cumulative Starlink launches across Gen1 and Gen2, including deorbited and failed spacecraft. Launch reporting does not split the two authorisations, so this cannot be attributed to Gen2 alone. Recorded here rather than duplicated on starlink-gen1."
+    "value": 13122,
+    "asof": "2026-12-14",
+    "src": "mcdowell-starlink",
+    "note": "Family-level figure: cumulative Starlink launches of every generation, including deorbited and failed spacecraft, but not the V3 mass simulators. The tracker groups satellites by hardware, and some it counts as Gen1 fly under the Gen2 licence, so the figure cannot be attributed to Gen2 alone. Recorded here rather than duplicated on starlink-gen1."
+   },
+   "in_orbit": {
+    "value": 11153,
+    "asof": "2026-12-14",
+    "src": "mcdowell-starlink",
+    "note": "Family-level figure, as above."
    },
    "licensed": {
     "value": 15000,
@@ -4765,6 +5393,15 @@
     "retrieved": "2026-07-29"
    },
    {
+    "id": "mcdowell-starlink",
+    "grade": "secondary",
+    "kind": "tracker",
+    "title": "Jonathan McDowell, \"Jonathan's Space Report\" launch statistics for Starlink, planet4589.org, CC-BY",
+    "url": "https://planet4589.org/space/con/star/stats.html",
+    "date": "2026-12-14",
+    "retrieved": "2026-12-17"
+   },
+   {
     "id": "york-ietf126",
     "grade": "secondary",
     "kind": "presentation",
@@ -4783,7 +5420,7 @@
     "note": "The slide aggregates the Gen1 authorisation with the full Gen2 *request* rather than the Gen2 grant, and presents the result in a column labelled \"satellites planned\". 4,408 + 29,988 = 34,396, which is 468 short of the slide figure; the residual is unexplained. As of DA 26-36 the FCC has authorised 15,000 Gen2 satellites and expressly deferred action on the remaining 14,988."
    }
   ],
-  "notes": "The ITU networks behind Starlink (STEAM-1, STEAM-2, STEAM-2B) are notified by Norway, not the United States; the shells declared in the most recent STEAM-2 notification match the Gen1 authorisation rather than this one, so the ITU detail is recorded on starlink-gen1. No ITU network has yet been identified that corresponds specifically to the Gen2 authorisation, which is itself worth resolving. This record is the registry's worked example of an envelope authorisation. Three of its four shell entries are geometry_kind envelope or unknown and emit no constellation code, because DA 26-36 bounds the geometry rather than fixing it and lets SpaceX redistribute satellites between shells. Any simulator that wants a concrete Gen2 topology must choose one point in that feasible set, and should say which.",
+  "notes": "The ITU networks behind Starlink (STEAM-1, STEAM-2, STEAM-2B) are notified by Norway, not the United States; the shells declared in the most recent STEAM-2 notification match the Gen1 authorisation rather than this one, so the ITU detail is recorded on starlink-gen1. No ITU network has yet been identified that corresponds specifically to the Gen2 authorisation, which is itself worth resolving. The next-generation direct-to-device satellites have their own licence and their own record, starlink-d2d. The direct-to-cell service carried by the Gen2 satellites stays here. This record is the registry's worked example of an envelope authorisation. Three of its four shell entries are geometry_kind envelope or unknown and emit no constellation code, because DA 26-36 bounds the geometry rather than fixing it and lets SpaceX redistribute satellites between shells. Any simulator that wants a concrete Gen2 topology must choose one point in that feasible set, and should say which.",
   "added": "2026-07",
   "verified": "2026-07-29",
   "contributor": "Juan A. Fraire (Inria)"
@@ -4803,8 +5440,8 @@
   ],
   "system_class": "broadband",
   "status": "filed",
-  "status_detail": "Application filed 6 July 2026; no grant. Nothing launched under this authorisation. Deployment is predicated on Starship reaching operational cadence at roughly 2,000 kg per satellite.",
-  "status_asof": "2026-07",
+  "status_detail": "Application filed 7 July 2026 and accepted for filing by the FCC on 18 September 2026; no grant. Deployment is predicated on Starship reaching operational cadence at roughly 2,000 kg per satellite.",
+  "status_asof": "2026-12",
   "services": [
    "broadband"
   ],
@@ -4816,13 +5453,15 @@
    "authority": "FCC",
    "administration": "USA",
    "file_number": "SAT-LOA-20260630-00264",
-   "src": "viasat-gen3-2026"
+   "call_sign": "S00887",
+   "document": "Report No. SAT-02038",
+   "src": "fcc-gen3-pn-2026"
   },
   "counts": {
    "filed": {
     "value": 100000,
-    "asof": "2026-07-06",
-    "src": "viasat-gen3-2026"
+    "asof": "2026-09-18",
+    "src": "fcc-gen3-pn-2026"
    }
   },
   "regulatory": [
@@ -4831,11 +5470,24 @@
     "country": "US",
     "kind": "application",
     "file_number": "SAT-LOA-20260630-00264",
+    "call_sign": "S00887",
     "action": "pending",
-    "date": "2026-07-06",
+    "date": "2026-07-07",
     "satellites": 100000,
-    "scope": "Application for up to 100,000 third-generation satellites in two groups of very low Earth orbit shells, reported as 323-327.5 km and 473-477.5 km, using the Ku-, Ka-, V- and E-band spectrum granted for Gen2 plus new requests in W- and D-band between 92 and 275 GHz.",
-    "src": "viasat-gen3-2026"
+    "scope": "Application for authority to deploy and operate an NGSO constellation of 100,000 satellites in two bands of operational shells, with nominal altitudes of 323-327.5 km and 473-477.5 km and inclinations from 26 to 96.9 degrees, using spectrum between 10.7 and 275 GHz.",
+    "src": "fcc-gen3-pn-2026"
+   },
+   {
+    "authority": "FCC",
+    "country": "US",
+    "kind": "public-notice",
+    "file_number": "SAT-LOA-20260630-00264",
+    "call_sign": "S00887",
+    "document": "Report No. SAT-02038",
+    "action": "pending",
+    "date": "2026-09-18",
+    "scope": "Space Bureau accepts the application for filing, under a new call sign and as a request for launch and operating authority.",
+    "src": "fcc-gen3-pn-2026"
    }
   ],
   "shells": [
@@ -4843,17 +5495,17 @@
     "label": "gen3-vleo-323",
     "status": "proposed",
     "geometry_kind": "unknown",
-    "code_status": "unknown",
-    "code_note": "Reported altitude band 323-327.5 km. No inclination, plane count or per-plane population has been traced to a source good enough to record.",
-    "src": "viasat-gen3-2026"
+    "code_status": "not-representable",
+    "code_note": "A band of shells with nominal altitudes of 323-327.5 km. The notice gives one inclination range, 26 to 96.9 degrees, for both bands and no shell, plane or per-plane population.",
+    "src": "fcc-gen3-pn-2026"
    },
    {
     "label": "gen3-vleo-473",
     "status": "proposed",
     "geometry_kind": "unknown",
-    "code_status": "unknown",
-    "code_note": "Reported altitude band 473-477.5 km. Geometry otherwise unknown.",
-    "src": "viasat-gen3-2026"
+    "code_status": "not-representable",
+    "code_note": "A band of shells with nominal altitudes of 473-477.5 km, stated in the same terms as the lower band.",
+    "src": "fcc-gen3-pn-2026"
    }
   ],
   "spectrum": [
@@ -4864,7 +5516,7 @@
    "W",
    "D"
   ],
-  "spectrum_detail": "Reported as reusing the Ku/Ka/V/E-band spectrum granted for Gen2, plus greenfield W- and D-band requests between 92 and 275 GHz. Not verified against the application.",
+  "spectrum_detail": "Nineteen ranges between 10.7 and 275 GHz in Report No. SAT-02038. The highest, at 167-174.8, 191.8-226 and 231.5-275 GHz, are above the D-band and have no letter in this registry.",
   "sat_mass_kg": 2000,
   "launch": {
    "providers": [
@@ -4877,6 +5529,15 @@
    "src": "york-ietf126"
   },
   "sources": [
+   {
+    "id": "fcc-gen3-pn-2026",
+    "grade": "primary",
+    "kind": "fcc-public-notice",
+    "title": "FCC Space Bureau, Public Notice Report No. SAT-02038, \"Applications Accepted for Filing\" (ICFS SAT-LOA-20260630-00264, Call Sign S00887)",
+    "url": "https://docs.fcc.gov/public/attachments/DOC-425160A1.pdf",
+    "date": "2026-09-18",
+    "retrieved": "2026-12-17"
+   },
    {
     "id": "viasat-gen3-2026",
     "grade": "secondary",
@@ -4905,9 +5566,9 @@
     "note": "The deck is explicit in its own small print that the filing is not yet approved, which is to its credit. The registry keeps the distinction structural rather than parenthetical: this record contributes 100,000 to counts.filed and nothing to counts.licensed."
    }
   ],
-  "notes": "Provenance gap: this record has no primary source. The file number, satellite count, altitude bands and spectrum all come from trade press. The application is public in ICFS and should be read; doing so would also settle whether the request is for a genuinely new system or an amendment of the Gen2 authorisation, which changes how the 100,000 should be aggregated.",
+  "notes": "The count, altitude bands, spectrum and filing date now rest on the FCC's acceptance notice, which dates the filing 7 July 2026; trade press said 6 July. The notice lists a new request for launch and operating authority under its own call sign, so the 100,000 add to the Gen2 figures. Provenance gap: the application narrative has not been read, so the shell structure inside the two bands is unknown.",
   "added": "2026-07",
-  "verified": "2026-07-29",
+  "verified": "2026-12-17",
   "contributor": "Juan A. Fraire (Inria)"
  },
  {
@@ -4939,9 +5600,14 @@
   "filing_absent": "No public FCC or ITU filing identifies this system. It is procured and operated under US government contracts, principally for the National Reconnaissance Office's proliferated architecture, and US federal government spectrum use is coordinated through NTIA rather than licensed by the FCC, so no ICFS docket exists to point at. Everything in this record therefore rests on launch reporting and catalogue observation. This is a structural provenance limit, not an oversight, and it applies to classified systems in every jurisdiction.",
   "counts": {
    "launched": {
-    "value": 245,
-    "asof": "2026-07",
-    "src": "york-ietf126"
+    "value": 276,
+    "asof": "2026-12-14",
+    "src": "mcdowell-conlist"
+   },
+   "in_orbit": {
+    "value": 272,
+    "asof": "2026-12-14",
+    "src": "mcdowell-conlist"
    },
    "announced": {
     "value": 1600,
@@ -4953,6 +5619,15 @@
   "isl": "optical",
   "isl_detail": "Reported to use the same optical inter-satellite link hardware as Starlink and to interoperate with the Starlink laser mesh. Not verifiable from a public document.",
   "sources": [
+   {
+    "id": "mcdowell-conlist",
+    "grade": "secondary",
+    "kind": "tracker",
+    "title": "Jonathan McDowell, \"Jonathan's Space Report\" constellation list (enormous constellations, more than 1,000 satellites), planet4589.org, CC-BY",
+    "url": "https://planet4589.org/space/con/conlist.html",
+    "date": "2026-12-14",
+    "retrieved": "2026-12-17"
+   },
    {
     "id": "york-ietf126",
     "grade": "secondary",
