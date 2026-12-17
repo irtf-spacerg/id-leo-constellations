@@ -10,7 +10,7 @@
 # therefore prefixed rather than named `check`/`clean`, or make refuses to run
 # with "target file has both : and :: entries".
 #
-# Run `make setup` once, inside a git checkout, to fetch lib/.
+# lib/ is fetched on first use, inside a git checkout (or with `make setup`).
 export UPLOAD_EMAIL ?= juan.fraire@inria.fr
 
 # lib/ghpages.mk deletes any top-level directory on gh-pages that is not
@@ -28,19 +28,26 @@ LIBDIR := lib
 # is unambiguous wherever it is read from.
 BUNDLE_PATH := $(CURDIR)/$(LIBDIR)/.gems
 
+# Fetch lib/ when it is missing. `make` remakes an included file that has a
+# rule, so this also runs on its own in a fresh checkout. The "Update Editor's
+# Copy" workflow depends on that: without this rule it stops at "No rule to
+# make target 'all'".
+$(LIBDIR)/main.mk:
+ifneq (,$(shell grep "path *= *$(LIBDIR)" .gitmodules 2>/dev/null))
+	git submodule sync
+	git submodule update --init
+else
+ifneq (,$(wildcard $(ID_TEMPLATE_HOME)))
+	ln -s "$(ID_TEMPLATE_HOME)" $(LIBDIR)
+else
+	git clone -q --depth 10 -b main \
+	    https://github.com/martinthomson/i-d-template $(LIBDIR)
+endif
+endif
+
+# To refresh the template: rm -rf lib && make setup
 .PHONY: setup
-setup:
-	@if [ -f $(LIBDIR)/main.mk ]; then \
-	  echo "$(LIBDIR)/ is already present, nothing to do"; \
-	  echo "(to refresh it: rm -rf $(LIBDIR) && make setup)"; \
-	elif [ -f .gitmodules ] && grep -q "path *= *$(LIBDIR)" .gitmodules; then \
-	  git submodule sync && git submodule update --init; \
-	elif [ -n "$(ID_TEMPLATE_HOME)" ] && [ -d "$(ID_TEMPLATE_HOME)" ]; then \
-	  ln -sf "$(ID_TEMPLATE_HOME)" $(LIBDIR); \
-	else \
-	  git clone -q --depth 10 -b main \
-	    https://github.com/martinthomson/i-d-template $(LIBDIR); \
-	fi
+setup: $(LIBDIR)/main.mk
 
 # ---------------------------------------------------------------- registry --
 # Not named VENV/PY: lib/venv.mk uses both for the draft toolchain's own
