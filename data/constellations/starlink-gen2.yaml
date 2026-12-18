@@ -13,10 +13,13 @@ system_class: broadband
 status: deploying
 status_detail: >-
   Deploying under a partial grant. Authorised for 15,000 of the 29,988
-  satellites requested; the Commission has expressly deferred action on the
-  remainder. Carries the direct-to-cell (supplemental coverage from space)
-  service.
-status_asof: 2026-07
+  satellites requested; DA 26-36 expressly deferred action on the remainder.
+  Since 1 October 2026 ICFS has listed the application and its 2021
+  amendment as "Dismissed in Part" and closed. No order or public notice
+  explaining that action has been found, so how much of the deferred
+  remainder it covers is unknown. Carries the direct-to-cell (supplemental
+  coverage from space) service.
+status_asof: 2026-12
 services:
 - broadband
 - direct-to-device
@@ -64,20 +67,27 @@ counts:
     src: fcc-gen2-2022
     note: >-
       SpaceX's preferred configuration as applied for: 29,988 satellites at
-      altitudes from 340 km to 614 km. 14,988 of these remain deferred.
+      altitudes from 340 km to 614 km. DA 26-36 deferred 14,988 of these;
+      the application has since been listed as dismissed in part (see
+      regulatory). The figure stays as filed, since this count records what
+      was asked for.
 
 regulatory:
 - authority: FCC
   country: US
   kind: application
   file_number: SAT-LOA-20200526-00055
-  action: pending
+  action: dismissed-in-part
   date: 2020-05-26
   satellites: 29988
   scope: >-
     Gen2 application, as amended by SAT-AMD-20210818-00105. 29,988 satellites
-    at altitudes from 340 km to 614 km.
-  src: fcc-gen2-2022
+    at altitudes from 340 km to 614 km. ICFS lists both the application and
+    the amendment as "Dismissed in Part", status closed, with a last action
+    date of 2026-10-01 (checked 2026-12-18). The public notices attached to
+    the application stop in 2024, and no order has been found that says
+    which part was dismissed or how many satellites it concerns.
+  src: icfs-gen2
 - authority: FCC
   country: US
   kind: license-grant
@@ -210,6 +220,14 @@ sources:
   url: https://docs.fcc.gov/public/attachments/DA-26-36A1.pdf
   date: 2026-01-09
   retrieved: 2026-07-29
+- id: icfs-gen2
+  grade: primary
+  kind: fcc-application
+  title: >-
+    FCC ICFS, application summaries for SAT-LOA-20200526-00055 and
+    SAT-AMD-20210818-00105 (SpaceX Gen2), status as listed on 2026-12-18
+  url: https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-LOA-20200526-00055
+  retrieved: 2026-12-18
 - id: mcdowell-starlink
   grade: secondary
   kind: tracker
@@ -261,5 +279,5 @@ notes: >-
   simulator that wants a concrete Gen2 topology must choose one point in that
   feasible set, and should say which.
 added: 2026-07
-verified: 2026-07-29
+verified: 2026-12-18
 contributor: Juan A. Fraire (Inria)

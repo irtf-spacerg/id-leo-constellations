@@ -76,8 +76,8 @@ REG_KINDS = {
     "transfer", "procurement",
 }
 REG_ACTIONS = {
-    "granted", "granted-in-part", "pending", "deferred", "dismissed", "denied",
-    "withdrawn",
+    "granted", "granted-in-part", "pending", "deferred", "dismissed",
+    "dismissed-in-part", "denied", "withdrawn",
 }
 ITU_STAGES = {"API", "CR/C", "notification", "in-force", "expired"}
 SHELL_STATUSES = {

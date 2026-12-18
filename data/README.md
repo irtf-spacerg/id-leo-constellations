@@ -288,7 +288,8 @@ regulatory:
     call_sign: S2992/3069
     document: DA 26-36
     action: granted-in-part     # granted | granted-in-part | pending |
-                                # deferred | dismissed | denied | withdrawn
+                                # deferred | dismissed | dismissed-in-part |
+                                # denied | withdrawn
     date: 2026-01-09
     satellites: 15000
     scope: 'Second tranche of 7,500 Gen2 satellites; total authorised 15,000'

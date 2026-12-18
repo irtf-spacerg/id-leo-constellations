@@ -99,7 +99,8 @@ regulatory:
   call_sign: S0000
   document: FCC 00-00
   action: granted                # granted | granted-in-part | pending |
-                                 # deferred | dismissed | denied | withdrawn
+                                 # deferred | dismissed | dismissed-in-part |
+                                 # denied | withdrawn
   date: 2026-01-01
   satellites: 0
   scope: What this act actually authorised or changed
