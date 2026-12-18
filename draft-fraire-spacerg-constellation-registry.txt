@@ -5,8 +5,8 @@
 Systems and Protocol Aspects for Circumstellar Environments J. A. Fraire
 Internet-Draft                                                     Inria
 Intended status: Informational                                   D. York
-Expires: 20 June 2027                                   Internet Society
-                                                        17 December 2026
+Expires: 21 June 2027                                   Internet Society
+                                                        18 December 2026
 
 
   A Registry of Announced, Filed and Deployed Satellite Constellations
@@ -63,7 +63,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 20 June 2027.
+   This Internet-Draft will expire on 21 June 2027.
 
 Copyright Notice
 
@@ -407,8 +407,8 @@ Table of Contents
 Acknowledgments
 
    This registry grew out of a survey of announced and filed
-   constellations presented to the SPACE Research Group at IETF 126 in
-   Vienna, and the discussion that followed it.
+   constellations presented to the SPACE Research Group by Dan York at
+   IETF 126 in Vienna, and the discussion that followed it.
 
    The initial data set was compiled with the assistance of an AI coding
    assistant, working under the direction of the maintainers.  The
