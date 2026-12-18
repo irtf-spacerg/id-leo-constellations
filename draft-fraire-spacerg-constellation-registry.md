@@ -249,7 +249,7 @@ This document has no IANA actions.
 # Acknowledgments
 {:numbered="false"}
 
-This registry grew out of a survey of announced and filed constellations presented to the SPACE Research Group at IETF 126 in Vienna, and the discussion that followed it.
+This registry grew out of a survey of announced and filed constellations presented to the SPACE Research Group by Dan York at IETF 126 in Vienna, and the discussion that followed it.
 
 The initial data set was compiled with the assistance of an AI coding assistant, working under the direction of the maintainers.
 The registry's provenance and validation rules are partly a response to that fact: every count resolves to a declared source, grades are fixed by document type, and the automated checks reject any record that breaks either rule.
