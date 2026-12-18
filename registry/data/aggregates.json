@@ -3,7 +3,7 @@
  "records_counted": 35,
  "records_with_primary_source": 29,
  "total_launched": 15403,
- "total_licensed": 1049051,
+ "total_licensed": 1049168,
  "total_filed": 1663666,
  "total_announced": 19894,
  "totals_are_floors": true,
@@ -171,7 +171,7 @@
   },
   "telesat-lightspeed": {
    "records": 1,
-   "licensed": 0,
+   "licensed": 117,
    "filed": 0,
    "filed_is_floor": true
   }
