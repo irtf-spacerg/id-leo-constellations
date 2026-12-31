@@ -4395,6 +4395,298 @@
   "contributor": "Juan A. Fraire (Inria)"
  },
  {
+  "name": "SpaceX Lunarlink",
+  "slug": "spacex-lunarlink",
+  "family": "spacex-lunarlink",
+  "aka": [
+   "Lunarlink",
+   "SpaceX Lunarlink NGSO Satellite System"
+  ],
+  "operator": "Space Exploration Holdings, LLC",
+  "parent": "Space Exploration Technologies Corp. (SpaceX)",
+  "country": "US",
+  "jurisdiction": [
+   "US"
+  ],
+  "system_class": "relay-data-transport",
+  "status": "filed",
+  "status_detail": "Application filed 28 December 2026 for 605 satellites around the Moon and in cislunar space. ICFS lists it as \"Pending Review\" since 30 December 2026. It has not been accepted for filing yet, and there is no grant.",
+  "status_asof": "2026-12",
+  "services": [
+   "relay",
+   "backhaul",
+   "navigation",
+   "other"
+  ],
+  "orbit_regimes": [
+   "GEO",
+   "cislunar"
+  ],
+  "dual_use": "civil",
+  "filing": {
+   "authority": "FCC",
+   "administration": "USA",
+   "file_number": "SAT-LOA-20261228-00510",
+   "call_sign": "S03253",
+   "src": "icfs-lunarlink"
+  },
+  "counts": {
+   "filed": {
+    "value": 605,
+    "asof": "2026-12-28",
+    "src": "fcc-lunarlink-tech-a",
+    "breakdown": [
+     {
+      "label": "A. Lunar constellation",
+      "value": 288,
+      "src": "fcc-lunarlink-tech-a"
+     },
+     {
+      "label": "B. Cislunar cyclers",
+      "value": 48,
+      "src": "fcc-lunarlink-tech-a"
+     },
+     {
+      "label": "C1. High-inclination near-geosynchronous relays",
+      "value": 32,
+      "src": "fcc-lunarlink-tech-a"
+     },
+     {
+      "label": "C2. Super-synchronous relays",
+      "value": 84,
+      "src": "fcc-lunarlink-tech-a"
+     },
+     {
+      "label": "D1. Earth-Moon L1",
+      "value": 10,
+      "src": "fcc-lunarlink-tech-a"
+     },
+     {
+      "label": "D2. Earth-Moon L2",
+      "value": 10,
+      "src": "fcc-lunarlink-tech-a"
+     },
+     {
+      "label": "D3. Earth-Moon L4",
+      "value": 43,
+      "src": "fcc-lunarlink-tech-a"
+     },
+     {
+      "label": "D4. Earth-Moon L5",
+      "value": 43,
+      "src": "fcc-lunarlink-tech-a"
+     },
+     {
+      "label": "D5. Lunar distant retrograde orbits",
+      "value": 47,
+      "src": "fcc-lunarlink-tech-a"
+     }
+    ],
+    "note": "Maximum satellites per segment, from Table A.2.1. The narrative groups them as 288 in circular lunar orbits and 317 in cislunar space."
+   }
+  },
+  "regulatory": [
+   {
+    "authority": "FCC",
+    "country": "US",
+    "kind": "application",
+    "file_number": "SAT-LOA-20261228-00510",
+    "call_sign": "S03253",
+    "action": "pending",
+    "date": "2026-12-28",
+    "satellites": 605,
+    "scope": "Application for authority to launch and operate the SpaceX Lunarlink NGSO satellite system: 288 satellites in circular lunar orbits and 317 in cislunar space, with S-, Ku- and Ka-band links for TT&C and user service. Requests waivers of sections 2.106 (Table of Allocations), 25.114(c)(6) (orbital parameters), 25.114(a)(1) (Schedule S), 25.146(a)(2) and (c) (EPFD), and 25.156(d) and 25.157 (processing round). Also asks the FCC to apply the part 100 bond and milestone rules and to impose no surety bond.",
+    "src": "fcc-lunarlink-waivers"
+   }
+  ],
+  "shells": [
+   {
+    "label": "lunar-300-1800",
+    "status": "proposed",
+    "geometry_kind": "unknown",
+    "satellites": 288,
+    "code_status": "not-representable",
+    "code_note": "Segment A. Up to 10 shells of circular orbits at 300-1,800 km above the lunar surface, inclined 50-90 degrees to the Moon's equator. Altitude and inclination are ranges, and the filing gives no population, plane count or phasing per shell. The code would fail even with those values, because it measures altitude from the Earth's surface and names no other central body. The 288 is the maximum for the whole segment.",
+    "src": "fcc-lunarlink-tech-a"
+   },
+   {
+    "label": "lunar-imaging-below-300",
+    "status": "proposed",
+    "geometry_kind": "unknown",
+    "code_status": "not-representable",
+    "code_note": "Segment A. One additional shell below 300 km above the lunar surface, with up to ten satellites for high-resolution imaging. Only the upper bound of the altitude is given, with no inclination of its own and no plane count, and the central body is the Moon. Attachment B lists these satellites inside the segment's maximum of 288, so no separate count is entered here.",
+    "src": "fcc-lunarlink-tech-b"
+   },
+   {
+    "label": "cycler-9-day",
+    "status": "proposed",
+    "geometry_kind": "irregular",
+    "satellites": 48,
+    "code_status": "not-representable",
+    "code_note": "Segment B. Nine-day elliptical Earth-Moon cycler orbits, perigee altitude 5,000-30,000 km, apogee altitude about 323,000-348,000 km, nominal semi-major axis about 183,000 km (two-body, from the 9-day period), inclination 15-35 degrees. The narrative defines a cycler as a closed, periodic trajectory that \"repeatedly passes close to both Earth and the Moon at regular intervals\", and Attachment B says the orbits are kept by periodic trajectory-correction maneuvers. The code has one circular altitude and no way to state an orbit's timing with the Moon. No plane count is given.",
+    "src": "fcc-lunarlink-tech-a"
+   },
+   {
+    "label": "near-geosynchronous-35850",
+    "status": "proposed",
+    "geometry_kind": "unknown",
+    "altitude_km": 35850,
+    "satellites": 32,
+    "code_status": "not-representable",
+    "code_note": "Segment C1. Circular at a nominal 35,850 km, the only fixed altitude in the filing. The inclination is a range, 15-62 degrees, and no plane count or phasing is given. With those three values this shell could be encoded.",
+    "src": "fcc-lunarlink-tech-a"
+   },
+   {
+    "label": "super-synchronous-100000",
+    "status": "proposed",
+    "geometry_kind": "unknown",
+    "code_status": "not-representable",
+    "code_note": "Segment C2, first of three sub-envelopes. Circular Earth orbits at 100,000-120,000 km, inclination 15-35 degrees to match the lunar orbit. Both are ranges, with no plane count. The three sub-envelopes share a maximum of 84 satellites, and the filing does not split it.",
+    "src": "fcc-lunarlink-tech-a"
+   },
+   {
+    "label": "super-synchronous-140000",
+    "status": "proposed",
+    "geometry_kind": "unknown",
+    "code_status": "not-representable",
+    "code_note": "Segment C2, second sub-envelope. Circular Earth orbits at 140,000-160,000 km, inclination 15-35 degrees. Ranges, with no plane count. Shares the maximum of 84.",
+    "src": "fcc-lunarlink-tech-a"
+   },
+   {
+    "label": "super-synchronous-elliptical",
+    "status": "proposed",
+    "geometry_kind": "irregular",
+    "code_status": "not-representable",
+    "code_note": "Segment C2, third sub-envelope. Elliptical Earth orbits, perigee 180,000-200,000 km and apogee 260,000-280,000 km, inclination 15-35 degrees. Elliptical, given as ranges, with no plane count. Shares the maximum of 84.",
+    "src": "fcc-lunarlink-tech-a"
+   },
+   {
+    "label": "earth-moon-l1",
+    "status": "proposed",
+    "geometry_kind": "irregular",
+    "satellites": 10,
+    "code_status": "not-representable",
+    "code_note": "Segment D1. Halo and Lissajous orbits near the Earth-Moon L1 point, with periods of 7-20 days. The filing defines them by libration point, orbit family and period, in the frame that rotates with the Earth and the Moon. They have no central body, fixed altitude or orbital plane in the code's sense.",
+    "src": "fcc-lunarlink-tech-a"
+   },
+   {
+    "label": "earth-moon-l2",
+    "status": "proposed",
+    "geometry_kind": "irregular",
+    "satellites": 10,
+    "code_status": "not-representable",
+    "code_note": "Segment D2. Halo and Lissajous orbits near the Earth-Moon L2 point, with periods of 7-20 days. Same reasons as L1.",
+    "src": "fcc-lunarlink-tech-a"
+   },
+   {
+    "label": "earth-moon-l4",
+    "status": "proposed",
+    "geometry_kind": "irregular",
+    "satellites": 43,
+    "code_status": "not-representable",
+    "code_note": "Segment D3. Periodic orbits of the short-period family about the Earth-Moon L4 point, with periods of 10-28 days. Defined in the rotating Earth-Moon frame by point, family and period, for which the code has no fields.",
+    "src": "fcc-lunarlink-tech-a"
+   },
+   {
+    "label": "earth-moon-l5",
+    "status": "proposed",
+    "geometry_kind": "irregular",
+    "satellites": 43,
+    "code_status": "not-representable",
+    "code_note": "Segment D4. Periodic orbits of the short-period family about the Earth-Moon L5 point, with periods of 10-28 days. Same reasons as L4.",
+    "src": "fcc-lunarlink-tech-a"
+   },
+   {
+    "label": "lunar-distant-retrograde",
+    "status": "proposed",
+    "geometry_kind": "irregular",
+    "satellites": 47,
+    "code_status": "not-representable",
+    "code_note": "Segment D5. Distant retrograde orbits around the Moon with periods of 4-28 days. They depend on the gravity of both the Earth and the Moon, are periodic in the rotating Earth-Moon frame, and have no fixed altitude above either body. The filing gives the period range only.",
+    "src": "fcc-lunarlink-tech-a"
+   }
+  ],
+  "spectrum": [
+   "S",
+   "Ku",
+   "Ka",
+   "optical"
+  ],
+  "spectrum_detail": "Attachment A, Tables A.2.2 and A.2.3. With earth stations, for TT&C: 2200-2290 MHz, 18.8-19.3 GHz and 25.5-27.0 GHz (space-to-Earth); 2025-2110 MHz, 22.55-23.15 GHz and 28.6-29.1 GHz (Earth-to-space). Between space stations, for user service and TT&C: 10.7-13.4, 13.75-15.35 and 15.43-15.63 GHz in Ku-band; 17.3-21.2, 21.4-23.6, 24.25-25.25 and 25.5-31.0 GHz in Ka-band. The band letters are the filing's own. Optical links carry most of the backhaul and are outside the application.",
+  "isl": "optical-planned",
+  "isl_detail": "Per the narrative, \"most Lunarlink backhaul traffic will travel over optical links through SpaceX's existing satellite systems in low Earth orbit\", which makes Starlink the system's main path to the ground. The narrative adds that optical links are outside the FCC's jurisdiction, so the application covers only the radio links and gives no optical capacity or topology. Ku- and Ka-band inter-satellite links carry user service to Starship and other spacecraft, and TT&C with Starlink and other Lunarlink satellites.",
+  "sat_mass_kg": 2500,
+  "launch": {
+   "providers": [
+    "SpaceX"
+   ],
+   "vehicles": [
+    "Starship"
+   ],
+   "src": "fcc-lunarlink-tech-b"
+  },
+  "sources": [
+   {
+    "id": "icfs-lunarlink",
+    "grade": "primary",
+    "kind": "fcc-application",
+    "title": "FCC ICFS, Space Exploration Holdings, LLC, \"SpaceX Lunarlink System\", application summary for SAT-LOA-20261228-00510 (Call Sign S03253), status as listed on 2026-12-31",
+    "url": "https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-LOA-20261228-00510",
+    "date": "2026-12-28",
+    "retrieved": "2026-12-31"
+   },
+   {
+    "id": "fcc-lunarlink-narrative",
+    "grade": "primary",
+    "kind": "fcc-application",
+    "title": "Space Exploration Holdings, LLC, \"Application to Launch and Operate the SpaceX Lunarlink NGSO Satellite System\", legal narrative (SAT-LOA-20261228-00510)",
+    "url": "https://api-prod.fcc.gov/icfs-attachment/exp/api/v1/3866ecc03ba957507491fcc964e45a2c",
+    "date": "2026-12-28",
+    "retrieved": "2026-12-31"
+   },
+   {
+    "id": "fcc-lunarlink-tech-a",
+    "grade": "primary",
+    "kind": "operator-technical",
+    "title": "SpaceX Lunarlink Non-Geostationary Satellite System, Attachment A, \"Technical Information to Supplement Schedule S\": orbital envelopes (Table A.2.1) and spectrum (Tables A.2.2 and A.2.3) (SAT-LOA-20261228-00510)",
+    "url": "https://api-prod.fcc.gov/icfs-attachment/exp/api/v1/4297f0003b2d57507491fcc964e45adf",
+    "date": "2026-12-28",
+    "retrieved": "2026-12-31"
+   },
+   {
+    "id": "fcc-lunarlink-tech-b",
+    "grade": "primary",
+    "kind": "operator-technical",
+    "title": "SpaceX Lunarlink Non-Geostationary Satellite System, Attachment B, \"Orbital Debris Mitigation Plan\" (SAT-LOA-20261228-00510)",
+    "url": "https://api-prod.fcc.gov/icfs-attachment/exp/api/v1/a97620043ba957507491fcc964e45af0",
+    "date": "2026-12-28",
+    "retrieved": "2026-12-31"
+   },
+   {
+    "id": "fcc-lunarlink-waivers",
+    "grade": "primary",
+    "kind": "fcc-application",
+    "title": "Space Exploration Holdings, LLC, \"Waiver Requests\" for the SpaceX Lunarlink system (SAT-LOA-20261228-00510)",
+    "url": "https://api-prod.fcc.gov/icfs-attachment/exp/api/v1/1ebb34843b2d57507491fcc964e45a84",
+    "date": "2026-12-28",
+    "retrieved": "2026-12-31"
+   },
+   {
+    "id": "fcc-lunarlink-schedule-s",
+    "grade": "primary",
+    "kind": "operator-technical",
+    "title": "FCC Form 312 Schedule S for Lunarlink, technical and operational description (SAT-LOA-20261228-00510)",
+    "url": "https://api-prod.fcc.gov/icfs-attachment/exp/api/v1/7d9eb4883b2d57507491fcc964e45a96",
+    "date": "2026-12-28",
+    "retrieved": "2026-12-31"
+   }
+  ],
+  "notes": "Scope: this is the first record with no satellites planned for operation in low Earth orbit. It is in the registry because the service is connectivity, for users on the lunar surface and for spacecraft on the way there, and because most of its traffic is to reach the Earth through Starlink. The imaging shell and the positioning service are secondary functions of the same satellites and licence, which is why `services` lists navigation and other. Exclude this record from any total that is meant to cover LEO only. Orbits: Table A.2.1 gives approximate envelopes, and the filing says \"SpaceX will not occupy an entire envelope\". It asks for a waiver of the rule that requires plane counts, satellites per plane and inclinations, because its orbits \"do not fit cleanly into typical NGSO planes\". None of the twelve entries under `shells` has a constellation code. Ranges and ellipses were already known limits of draft-piraux-space-constellation-code. Orbits around another body, and periodic orbits of the Earth-Moon system (cyclers, halo and Lissajous orbits, L4 and L5 orbits, distant retrograde orbits), are a new class of not-representable case. Inclinations are referenced to the Moon's equator for the lunar constellation and to the Earth's equator for every other segment. The filing asks for up to 10 lunar shells and expects to operate no more than 3 or 4 at any one time, chosen after coordination with NASA and other lunar operators. The imaging shell below 300 km appears in the narrative, the waiver requests and Attachment B, and is missing from Table A.2.1 in Attachment A. Attachment B puts its satellites, up to ten, in the lunar segment, whose maximum is 288, and its total stays at 605. The waiver text can be read as adding them to the 288. This record follows Attachment B. `orbit_regimes` says GEO for the 32 inclined near-geosynchronous relays, which are not geostationary: they cross the geostationary belt twice a day. The filing counts them among its 317 cislunar satellites. ITU: Attachment A states that no system information has been submitted for ITU publication yet, so there is no `itu` block. The mass of 2,500 kg is from Attachment B, which does not say whether it is dry or wet. The design life is five years. Satellites are to be released by Starship, at first below 300 km in low Earth orbit, and raise themselves from there. The filing gives no launch or service date. ICFS records the filing at 22:35 on 28 December 2026 and lists the documents under 29 December. This record uses the filing date. Schedule S leaves its orbital section empty; the orbits are in Attachment A. Provenance gap: the beam database attached to Schedule S (lunarlink_beams.mdb) has not been opened. It bears on antenna and power data, which this record does not carry.",
+  "added": "2026-12",
+  "verified": "2026-12-31",
+  "contributor": "Juan A. Fraire (Inria)"
+ },
+ {
   "name": "SpaceX Orbital Data Center System",
   "slug": "spacex-orbital-data-center",
   "family": "spacex-orbital-compute",
@@ -4410,8 +4702,8 @@
   ],
   "system_class": "orbital-compute",
   "status": "licensed",
-  "status_detail": "Authorised 25 November 2026 for 1,000,000 satellites (DA 26-1273, granted in part and deferred in part), on an application filed 30 January 2026. Nothing launched. The grant covers backup and emergency Ka-band TT&C only, and satellites above 600 km need a further modification application before they can be deployed. This single authorisation outweighs every other licence in the registry combined.",
-  "status_asof": "2026-11",
+  "status_detail": "Authorised 25 November 2026 for 1,000,000 satellites (granted in part and deferred in part), on an application filed 30 January 2026. The grant was released as DA 26-1273 on 25 November 2026, and again in a new text, DA 26-1384, on 28 December 2026 with the same Action Date. Nothing launched. The grant covers backup and emergency Ka-band TT&C only, and satellites that will not be disposed of by atmospheric re-entry need a further modification application before they can be deployed. This single authorisation outweighs every other licence in the registry combined.",
+  "status_asof": "2026-12",
   "services": [
    "orbital-compute"
   ],
@@ -4424,15 +4716,15 @@
    "administration": "USA",
    "file_number": "SAT-LOA-20260108-00016",
    "call_sign": "S00798",
-   "document": "DA 26-1273",
-   "src": "fcc-odc-order-2026"
+   "document": "DA 26-1384",
+   "src": "fcc-odc-order-2026-12"
   },
   "counts": {
    "licensed": {
     "value": 1000000,
     "asof": "2026-11-25",
-    "src": "fcc-odc-order-2026",
-    "note": "The grant covers \"a constellation of 1,000,000 NGSO satellites\", and its deployment milestones are computed on that maximum. Deployment above 600 km, where four of the six nominal shells sit, is conditioned on a further modification application with a final debris mitigation plan."
+    "src": "fcc-odc-order-2026-12",
+    "note": "The grant covers \"a constellation of 1,000,000 NGSO satellites\", and its deployment milestones are computed on that maximum, in both texts (DA 26-1273 and DA 26-1384). The count dates from the grant's Action Date, which DA 26-1384 keeps. Deploying any satellite that will not be disposed of by atmospheric re-entry is conditioned on a further modification application with a final debris mitigation plan. SpaceX's deferred request to dispose of satellites otherwise concerns satellites above 600 km, where four of the six nominal shells sit."
    },
    "filed": {
     "value": 1000000,
@@ -4472,7 +4764,7 @@
     "file_number": "SAT-LOA-20260108-00016",
     "action": "denied",
     "date": "2026-03-06",
-    "scope": "Petitions to deny by Kuiper Systems LLC (Amazon Leo), Viasat Inc. and the American Astronomical Society, on interference, orbital debris, the milestone waiver and astronomy. All three denied in DA 26-1273.",
+    "scope": "Petitions to deny by Kuiper Systems LLC (Amazon Leo), Viasat Inc. and the American Astronomical Society, on interference, orbital debris, the milestone waiver and astronomy. All three denied in DA 26-1273, and in the same terms in DA 26-1384.",
     "src": "fcc-odc-order-2026"
    },
    {
@@ -4482,7 +4774,7 @@
     "file_number": "SAT-LOA-20260108-00016",
     "action": "pending",
     "date": "2026-07-08",
-    "scope": "DarkSky International, Environment America and PEER petition the FCC to prepare a programmatic environmental impact statement under NEPA covering all pending orbital data centre applications (SpaceX, Starcloud, Blue Origin, Cowboy Space), and to pause licensing until it is complete. In the alternative the petition asks to be treated as a petition to deny each application under 47 CFR 1.1313(a). DA 26-1273 dismisses the NEPA arguments on this application's record, citing the Commission's October 2026 NEPA Order (FCC 26-64), without naming this petition.",
+    "scope": "DarkSky International, Environment America and PEER petition the FCC to prepare a programmatic environmental impact statement under NEPA covering all pending orbital data centre applications (SpaceX, Starcloud, Blue Origin, Cowboy Space), and to pause licensing until it is complete. In the alternative the petition asks to be treated as a petition to deny each application under 47 CFR 1.1313(a). Both texts of the grant (DA 26-1273, DA 26-1384) dismiss the NEPA arguments on this application's record, citing the Commission's October 2026 NEPA Order (FCC 26-64), without naming this petition.",
     "src": "darksky-peis-petition-2026"
    },
    {
@@ -4495,7 +4787,20 @@
     "action": "granted-in-part",
     "date": "2026-11-25",
     "satellites": 1000000,
-    "scope": "Memorandum Opinion and Order and Authorization, by the Chief of the Space Bureau on delegated authority. Authorises backup and emergency TT&C (Space Operation Service) at 18.8-19.3 GHz (space-to-Earth) and 28.6-29.1 GHz (Earth-to-space), unprotected and non-interference, for a constellation of 1,000,000 NGSO satellites in 50 km shells between 500 and 1,002 km at 30-degree and sun-synchronous inclinations. Waives the processing round rules (25.156, 25.157), the surety bond (25.165) and the Schedule S limits (25.114(a)(1)), and on the Bureau's own motion the U.S. Table (2.106(a)). Replaces the part 25 milestones with the new part 100 schedule. Defers the request to dispose of satellites other than by atmospheric re-entry, and makes deployment above 600 km wait on a modification application with a final debris mitigation plan. Environmental and optical-astronomy objections are dismissed as outside the Commission's authority. Fifteen- year term from the first satellite in orbit; semi-annual reporting on conjunctions, re-entries and deployed satellites.",
+    "scope": "Memorandum Opinion and Order and Authorization, by the Chief of the Space Bureau on delegated authority, as first released. Its grant gives the 50 km shells as lying between 500 and 1,002 km, and says the authorisation becomes null and void if the satellites are not deployed on the milestone schedule. Paragraph 11 of its order makes deployment above 600 km wait on a modification application with a final debris mitigation plan, while condition 4 ties the same application to satellites that will not be disposed of by atmospheric re-entry. A new text, DA 26-1384, followed on 28 December 2026; its other terms are as in that entry.",
+    "src": "fcc-odc-order-2026"
+   },
+   {
+    "authority": "FCC",
+    "country": "US",
+    "kind": "license-grant",
+    "file_number": "SAT-LOA-20260108-00016",
+    "call_sign": "S00798",
+    "document": "DA 26-1384",
+    "action": "granted-in-part",
+    "date": "2026-12-28",
+    "satellites": 1000000,
+    "scope": "Memorandum Opinion and Order and Authorization, by the Chief of the Space Bureau on delegated authority, adopted and released 28 December 2026. The grant's Action Date stays 25 November 2026, and the text neither mentions DA 26-1273 nor says why it was issued. Authorises backup and emergency TT&C (Space Operation Service) at 18.8-19.3 GHz (space-to-Earth) and 28.6-29.1 GHz (Earth-to-space), unprotected and non-interference, for a constellation of 1,000,000 NGSO satellites in 50 km shells between 500 and 2,000 km at 30-degree and sun-synchronous inclinations, with six nominal shells between 550 and 1,002 km. Before deploying any satellite outside those nominal parameters, SpaceX must file a supplement with the updated altitudes and inclinations and any modified ITU filings. Waives the processing round rules (25.156, 25.157), the surety bond (25.165) and the Schedule S limits (25.114(a)(1)), and on the Bureau's own motion the U.S. Table (2.106(a)). Replaces the part 25 milestones with the new part 100 schedule; a missed milestone results in partial termination of the authorisation (section 100.146(b)(3)). Defers the request to dispose of satellites other than by atmospheric re-entry, and makes the deployment of any such satellite wait on a modification application with a final debris mitigation plan (condition 4 and paragraph 11). Environmental and optical-astronomy objections are dismissed as outside the Commission's authority. Fifteen-year term from the first satellite in orbit; semi-annual reporting on conjunctions, re-entries and deployed satellites.",
     "milestones": [
      {
       "count": 1,
@@ -4521,7 +4826,7 @@
       "status": "pending"
      }
     ],
-    "src": "fcc-odc-order-2026"
+    "src": "fcc-odc-order-2026-12"
    }
   ],
   "shells": [
@@ -4530,8 +4835,8 @@
     "status": "authorised",
     "geometry_kind": "unknown",
     "code_status": "not-representable",
-    "code_note": "Nominal operational shell 550-568 km at 26-32 degrees. An altitude band and an inclination range, with no per-shell population, plane count or phasing. Below 600 km, so deployable under the grant as it stands.",
-    "src": "fcc-odc-order-2026"
+    "code_note": "Nominal operational shell 550-568 km at 26-32 degrees. An altitude band and an inclination range, with no per-shell population, plane count or phasing. Below 600 km, under the altitudes covered by SpaceX's deferred request to dispose of satellites other than by re-entry.",
+    "src": "fcc-odc-order-2026-12"
    },
    {
     "label": "sso-565",
@@ -4540,7 +4845,7 @@
     "inclination_deg": 97.7,
     "code_status": "not-representable",
     "code_note": "Nominal operational shell 565-585 km at 97.7 degrees (sun-synchronous). No per-shell population, plane count or phasing, and a local time of the ascending node the code cannot express. Below 600 km.",
-    "src": "fcc-odc-order-2026"
+    "src": "fcc-odc-order-2026-12"
    },
    {
     "label": "leo-30-686",
@@ -4548,8 +4853,8 @@
     "geometry_kind": "unknown",
     "inclination_deg": 30.0,
     "code_status": "not-representable",
-    "code_note": "Nominal operational shell 686-718 km at 30 degrees. Above 600 km: deployment waits on a modification application with a final debris mitigation plan.",
-    "src": "fcc-odc-order-2026"
+    "code_note": "Nominal operational shell 686-718 km at 30 degrees. Above 600 km, where SpaceX asked to dispose of satellites other than by re-entry; any satellite not disposed of by re-entry waits on a modification application with a final debris mitigation plan.",
+    "src": "fcc-odc-order-2026-12"
    },
    {
     "label": "sso-707",
@@ -4557,8 +4862,8 @@
     "geometry_kind": "sso-band",
     "inclination_deg": 97.2,
     "code_status": "not-representable",
-    "code_note": "Nominal operational shell 707-744 km at 97.2 degrees (sun-synchronous). Above 600 km: deployment waits on a modification application.",
-    "src": "fcc-odc-order-2026"
+    "code_note": "Nominal operational shell 707-744 km at 97.2 degrees (sun-synchronous). Above 600 km: a satellite not disposed of by re-entry waits on a modification application.",
+    "src": "fcc-odc-order-2026-12"
    },
    {
     "label": "leo-30-946",
@@ -4566,8 +4871,8 @@
     "geometry_kind": "unknown",
     "inclination_deg": 30.0,
     "code_status": "not-representable",
-    "code_note": "Nominal operational shell 946-978 km at 30 degrees. Above 600 km: deployment waits on a modification application.",
-    "src": "fcc-odc-order-2026"
+    "code_note": "Nominal operational shell 946-978 km at 30 degrees. Above 600 km: a satellite not disposed of by re-entry waits on a modification application.",
+    "src": "fcc-odc-order-2026-12"
    },
    {
     "label": "sso-967",
@@ -4575,8 +4880,8 @@
     "geometry_kind": "sso-band",
     "inclination_deg": 99.4,
     "code_status": "not-representable",
-    "code_note": "Nominal operational shell 967-1,002 km at 99.4 degrees (sun-synchronous). Above 600 km: deployment waits on a modification application.",
-    "src": "fcc-odc-order-2026"
+    "code_note": "Nominal operational shell 967-1,002 km at 99.4 degrees (sun-synchronous). Above 600 km: a satellite not disposed of by re-entry waits on a modification application.",
+    "src": "fcc-odc-order-2026-12"
    }
   ],
   "isl": "optical",
@@ -4585,10 +4890,19 @@
    "Ka",
    "optical"
   ],
-  "spectrum_detail": "Ka-band 18.8-19.3 GHz (space-to-Earth) and 28.6-29.1 GHz (Earth-to-space) for backup and emergency TT&C only, on an unprotected and non-interference basis, under a waiver of the U.S. Table (DA 26-1273). SpaceX states it does not plan to use the Ka-band except for limited emergency operations; communications are optical.",
+  "spectrum_detail": "Ka-band 18.8-19.3 GHz (space-to-Earth) and 28.6-29.1 GHz (Earth-to-space) for backup and emergency TT&C only, on an unprotected and non-interference basis, under a waiver of the U.S. Table (condition 1 of the grant, the same in DA 26-1273 and DA 26-1384). SpaceX states it does not plan to use the Ka-band except for limited emergency operations; communications are optical.",
   "target_completion": "2040-11-25",
   "target_completion_kind": "regulatory-milestone",
   "sources": [
+   {
+    "id": "fcc-odc-order-2026-12",
+    "grade": "primary",
+    "kind": "fcc-order",
+    "title": "FCC Space Bureau, Memorandum Opinion and Order and Authorization, DA 26-1384, \"Space Exploration Holdings, LLC, Application for Launch and Operating Authority for the SpaceX Orbital Data Center System\" (ICFS SAT-LOA-20260108-00016, Call Sign S00798)",
+    "url": "https://docs.fcc.gov/public/attachments/DA-26-1384A1.pdf",
+    "date": "2026-12-28",
+    "retrieved": "2026-12-31"
+   },
    {
     "id": "fcc-odc-order-2026",
     "grade": "primary",
@@ -4641,12 +4955,12 @@
     "claim": "1,198,120 satellites planned",
     "claimed_by": "york-ietf126",
     "registry_value": "1,000,000 requested; 1,000,000 authorised 25 November 2026",
-    "note": "The application, as described in the FCC's own acceptance notice, is for \"up to one million satellites\", and DA 26-1273 authorises exactly 1,000,000. The 1,198,120 figure is Jonathan McDowell's, from his constellation list, as Dan York confirmed on 29 July 2026. The registry could not locate that specific entry on the page on 30 July 2026 and so cannot say how the figure was derived. The grant lists six nominal shells without per-shell counts, so it does not explain the difference either. This matters more than most discrepancies here because the application accounts for roughly half of the widely quoted 2.3 million aggregate, so a 198,120 difference is about 8 per cent of the headline number."
+    "note": "The application, as described in the FCC's own acceptance notice, is for \"up to one million satellites\", and the grant authorises exactly 1,000,000 in both its texts (DA 26-1273 and DA 26-1384). The 1,198,120 figure is Jonathan McDowell's, from his constellation list, as Dan York confirmed on 29 July 2026. The registry could not locate that specific entry on the page on 30 July 2026 and so cannot say how the figure was derived. The grant lists six nominal shells without per-shell counts, so it does not explain the difference either. This matters more than most discrepancies here because the application accounts for roughly half of the widely quoted 2.3 million aggregate, so a 198,120 difference is about 8 per cent of the headline number."
    }
   ],
-  "notes": "Reported in the press as connected to the SpaceX/xAI merger. The grant is a radio authorisation only: backup and emergency Ka-band TT&C in the Space Operation Service. The compute payload and the optical links that carry the system's traffic are outside what the FCC licenses, which is worth remembering when reading the grant as evidence about data-centre capacity. The grant applies the new part 100 deployment schedule (Space Modernization Report and Order, FCC 26-47) in place of the part 25 milestones, with the surety bond waived: one satellite by 25 November 2033, 10 per cent by 2035, half by 2038 and all by 2040, or the authorisation becomes void. SpaceX first asked to waive milestones altogether and withdrew that request on 19 October 2026. The licensed count therefore carries milestones but no bond, and its first milestone is a single satellite seven years out. The order dates the application 30 January 2026 in the grant and 20 January 2026 in a footnote; this record uses 30 January, which matches DA 26-113. Provenance gap: the application narrative, its Attachment A and SpaceX's letter of 29 May 2026 that gives the nominal shells have not been read.",
+  "notes": "Reported in the press as connected to the SpaceX/xAI merger. The grant is a radio authorisation only: backup and emergency Ka-band TT&C in the Space Operation Service. The compute payload and the optical links that carry the system's traffic are outside what the FCC licenses, which is worth remembering when reading the grant as evidence about data-centre capacity. The grant applies the new part 100 deployment schedule (Space Modernization Report and Order, FCC 26-47) in place of the part 25 milestones, with the surety bond waived: one satellite by 25 November 2033, 10 per cent by 2035, half by 2038 and all by 2040. Under DA 26-1384 a missed milestone results in partial termination of the authorisation, citing section 100.146(b)(3) of the part 100 rules; DA 26-1273 said the authorisation would become null and void. SpaceX first asked to waive milestones altogether and withdrew that request on 19 October 2026. The licensed count therefore carries milestones but no bond, and its first milestone is a single satellite seven years out. Two texts of the grant exist: DA 26-1273, released 25 November 2026, and DA 26-1384, adopted and released 28 December 2026 with the same file number, call sign and Action Date. DA 26-1384 does not mention DA 26-1273 or say why it was issued. Compared word by word, the new text widens the authorised altitude range from 500-1,002 km to 500-2,000 km, the range of the application, and keeps the six nominal shells; requires a supplement before any deployment outside those shells; replaces \"null and void\" with partial termination for a missed milestone; and brings paragraph 11 of the order into line with condition 4, so that the modification application is needed for satellites that will not be disposed of by atmospheric re-entry where the old paragraph 11 named all satellites above 600 km. The other changes correct typing errors and complete one citation. This record follows DA 26-1384. The order dates the application 30 January 2026 in the grant and 20 January 2026 in a footnote; this record uses 30 January, which matches DA 26-113. Provenance gap: the application narrative, its Attachment A and SpaceX's letter of 29 May 2026 that gives the nominal shells have not been read.",
   "added": "2026-07",
-  "verified": "2026-11-25",
+  "verified": "2026-12-31",
   "contributor": "Juan A. Fraire (Inria)"
  },
  {
