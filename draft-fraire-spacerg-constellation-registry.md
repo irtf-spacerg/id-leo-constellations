@@ -119,6 +119,20 @@ Contributors who prefer not to use git can fill in a form on the registry page, 
 The registry changes continuously, as filings are made, granted, modified and withdrawn.
 Its records are only comparable over time if the quantities and the rungs of commitment defined in this document keep their meaning, so changing one of those definitions requires an update to this document.
 
+## Status of an entry
+
+An entry in the registry is a dated observation of public records, and it confers no status.
+It grants no rights or priority, implies no endorsement, and creates no obligation for the operator, who is neither asked nor expected to register.
+Anyone can propose a record or a correction, and the evidence for it is always a document produced elsewhere.
+The authoritative records stay with the bodies that keep them: national regulators for authorisations, the ITU Radiocommunication Bureau for satellite network filings and the Master International Frequency Register for recorded assignments, and the United Nations Register of Objects Launched into Outer Space for launched objects.
+Where a record and one of those sources disagree, the record is corrected, or it states why it differs, for instance when a register lags behind launches.
+
+The maintainers have no authority over any system the registry describes.
+Their responsibility is limited to applying the validation and evidence rules of this document, re-verifying records, and correcting errors when they are reported.
+
+Because records are anchored on filing references, records kept by different groups can be merged, and duplicates can be found by those references.
+Several registries could therefore share this data model and exchange records without a central registrar.
+
 ## One record, one authorisation
 
 A record describes one authorisation.
