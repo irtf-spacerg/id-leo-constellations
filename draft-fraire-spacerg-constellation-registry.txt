@@ -5,8 +5,8 @@
 Systems and Protocol Aspects for Circumstellar Environments J. A. Fraire
 Internet-Draft                                                     Inria
 Intended status: Informational                                   D. York
-Expires: 21 June 2027                                   Internet Society
-                                                        18 December 2026
+Expires: 4 July 2027                                    Internet Society
+                                                        31 December 2026
 
 
   A Registry of Announced, Filed and Deployed Satellite Constellations
@@ -63,7 +63,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 21 June 2027.
+   This Internet-Draft will expire on 4 July 2027.
 
 Copyright Notice
 
@@ -381,16 +381,16 @@ Table of Contents
    [I-D.piraux-space-constellation-code]
               Piraux, M. and J. A. Fraire, "A code to describe satellite
               constellations", Work in Progress, Internet-Draft, draft-
-              piraux-space-constellation-code-02, 6 July 2026,
+              piraux-space-constellation-code-03, 29 December 2026,
               <https://datatracker.ietf.org/doc/html/draft-piraux-space-
-              constellation-code-02>.
+              constellation-code-03>.
 
    [I-D.sastry-spacerg-space-research-infra-typology]
               Sastry, N. and J. A. Fraire, "A typology of Space Research
               Infrastructures", Work in Progress, Internet-Draft, draft-
-              sastry-spacerg-space-research-infra-typology-01, 7 August
-              2026, <https://datatracker.ietf.org/doc/html/draft-sastry-
-              spacerg-space-research-infra-typology-01>.
+              sastry-spacerg-space-research-infra-typology-02, 28
+              December 2026, <https://datatracker.ietf.org/doc/html/
+              draft-sastry-spacerg-space-research-infra-typology-02>.
 
    [REGISTRY] IRTF Space Research Group, "SPACERG Satellite
               Constellation Registry", <https://irtf-spacerg.github.io/
