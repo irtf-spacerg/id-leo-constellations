@@ -83,7 +83,9 @@ An entry should be:
 **Scope: Internet-related systems.** The registry follows the scope of the
 IETF 126 survey it grew from. Dan York set that scope explicitly: LEO
 constellations providing Internet access, or Internet-related services such as
-orbital data centres. Constellations flown for imaging, remote sensing,
+orbital data centres. Systems that reach beyond LEO, such as the lunar and
+cislunar relays of `spacex-lunarlink`, are in scope when the service is
+connectivity. Constellations flown for imaging, remote sensing,
 navigation, or as pure IoT or sensor networks are out of scope, even though
 general trackers such as Jonathan McDowell's tables include them. This is why
 the registry's totals are smaller than those trackers' and should not be
@@ -528,6 +530,12 @@ and each names the record where it can be inspected:
   (`spacex-orbital-data-center`, `starcloud`)
 - **Multi-orbit systems** mixing LEO and MEO in one constellation.
   (`blue-origin-terawave`)
+- **Orbits around the Moon and in the Earth-Moon system.** The code measures
+  altitude from the Earth's surface, so a circular shell around the Moon has no
+  code even when it is fully specified. Halo and Lissajous orbits, L4 and L5
+  orbits and distant retrograde orbits are defined by an orbit family and a
+  period in a frame that rotates with the Moon, and cyclers by their timing
+  with the Moon. The code has a field for none of these. (`spacex-lunarlink`)
 
 The record-level `constellation_code` is the `+`-join of the shell codes that
 are in a `deployed`, `deploying` or `authorised` state, with

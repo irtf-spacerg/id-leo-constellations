@@ -43,8 +43,8 @@ regulatory commitment it has demonstrably reached:
 | Rung | Satellites | Records |
 |---|---:|---:|
 | In orbit | 13,353 | 12 |
-| Authorised by a national regulator | 1,025,330 | 7 |
-| Applied for, not granted | 371,841 | 9 |
+| Authorised by a national regulator | 1,025,447 | 7 |
+| Applied for, not granted | 372,446 | 10 |
 | ITU coordination request only | 6,080 | 1 |
 | ITU advance publication only | 206,092 | 4 |
 | Announced, no filing found | 348 | 2 |
@@ -159,7 +159,10 @@ affected records and summarised for that draft's authors:
 5. Sub-shells sharing altitude and inclination cannot be distinguished.
 6. Sun-synchronous local time, repeating ground tracks and formation flying
    have no representation at all.
+7. Orbits around the Moon and periodic orbits of the Earth-Moon system are
+   outside the notation: it measures altitude from the Earth's surface and has
+   no field for an orbit family or a period.
 
-Fifteen of the current records carry at least one shell marked
+Sixteen of the current records carry at least one shell marked
 `not-representable`. That is a result about the notation, produced by trying
 to use it.
