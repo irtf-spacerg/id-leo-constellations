@@ -329,8 +329,10 @@ milestone is a hard, dated, enforceable obligation with a known consequence
 for failure. Under the FCC's part 25 rules that meant reduction of the
 authorisation to the number actually in orbit, plus forfeiture of the surety
 bond. Under the part 100 schedule the FCC applied from 2026 (first seen here
-in DA 26-1273), a missed milestone makes the authorisation null and void, and
-the bond can be waived. Recording milestones
+in the grant to `spacex-orbital-data-center`), a missed milestone results in
+partial termination of the authorisation, and the bond can be waived. DA
+26-1384 cites section 100.146(b)(3) for that rule; DA 26-1273, the grant's
+first text, had said null and void. Recording milestones
 lets a reader see when a paper constellation must either fly or shrink.
 
 The ITU has milestones of its own. Under
