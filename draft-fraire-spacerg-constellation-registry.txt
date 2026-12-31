@@ -82,13 +82,14 @@ Table of Contents
      1.1.  The four quantities
      1.2.  Why a filing is not a plan
    2.  The registry
-     2.1.  One record, one authorisation
-     2.2.  Evidence grading
-     2.3.  Regulatory commitment as a ladder
-     2.4.  Orbital geometry
-     2.5.  Point-in-time observations
-     2.6.  Scope and inclusion criteria
-     2.7.  Limits of the totals
+     2.1.  Status of an entry
+     2.2.  One record, one authorisation
+     2.3.  Evidence grading
+     2.4.  Regulatory commitment as a ladder
+     2.5.  Orbital geometry
+     2.6.  Point-in-time observations
+     2.7.  Scope and inclusion criteria
+     2.8.  Limits of the totals
    3.  Relationship to other SPACERG work
    4.  Security Considerations
    5.  IANA Considerations
@@ -185,7 +186,33 @@ Table of Contents
    keep their meaning, so changing one of those definitions requires an
    update to this document.
 
-2.1.  One record, one authorisation
+2.1.  Status of an entry
+
+   An entry in the registry is a dated observation of public records,
+   and it confers no status.  It grants no rights or priority, implies
+   no endorsement, and creates no obligation for the operator, who is
+   neither asked nor expected to register.  Anyone can propose a record
+   or a correction, and the evidence for it is always a document
+   produced elsewhere.  The authoritative records stay with the bodies
+   that keep them: national regulators for authorisations, the ITU
+   Radiocommunication Bureau for satellite network filings and the
+   Master International Frequency Register for recorded assignments, and
+   the United Nations Register of Objects Launched into Outer Space for
+   launched objects.  Where a record and one of those sources disagree,
+   the record is corrected, or it states why it differs, for instance
+   when a register lags behind launches.
+
+   The maintainers have no authority over any system the registry
+   describes.  Their responsibility is limited to applying the
+   validation and evidence rules of this document, re-verifying records,
+   and correcting errors when they are reported.
+
+   Because records are anchored on filing references, records kept by
+   different groups can be merged, and duplicates can be found by those
+   references.  Several registries could therefore share this data model
+   and exchange records without a central registrar.
+
+2.2.  One record, one authorisation
 
    A record describes one authorisation.  Where an operator holds
    several authorisations, for example for successive generations of a
@@ -202,7 +229,7 @@ Table of Contents
    records carry a written statement of why no filing reference exists.
    An empty field would say the same thing far less usefully.
 
-2.2.  Evidence grading
+2.3.  Evidence grading
 
    Every count, filing reference, regulatory act and orbital shell
    points to a source.  Descriptive fields, such as spectrum and launch
@@ -233,7 +260,7 @@ Table of Contents
    arrives in the literature indistinguishable from one that was
    authorised.
 
-2.3.  Regulatory commitment as a ladder
+2.4.  Regulatory commitment as a ladder
 
    Each record sits at the strongest rung of regulatory commitment it
    has demonstrably reached.  The following questions are asked in
@@ -270,7 +297,7 @@ Table of Contents
    in orbit contributes the satellites it has in orbit, and its licensed
    number stays in the record.
 
-2.4.  Orbital geometry
+2.5.  Orbital geometry
 
    Where a system's orbital geometry is known, each shell is recorded
    with the parameters given in the filing, together with the notation
@@ -297,7 +324,7 @@ Table of Contents
    defines it.  Both kinds are flagged in the records, because a bare
    code would misdescribe them.
 
-2.5.  Point-in-time observations
+2.6.  Point-in-time observations
 
    Registry entries are observations at a date.  Regulatory states move,
    applications are granted in part or deferred, licences are modified,
@@ -313,7 +340,7 @@ Table of Contents
    secondary reporting, reading the filing it refers to, and replacing
    the source.
 
-2.6.  Scope and inclusion criteria
+2.7.  Scope and inclusion criteria
 
    The registry covers constellations providing Internet access or
    Internet-related services, including direct-to-device systems and
@@ -339,7 +366,7 @@ Table of Contents
    Cancelled and retired systems stay in the registry.  The ratio of
    announced to flown systems is itself a research result.
 
-2.7.  Limits of the totals
+2.8.  Limits of the totals
 
    Totals drawn from the registry are floors.  A record whose count
    could not be sourced contributes zero, and a system nobody has
