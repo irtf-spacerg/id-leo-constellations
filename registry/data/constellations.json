@@ -5093,9 +5093,9 @@
    "US"
   ],
   "system_class": "orbital-compute",
-  "status": "filed",
-  "status_detail": "One demonstrator on orbit (Starcloud-1, November 2025). The 88,000-satellite system is an FCC application filed 4 February 2026 and accepted for filing 13 March 2026; no grant. A July 2026 petition asks the FCC to pause all orbital data centre licensing.",
-  "status_asof": "2026-10",
+  "status": "licensed",
+  "status_detail": "Authorised 31 December 2026 (DA 26-1400) for up to 88,000 satellites, on an application filed 4 February 2026. The grant covers backup and emergency Ka-band TT&C only, and applies the part 100 milestones with the surety bond waived. One demonstrator on orbit (Starcloud-1, November 2025), whose anomalies the order cites as the reason for a reporting condition. It is the second orbital data centre constellation the FCC has authorised, after SpaceX's.",
+  "status_asof": "2026-12",
   "services": [
    "orbital-compute"
   ],
@@ -5108,7 +5108,8 @@
    "administration": "USA",
    "file_number": "SAT-LOA-20260202-00073",
    "call_sign": "S00803",
-   "src": "fcc-starcloud-pn-2026"
+   "document": "DA 26-1400",
+   "src": "fcc-starcloud-order-2026"
   },
   "counts": {
    "launched": {
@@ -5117,11 +5118,17 @@
     "src": "spacenews-starcloud-2026",
     "note": "Starcloud-1, a 60 kg demonstrator carrying an NVIDIA H100, launched 2 November 2025. A second demonstrator was reported as planned for October 2026."
    },
+   "licensed": {
+    "value": 88000,
+    "asof": "2026-12-31",
+    "src": "fcc-starcloud-order-2026",
+    "note": "The grant covers \"a constellation of up to 88,000 NGSO satellites\", and its deployment milestones are computed on that maximum. Nothing was deferred; the one request dismissed, a waiver of section 25.202(g), was moot. As with the SpaceX grant, the authorisation is for backup and emergency TT&C radio; the compute payload and the optical links that carry the traffic are outside what the FCC licenses."
+   },
    "filed": {
     "value": 88000,
     "asof": "2026-03-13",
     "src": "fcc-starcloud-pn-2026",
-    "note": "\"Up to 88,000 satellites\" in the accepted-for-filing notice; nothing granted, so the whole figure is filed and none of it licensed."
+    "note": "\"Up to 88,000 satellites\" in the accepted-for-filing notice, the same figure the grant authorises."
    }
   },
   "regulatory": [
@@ -5153,31 +5160,122 @@
     "country": "US",
     "kind": "petition",
     "file_number": "SAT-LOA-20260202-00073",
-    "action": "pending",
+    "action": "denied",
     "date": "2026-07-08",
-    "scope": "DarkSky International, Environment America and PEER petition the FCC to prepare a programmatic environmental impact statement under NEPA covering all pending orbital data centre applications (SpaceX, Starcloud, Blue Origin, Cowboy Space), and to pause licensing until it is complete. In the alternative the petition asks to be treated as a petition to deny each application under 47 CFR 1.1313(a).",
+    "scope": "DarkSky International, Environment America and PEER petition the FCC to prepare a programmatic environmental impact statement under NEPA covering all pending orbital data centre applications (SpaceX, Starcloud, Blue Origin, Cowboy Space), and to pause licensing until it is complete. In the alternative the petition asks to be treated as a petition to deny each application under 47 CFR 1.1313(a). Denied by name in DA 26-1400 (para. 6 and ordering clause 9), on the ground that the Commission's October 2026 NEPA Order (FCC 26-64) found that Commission-licensed space operations are not a major Federal action.",
     "src": "darksky-peis-petition-2026"
+   },
+   {
+    "authority": "FCC",
+    "country": "US",
+    "kind": "petition",
+    "file_number": "SAT-LOA-20260202-00073",
+    "action": "denied",
+    "date": "2026-12-11",
+    "scope": "Matthew M. Looney, Consolidated Petition for Reconsideration, Stay, and Cumulative Orbital-Safety Review, filed against five orbital data centre applications (SAT-LOA-20260108-00016, SAT-LOA-20260202-00073, SAT-LOA-20260310-00118, SAT-LOA-20260323-00135 and SAT-LOA-20260624-00251). Denied in DA 26-1400 (ordering clause 10), because nothing in the Commission's rules requires a cumulative orbital-safety record.",
+    "src": "fcc-starcloud-order-2026"
+   },
+   {
+    "authority": "FCC",
+    "country": "US",
+    "kind": "license-grant",
+    "file_number": "SAT-LOA-20260202-00073",
+    "call_sign": "S00803",
+    "document": "DA 26-1400",
+    "action": "granted",
+    "date": "2026-12-31",
+    "satellites": 88000,
+    "scope": "Memorandum Opinion and Order and Authorization, by the Chief of the Space Bureau on delegated authority, adopted and released 31 December 2026. Authorises backup and emergency TT&C (Space Operation Service) at 18.8-19.3 GHz (space-to-Earth) and 28.6-29.1 GHz (Earth-to-space), unprotected and non-interference, for up to 88,000 NGSO satellites in five sun-synchronous shells, each spanning up to 50 km, between 600 and 850 km. Starcloud states that it intends to operate no satellite in the Ka-band outside emergencies, and estimates that no more than 200 would transmit at once. Waives the U.S. Table (2.106(a)), the processing round rules (25.156, 25.157), the surety bond (25.165) and the Schedule S limits (25.114(a)(1)), and replaces the part 25 milestones with the part 100 schedule. Debris mitigation is accepted as filed, with no waiver and no added condition. Adds a condition to report any technical issue that stops a satellite from keeping, raising or lowering its orbit, citing anomalies on Starcloud-1. Fifteen-year term from the first satellite in orbit; semi-annual reporting on conjunctions, re-entries, deployed satellites and Ka-band use.",
+    "milestones": [
+     {
+      "count": 1,
+      "due": "2033-12-30",
+      "status": "pending"
+     },
+     {
+      "fraction": 0.1,
+      "count": 8800,
+      "due": "2035-12-30",
+      "status": "pending"
+     },
+     {
+      "fraction": 0.5,
+      "count": 44000,
+      "due": "2038-12-30",
+      "status": "pending"
+     },
+     {
+      "fraction": 1.0,
+      "count": 88000,
+      "due": "2040-12-30",
+      "status": "pending"
+     }
+    ],
+    "src": "fcc-starcloud-order-2026"
    }
   ],
   "shells": [
    {
-    "label": "proposed-sso-band",
-    "status": "proposed",
+    "label": "sso-615",
+    "status": "authorised",
     "geometry_kind": "sso-band",
     "code_status": "not-representable",
-    "code_note": "The application describes a *band* of dusk-dawn sun-synchronous shells between 600 and 850 km, each up to 50 km thick, without a stated plane count, satellites-per-plane or phasing. Sun-synchronous orbits also require an altitude-dependent inclination that the code carries but does not constrain, and the local-time-of-ascending-node that makes an orbit \"dusk-dawn\" has no representation in the code at all. Nothing here is expressible as a Walker triple.",
-    "src": "spacenews-starcloud-2026"
+    "code_note": "Nominal operational shell 615-625 km at 97.9-98.0 degrees (sun-synchronous). The grant gives an altitude band and an inclination range for each shell, with no per-shell population, plane count or phasing, and a dusk-dawn local time of the ascending node that the code cannot express.",
+    "src": "fcc-starcloud-order-2026"
+   },
+   {
+    "label": "sso-650",
+    "status": "authorised",
+    "geometry_kind": "sso-band",
+    "code_status": "not-representable",
+    "code_note": "Nominal operational shell 650-670 km at 98.0-98.2 degrees (sun-synchronous). As above: no per-shell population, plane count or phasing.",
+    "src": "fcc-starcloud-order-2026"
+   },
+   {
+    "label": "sso-700",
+    "status": "authorised",
+    "geometry_kind": "sso-band",
+    "code_status": "not-representable",
+    "code_note": "Nominal operational shell 700-720 km at 98.2-98.4 degrees (sun-synchronous). As above.",
+    "src": "fcc-starcloud-order-2026"
+   },
+   {
+    "label": "sso-730",
+    "status": "authorised",
+    "geometry_kind": "sso-band",
+    "code_status": "not-representable",
+    "code_note": "Nominal operational shell 730-750 km at 98.3-98.5 degrees (sun-synchronous). As above.",
+    "src": "fcc-starcloud-order-2026"
+   },
+   {
+    "label": "sso-810",
+    "status": "authorised",
+    "geometry_kind": "sso-band",
+    "code_status": "not-representable",
+    "code_note": "Nominal operational shell 810-850 km at 98.6-98.9 degrees (sun-synchronous). As above.",
+    "src": "fcc-starcloud-order-2026"
    }
   ],
   "spectrum": [
    "Ka",
    "optical"
   ],
-  "spectrum_detail": "Ka-band 18.8-19.3 GHz (space-to-Earth) and 28.6-29.1 GHz (Earth-to-space) requested for back-up TT&C, per the accepted-for-filing notice; trade press reports it as on a non-interference basis. No service spectrum of its own: user data is to move over optical inter-satellite links to Starlink, Amazon Leo and Blue Origin TeraWave.",
+  "spectrum_detail": "Ka-band 18.8-19.3 GHz (space-to-Earth) and 28.6-29.1 GHz (Earth-to-space) for backup and emergency TT&C only, on an unprotected and non-interference basis, under a waiver of the U.S. Table (condition 1 of DA 26-1400). No service spectrum of its own: user data is to move over optical inter-satellite links to Starlink, Amazon Leo and Blue Origin TeraWave.",
   "isl": "optical",
-  "isl_detail": "External dependency. The system as filed has no independent path to the ground for bulk data and relies on crosslinks into constellations operated by other companies, none of which has published an interconnection interface. This is a governance and interoperability question for the group as much as a technical one.",
+  "isl_detail": "External dependency. The system as filed has no independent path to the ground for bulk data and relies on crosslinks into constellations operated by other companies, none of which has published an interconnection interface. This is a governance and interoperability question for the group as much as a technical one. The grant records Starcloud's commitment to deorbit satellites that cannot establish or restore optical connectivity.",
   "first_launch": "2025-11-02",
+  "target_completion": "2040-12-30",
+  "target_completion_kind": "regulatory-milestone",
   "sources": [
+   {
+    "id": "fcc-starcloud-order-2026",
+    "grade": "primary",
+    "kind": "fcc-order",
+    "title": "FCC Space Bureau, Memorandum Opinion and Order and Authorization, DA 26-1400, \"Starcloud, Inc., Application for License for Starcloud Orbital Data Center System\" (ICFS SAT-LOA-20260202-00073, Call Sign S00803)",
+    "url": "https://docs.fcc.gov/public/attachments/DA-26-1400A1.pdf",
+    "date": "2026-12-31",
+    "retrieved": "2026-12-31"
+   },
    {
     "id": "fcc-starcloud-pn-2026",
     "grade": "primary",
@@ -5220,13 +5318,13 @@
     "field": "counts.filed",
     "claim": "88,000 satellites planned",
     "claimed_by": "york-ietf126",
-    "registry_value": "88,000 requested; application pending, no grant",
-    "note": "The figure agrees with the FCC's accepted-for-filing notice. The disagreement is about the axis, not the number: an accepted-for-filing application establishes a place in a processing round, not an authorisation. This record therefore contributes 88,000 to counts.filed and nothing to counts.licensed."
+    "registry_value": "88,000 requested; 88,000 authorised 31 December 2026",
+    "note": "The figure agrees with the FCC's accepted-for-filing notice and, since 31 December 2026, with the grant. At the time of the slide the application was pending, so the 88,000 belonged in counts.filed alone; it now also counts as licensed. \"Planned\" fits neither column exactly: the grant authorises radio for backup TT&C, and its first milestone asks for one satellite by 2033."
    }
   ],
-  "notes": "The filing anchor, call sign, filing date and requested count now rest on the FCC's accepted-for-filing notice. The notice gives 4 February 2026 as the date filed, two days after the date carried in the file number. Provenance gap: the application itself (ICFS SAT-LOA-20260202-00073) has not been read. The shell description (narrow shells up to 50 km thick, dusk-dawn local time) and the demonstrator launch still rest on trade press. Orbital data centre filings are a large and fast-growing share of the aggregate satellite count, and this system as filed depends entirely on other operators' optical crosslinks, which is exactly the kind of coupling the group should be able to see.",
+  "notes": "The licensed count, the nominal shells and the milestones rest on the grant (DA 26-1400). The order dates the application 4 February 2026, two days after the date carried in the file number. The grant is a radio authorisation only: backup and emergency Ka-band TT&C in the Space Operation Service. It applies the new part 100 deployment schedule (Space Modernization Report and Order, FCC 26-47) in place of the part 25 milestones, with the surety bond waived: one satellite by 30 December 2033, 10 per cent by 2035, half by 2038 and all by 2040, the same schedule as the SpaceX grant. Starcloud first asked to waive milestones altogether and withdrew that request on 20 October 2026. Provenance gap: the application itself and Starcloud's letters of May, September, October and December 2026 have not been read, and the demonstrator launch still rests on trade press. Orbital data centre filings are a large and fast-growing share of the aggregate satellite count, and this system as filed depends entirely on other operators' optical crosslinks, which is exactly the kind of coupling the group should be able to see.",
   "added": "2026-07",
-  "verified": "2026-10-29",
+  "verified": "2026-12-31",
   "contributor": "Juan A. Fraire (Inria)"
  },
  {

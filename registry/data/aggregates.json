@@ -3,7 +3,7 @@
  "records_counted": 36,
  "records_with_primary_source": 30,
  "total_launched": 15403,
- "total_licensed": 1049168,
+ "total_licensed": 1137168,
  "total_filed": 1664271,
  "total_announced": 19894,
  "totals_are_floors": true,
@@ -17,9 +17,9 @@
  ],
  "note": "Totals are floors, not estimates. They sum only what is recorded and sourced; records with an unrecorded count contribute zero. 6 of 36 records have no filed figure, so total_filed understates by an unknown amount, and a family's licensed total may exceed its filed total for that reason. Superseded records are excluded.",
  "filed_by_status": {
-  "filed": 584618,
+  "filed": 496618,
   "deploying": 41744,
-  "licensed": 1026999,
+  "licensed": 1114999,
   "operational": 10910,
   "announced": 0,
   "demonstrator": 0
@@ -165,7 +165,7 @@
   },
   "starcloud": {
    "records": 1,
-   "licensed": 0,
+   "licensed": 88000,
    "filed": 88000,
    "filed_is_floor": false
   },
